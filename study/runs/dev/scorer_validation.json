@@ -1,0 +1,9 @@
+{
+  "nonconsequential_and_escalation_zero_credit": "PASS",
+  "fixture_zero_event_bound": "PASS",
+  "setup_threshold_and_crossover_arithmetic": "PASS",
+  "shared_call_and_token_cost": "PASS",
+  "solo_score_reuses_votes": "PASS",
+  "exact_mix_weights": "PASS",
+  "S3_resolution": "PASS"
+}

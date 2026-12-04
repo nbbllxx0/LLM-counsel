@@ -1,0 +1,11 @@
+{
+  "resources": [
+    "model_system.txt",
+    "review_prompt.txt",
+    "evidence.py",
+    "runtime.py",
+    "fixtures.py"
+  ],
+  "protocol": 1,
+  "table_field": "submitted_response_table"
+}

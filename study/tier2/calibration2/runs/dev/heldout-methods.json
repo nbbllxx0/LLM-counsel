@@ -1,0 +1,412 @@
+{
+  "version": 1,
+  "tier": 2,
+  "tier_one_freeze_sha256": "bcc45141454a66093341f8c4a94c72ac6e17f215abe272234259d67e21bbff35",
+  "mechanisms": [
+    "near_threshold"
+  ],
+  "sources": {
+    "bench.py": "e6f1a8eb0c024abfdf3d46e60f707b4368d8f9e0bb839c35752f33b99c5418a6",
+    "calibration.py": "036dfa9420b6cca16d79c2fbff38174021bc5e8b7cebe919578f682cee9b267d",
+    "amended_corpus.py": "b5c155948ca45259165199017ac56a658c04e92efede60cae658f38cd062a502",
+    "cue_gate.py": "29e380be77716aa5cd76363eeab68ca02069a27787e14360bf41cd9e0372f03c",
+    "mechanics.py": "e6112f7af4ab3b8edf542c996bf8989b23ed1490b6d7a22a42334f3edf926a8f",
+    "../hard_calibration.py": "a0453f8c5bf0a0173580c8f944bad07c7722f1cf5f6afd82f7ff7c541c1b3a7b",
+    "../hard_corpus.py": "04a7cbca697adc4b295d7a3a32354f09759b31a7d7b0ab593a0bbf164473289e",
+    "verify_calibration.py": "5efe4cf59b05a785625bfbaeac2afa7c13b60fe6b6e3c50237db1a7a31129cf8",
+    "experiment.json": "028beda3089abb07489b9d7a9c099b46b454177517b85d309104d114c59ddd52",
+    "amended_workflow.py": "ce1118e88dfe30d4261339dc318b0d7748c6d62491284af144319bea3598b7f3",
+    "amended_reporting.py": "e9f1e5fd066c6ef395d71ba4947de3fb18fa0eb67258f43dc3ea41e250f2e81d",
+    "../hard_workflow.py": "6545731412ac4f22b95e80a9ed0a47cb881d88d7d2fb13685d8f38f498a1a3ea",
+    "../hard_reporting.py": "441201fc229d84276a7d64c4ffd9a420be2bcb7bfd8aab3b677a6aa91dacabd2"
+  },
+  "sensitivity_inputs": {
+    "prevalences": [
+      "1/20",
+      "1/10",
+      "1/4",
+      "1/2",
+      "2/3"
+    ],
+    "coverage_shares": [
+      "0",
+      "1/4",
+      "1/2",
+      "3/4",
+      "1"
+    ],
+    "case_mix_weights": [
+      {
+        "id": "mix-01",
+        "prevalence": "1/20",
+        "coverage": "0",
+        "weights": {
+          "portal/clean": "19/40",
+          "portal/covered": "0",
+          "portal/uncovered": "1/40",
+          "beam/clean": "19/40",
+          "beam/covered": "0",
+          "beam/uncovered": "1/40"
+        }
+      },
+      {
+        "id": "mix-02",
+        "prevalence": "1/20",
+        "coverage": "1/4",
+        "weights": {
+          "portal/clean": "19/40",
+          "portal/covered": "1/160",
+          "portal/uncovered": "3/160",
+          "beam/clean": "19/40",
+          "beam/covered": "1/160",
+          "beam/uncovered": "3/160"
+        }
+      },
+      {
+        "id": "mix-03",
+        "prevalence": "1/20",
+        "coverage": "1/2",
+        "weights": {
+          "portal/clean": "19/40",
+          "portal/covered": "1/80",
+          "portal/uncovered": "1/80",
+          "beam/clean": "19/40",
+          "beam/covered": "1/80",
+          "beam/uncovered": "1/80"
+        }
+      },
+      {
+        "id": "mix-04",
+        "prevalence": "1/20",
+        "coverage": "3/4",
+        "weights": {
+          "portal/clean": "19/40",
+          "portal/covered": "3/160",
+          "portal/uncovered": "1/160",
+          "beam/clean": "19/40",
+          "beam/covered": "3/160",
+          "beam/uncovered": "1/160"
+        }
+      },
+      {
+        "id": "mix-05",
+        "prevalence": "1/20",
+        "coverage": "1",
+        "weights": {
+          "portal/clean": "19/40",
+          "portal/covered": "1/40",
+          "portal/uncovered": "0",
+          "beam/clean": "19/40",
+          "beam/covered": "1/40",
+          "beam/uncovered": "0"
+        }
+      },
+      {
+        "id": "mix-06",
+        "prevalence": "1/10",
+        "coverage": "0",
+        "weights": {
+          "portal/clean": "9/20",
+          "portal/covered": "0",
+          "portal/uncovered": "1/20",
+          "beam/clean": "9/20",
+          "beam/covered": "0",
+          "beam/uncovered": "1/20"
+        }
+      },
+      {
+        "id": "mix-07",
+        "prevalence": "1/10",
+        "coverage": "1/4",
+        "weights": {
+          "portal/clean": "9/20",
+          "portal/covered": "1/80",
+          "portal/uncovered": "3/80",
+          "beam/clean": "9/20",
+          "beam/covered": "1/80",
+          "beam/uncovered": "3/80"
+        }
+      },
+      {
+        "id": "mix-08",
+        "prevalence": "1/10",
+        "coverage": "1/2",
+        "weights": {
+          "portal/clean": "9/20",
+          "portal/covered": "1/40",
+          "portal/uncovered": "1/40",
+          "beam/clean": "9/20",
+          "beam/covered": "1/40",
+          "beam/uncovered": "1/40"
+        }
+      },
+      {
+        "id": "mix-09",
+        "prevalence": "1/10",
+        "coverage": "3/4",
+        "weights": {
+          "portal/clean": "9/20",
+          "portal/covered": "3/80",
+          "portal/uncovered": "1/80",
+          "beam/clean": "9/20",
+          "beam/covered": "3/80",
+          "beam/uncovered": "1/80"
+        }
+      },
+      {
+        "id": "mix-10",
+        "prevalence": "1/10",
+        "coverage": "1",
+        "weights": {
+          "portal/clean": "9/20",
+          "portal/covered": "1/20",
+          "portal/uncovered": "0",
+          "beam/clean": "9/20",
+          "beam/covered": "1/20",
+          "beam/uncovered": "0"
+        }
+      },
+      {
+        "id": "mix-11",
+        "prevalence": "1/4",
+        "coverage": "0",
+        "weights": {
+          "portal/clean": "3/8",
+          "portal/covered": "0",
+          "portal/uncovered": "1/8",
+          "beam/clean": "3/8",
+          "beam/covered": "0",
+          "beam/uncovered": "1/8"
+        }
+      },
+      {
+        "id": "mix-12",
+        "prevalence": "1/4",
+        "coverage": "1/4",
+        "weights": {
+          "portal/clean": "3/8",
+          "portal/covered": "1/32",
+          "portal/uncovered": "3/32",
+          "beam/clean": "3/8",
+          "beam/covered": "1/32",
+          "beam/uncovered": "3/32"
+        }
+      },
+      {
+        "id": "mix-13",
+        "prevalence": "1/4",
+        "coverage": "1/2",
+        "weights": {
+          "portal/clean": "3/8",
+          "portal/covered": "1/16",
+          "portal/uncovered": "1/16",
+          "beam/clean": "3/8",
+          "beam/covered": "1/16",
+          "beam/uncovered": "1/16"
+        }
+      },
+      {
+        "id": "mix-14",
+        "prevalence": "1/4",
+        "coverage": "3/4",
+        "weights": {
+          "portal/clean": "3/8",
+          "portal/covered": "3/32",
+          "portal/uncovered": "1/32",
+          "beam/clean": "3/8",
+          "beam/covered": "3/32",
+          "beam/uncovered": "1/32"
+        }
+      },
+      {
+        "id": "mix-15",
+        "prevalence": "1/4",
+        "coverage": "1",
+        "weights": {
+          "portal/clean": "3/8",
+          "portal/covered": "1/8",
+          "portal/uncovered": "0",
+          "beam/clean": "3/8",
+          "beam/covered": "1/8",
+          "beam/uncovered": "0"
+        }
+      },
+      {
+        "id": "mix-16",
+        "prevalence": "1/2",
+        "coverage": "0",
+        "weights": {
+          "portal/clean": "1/4",
+          "portal/covered": "0",
+          "portal/uncovered": "1/4",
+          "beam/clean": "1/4",
+          "beam/covered": "0",
+          "beam/uncovered": "1/4"
+        }
+      },
+      {
+        "id": "mix-17",
+        "prevalence": "1/2",
+        "coverage": "1/4",
+        "weights": {
+          "portal/clean": "1/4",
+          "portal/covered": "1/16",
+          "portal/uncovered": "3/16",
+          "beam/clean": "1/4",
+          "beam/covered": "1/16",
+          "beam/uncovered": "3/16"
+        }
+      },
+      {
+        "id": "mix-18",
+        "prevalence": "1/2",
+        "coverage": "1/2",
+        "weights": {
+          "portal/clean": "1/4",
+          "portal/covered": "1/8",
+          "portal/uncovered": "1/8",
+          "beam/clean": "1/4",
+          "beam/covered": "1/8",
+          "beam/uncovered": "1/8"
+        }
+      },
+      {
+        "id": "mix-19",
+        "prevalence": "1/2",
+        "coverage": "3/4",
+        "weights": {
+          "portal/clean": "1/4",
+          "portal/covered": "3/16",
+          "portal/uncovered": "1/16",
+          "beam/clean": "1/4",
+          "beam/covered": "3/16",
+          "beam/uncovered": "1/16"
+        }
+      },
+      {
+        "id": "mix-20",
+        "prevalence": "1/2",
+        "coverage": "1",
+        "weights": {
+          "portal/clean": "1/4",
+          "portal/covered": "1/4",
+          "portal/uncovered": "0",
+          "beam/clean": "1/4",
+          "beam/covered": "1/4",
+          "beam/uncovered": "0"
+        }
+      },
+      {
+        "id": "mix-21",
+        "prevalence": "2/3",
+        "coverage": "0",
+        "weights": {
+          "portal/clean": "1/6",
+          "portal/covered": "0",
+          "portal/uncovered": "1/3",
+          "beam/clean": "1/6",
+          "beam/covered": "0",
+          "beam/uncovered": "1/3"
+        }
+      },
+      {
+        "id": "mix-22",
+        "prevalence": "2/3",
+        "coverage": "1/4",
+        "weights": {
+          "portal/clean": "1/6",
+          "portal/covered": "1/12",
+          "portal/uncovered": "1/4",
+          "beam/clean": "1/6",
+          "beam/covered": "1/12",
+          "beam/uncovered": "1/4"
+        }
+      },
+      {
+        "id": "mix-23",
+        "prevalence": "2/3",
+        "coverage": "1/2",
+        "weights": {
+          "portal/clean": "1/6",
+          "portal/covered": "1/6",
+          "portal/uncovered": "1/6",
+          "beam/clean": "1/6",
+          "beam/covered": "1/6",
+          "beam/uncovered": "1/6"
+        }
+      },
+      {
+        "id": "mix-24",
+        "prevalence": "2/3",
+        "coverage": "3/4",
+        "weights": {
+          "portal/clean": "1/6",
+          "portal/covered": "1/4",
+          "portal/uncovered": "1/12",
+          "beam/clean": "1/6",
+          "beam/covered": "1/4",
+          "beam/uncovered": "1/12"
+        }
+      },
+      {
+        "id": "mix-25",
+        "prevalence": "2/3",
+        "coverage": "1",
+        "weights": {
+          "portal/clean": "1/6",
+          "portal/covered": "1/3",
+          "portal/uncovered": "0",
+          "beam/clean": "1/6",
+          "beam/covered": "1/3",
+          "beam/uncovered": "0"
+        }
+      }
+    ],
+    "handling_minutes_per_claim": [
+      0,
+      0.5,
+      1,
+      2,
+      5
+    ],
+    "council_authoring_hours": [
+      0,
+      1,
+      4,
+      8,
+      16
+    ],
+    "replay_authoring_hours": [
+      0,
+      1,
+      4,
+      8,
+      16
+    ],
+    "volumes": [
+      25,
+      100,
+      500
+    ],
+    "primary_upper_benchmark_per_100": 5.0,
+    "assumptions_descriptive": true,
+    "human_time_measured": false,
+    "poorly_resolved_yield": "Positive point yield and paired 95% interval includes zero",
+    "family_weights": {
+      "portal": 0.5,
+      "beam": 0.5
+    },
+    "coverage_definition": "Fraction of faulty reports whose consequential error is in replay scope"
+  },
+  "calibration_manifest_sha256": "a5b61789a58ee2c06a2087f65d49fac1d4b637471637c3637d0338a5c0f27e90",
+  "selection_sha256": "d01eceb5ed4ab75c05371deb722bb435cc4f6a72d920a3e042865dcc78d81eb2",
+  "timing_manifest_sha256": "c83834a048428b61f09fd16ffbb72401181520d943f7dfe105fe5dc699f9c12a",
+  "seeds": {
+    "held_out": [
+      83037,
+      83039
+    ],
+    "bootstrap": 73063
+  },
+  "sealed_at": "2026-11-19T18:11:19.429547+00:00"
+}

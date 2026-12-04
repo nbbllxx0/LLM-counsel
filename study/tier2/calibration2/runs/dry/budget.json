@@ -1,0 +1,44 @@
+{
+  "candidate_checks": [
+    {
+      "seed": 83037,
+      "scope": "seed-83037",
+      "status": "selected",
+      "budget_check": {
+        "observed": {
+          "wall_s": 0.4234736999424058,
+          "cpu_s": 0.421875
+        },
+        "cap": {
+          "wall_s": 2.5126427959185094,
+          "cpu_s": 2.25
+        },
+        "calls": 0,
+        "solves": 576
+      }
+    }
+  ],
+  "collection_and_post": {
+    "observed": {
+      "wall_s": 50.13045630011038,
+      "cpu_s": 32.78125
+    },
+    "cap": {
+      "wall_s": 75.39329880415607,
+      "cpu_s": 95.4375
+    },
+    "calls": 0,
+    "solves": 288
+  },
+  "total": {
+    "wall_s": 50.55393000005279,
+    "cpu_s": 33.203125
+  },
+  "total_cap": {
+    "wall_s": 77.90594160007458,
+    "cpu_s": 97.6875
+  },
+  "calls": 0,
+  "stub_slots": 1248,
+  "solves": 864
+}

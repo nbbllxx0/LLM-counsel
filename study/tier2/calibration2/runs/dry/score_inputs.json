@@ -1,0 +1,553 @@
+{
+  "plan": {
+    "units": {
+      "arm_overhead_C": {
+        "wall_s": 1.0,
+        "cpu_s": 1.0
+      },
+      "arm_overhead_R": {
+        "wall_s": 1.0,
+        "cpu_s": 1.0
+      },
+      "arm_overhead_S": {
+        "wall_s": 1.0,
+        "cpu_s": 1.0
+      },
+      "assemble_block": {
+        "wall_s": 1.0,
+        "cpu_s": 1.0
+      },
+      "call_Astra": {
+        "wall_s": 1.0,
+        "cpu_s": 1.0
+      },
+      "call_R": {
+        "wall_s": 1.0,
+        "cpu_s": 1.0
+      },
+      "call_S": {
+        "wall_s": 1.0,
+        "cpu_s": 1.0
+      },
+      "call_Terra": {
+        "wall_s": 1.0,
+        "cpu_s": 1.0
+      },
+      "call_producer": {
+        "wall_s": 1.0,
+        "cpu_s": 1.0
+      },
+      "packet_R": {
+        "wall_s": 1.0,
+        "cpu_s": 1.0
+      },
+      "packet_overhead": {
+        "wall_s": 1.0,
+        "cpu_s": 1.0
+      },
+      "producer_finalize": {
+        "wall_s": 1.0,
+        "cpu_s": 1.0
+      },
+      "producer_overhead": {
+        "wall_s": 1.0,
+        "cpu_s": 1.0
+      },
+      "release_overhead": {
+        "wall_s": 1.0,
+        "cpu_s": 1.0
+      },
+      "replay_beam": {
+        "wall_s": 1.0,
+        "cpu_s": 1.0
+      },
+      "replay_portal": {
+        "wall_s": 1.0,
+        "cpu_s": 1.0
+      },
+      "review_overhead": {
+        "wall_s": 1.0,
+        "cpu_s": 1.0
+      },
+      "scoring_overhead": {
+        "wall_s": 1.0,
+        "cpu_s": 1.0
+      },
+      "seal_block": {
+        "wall_s": 1.0,
+        "cpu_s": 1.0
+      }
+    },
+    "stages": {
+      "corpus": {
+        "counts": {
+          "producer_overhead": 96,
+          "call_producer": 96,
+          "producer_finalize": 96
+        },
+        "wall_s": 0.150969599140808,
+        "cpu_s": 2.25
+      },
+      "review": {
+        "counts": {
+          "packet_overhead": 288,
+          "review_overhead": 288,
+          "arm_overhead_S": 288,
+          "arm_overhead_C": 288,
+          "arm_overhead_R": 288,
+          "packet_R": 288,
+          "call_S": 288,
+          "call_Astra": 288,
+          "call_Terra": 288,
+          "call_R": 288,
+          "replay_portal": 144,
+          "replay_beam": 144
+        },
+        "wall_s": 28.72365840501152,
+        "cpu_s": 47.25
+      },
+      "sealing": {
+        "counts": {
+          "seal_block": 288
+        },
+        "wall_s": 0.06813720000354806,
+        "cpu_s": 0.0234375
+      },
+      "assembly": {
+        "counts": {
+          "assemble_block": 288
+        },
+        "wall_s": 0.036778649999178015,
+        "cpu_s": 0.0234375
+      },
+      "scoring": {
+        "counts": {
+          "scoring_overhead": 288
+        },
+        "wall_s": 46.31730780000362,
+        "cpu_s": 45.8203125
+      },
+      "release": {
+        "counts": {
+          "release_overhead": 288
+        },
+        "wall_s": 0.09644714999740245,
+        "cpu_s": 0.0703125
+      }
+    },
+    "total": {
+      "wall_s": 75.39329880415607,
+      "cpu_s": 95.4375
+    },
+    "slots": 1248,
+    "calls": 0,
+    "solves": 288
+  },
+  "setup": {
+    "common": {
+      "bytes": 35326,
+      "start_events": [
+        131,
+        132
+      ],
+      "startup": {
+        "wall_s": 0.0027847000019392,
+        "cpu_s": 0.0
+      }
+    },
+    "S": {
+      "bytes": 265,
+      "start_events": [
+        133,
+        134
+      ],
+      "startup": {
+        "wall_s": 0.0008700999969732948,
+        "cpu_s": 0.015625
+      },
+      "maintenance": {
+        "wall_s": 0.0018783999985316768,
+        "cpu_s": 0.0
+      },
+      "maintenance_event": 139,
+      "total_setup_bytes_including_common": 35591,
+      "total_startup_including_common": {
+        "wall_s": 0.0036547999989124946,
+        "cpu_s": 0.015625
+      }
+    },
+    "C": {
+      "bytes": 498,
+      "start_events": [
+        135,
+        136
+      ],
+      "startup": {
+        "wall_s": 0.0009118000089074485,
+        "cpu_s": 0.0
+      },
+      "maintenance": {
+        "wall_s": 0.001797700002498459,
+        "cpu_s": 0.0
+      },
+      "maintenance_event": 140,
+      "total_setup_bytes_including_common": 35824,
+      "total_startup_including_common": {
+        "wall_s": 0.0036965000108466484,
+        "cpu_s": 0.0
+      }
+    },
+    "R": {
+      "bytes": 3054,
+      "start_events": [
+        137,
+        138
+      ],
+      "startup": {
+        "wall_s": 0.001152400000137277,
+        "cpu_s": 0.0
+      },
+      "maintenance": {
+        "wall_s": 0.0017756000015651807,
+        "cpu_s": 0.0
+      },
+      "maintenance_event": 141,
+      "total_setup_bytes_including_common": 38380,
+      "total_startup_including_common": {
+        "wall_s": 0.003937100002076477,
+        "cpu_s": 0.0
+      }
+    }
+  },
+  "binding_total": {
+    "wall_s": 77.90594160007458,
+    "cpu_s": 97.6875
+  },
+  "case_mix_weights": [
+    {
+      "id": "mix-01",
+      "prevalence": "1/20",
+      "coverage": "0",
+      "weights": {
+        "portal/clean": "19/40",
+        "portal/covered": "0",
+        "portal/uncovered": "1/40",
+        "beam/clean": "19/40",
+        "beam/covered": "0",
+        "beam/uncovered": "1/40"
+      }
+    },
+    {
+      "id": "mix-02",
+      "prevalence": "1/20",
+      "coverage": "1/4",
+      "weights": {
+        "portal/clean": "19/40",
+        "portal/covered": "1/160",
+        "portal/uncovered": "3/160",
+        "beam/clean": "19/40",
+        "beam/covered": "1/160",
+        "beam/uncovered": "3/160"
+      }
+    },
+    {
+      "id": "mix-03",
+      "prevalence": "1/20",
+      "coverage": "1/2",
+      "weights": {
+        "portal/clean": "19/40",
+        "portal/covered": "1/80",
+        "portal/uncovered": "1/80",
+        "beam/clean": "19/40",
+        "beam/covered": "1/80",
+        "beam/uncovered": "1/80"
+      }
+    },
+    {
+      "id": "mix-04",
+      "prevalence": "1/20",
+      "coverage": "3/4",
+      "weights": {
+        "portal/clean": "19/40",
+        "portal/covered": "3/160",
+        "portal/uncovered": "1/160",
+        "beam/clean": "19/40",
+        "beam/covered": "3/160",
+        "beam/uncovered": "1/160"
+      }
+    },
+    {
+      "id": "mix-05",
+      "prevalence": "1/20",
+      "coverage": "1",
+      "weights": {
+        "portal/clean": "19/40",
+        "portal/covered": "1/40",
+        "portal/uncovered": "0",
+        "beam/clean": "19/40",
+        "beam/covered": "1/40",
+        "beam/uncovered": "0"
+      }
+    },
+    {
+      "id": "mix-06",
+      "prevalence": "1/10",
+      "coverage": "0",
+      "weights": {
+        "portal/clean": "9/20",
+        "portal/covered": "0",
+        "portal/uncovered": "1/20",
+        "beam/clean": "9/20",
+        "beam/covered": "0",
+        "beam/uncovered": "1/20"
+      }
+    },
+    {
+      "id": "mix-07",
+      "prevalence": "1/10",
+      "coverage": "1/4",
+      "weights": {
+        "portal/clean": "9/20",
+        "portal/covered": "1/80",
+        "portal/uncovered": "3/80",
+        "beam/clean": "9/20",
+        "beam/covered": "1/80",
+        "beam/uncovered": "3/80"
+      }
+    },
+    {
+      "id": "mix-08",
+      "prevalence": "1/10",
+      "coverage": "1/2",
+      "weights": {
+        "portal/clean": "9/20",
+        "portal/covered": "1/40",
+        "portal/uncovered": "1/40",
+        "beam/clean": "9/20",
+        "beam/covered": "1/40",
+        "beam/uncovered": "1/40"
+      }
+    },
+    {
+      "id": "mix-09",
+      "prevalence": "1/10",
+      "coverage": "3/4",
+      "weights": {
+        "portal/clean": "9/20",
+        "portal/covered": "3/80",
+        "portal/uncovered": "1/80",
+        "beam/clean": "9/20",
+        "beam/covered": "3/80",
+        "beam/uncovered": "1/80"
+      }
+    },
+    {
+      "id": "mix-10",
+      "prevalence": "1/10",
+      "coverage": "1",
+      "weights": {
+        "portal/clean": "9/20",
+        "portal/covered": "1/20",
+        "portal/uncovered": "0",
+        "beam/clean": "9/20",
+        "beam/covered": "1/20",
+        "beam/uncovered": "0"
+      }
+    },
+    {
+      "id": "mix-11",
+      "prevalence": "1/4",
+      "coverage": "0",
+      "weights": {
+        "portal/clean": "3/8",
+        "portal/covered": "0",
+        "portal/uncovered": "1/8",
+        "beam/clean": "3/8",
+        "beam/covered": "0",
+        "beam/uncovered": "1/8"
+      }
+    },
+    {
+      "id": "mix-12",
+      "prevalence": "1/4",
+      "coverage": "1/4",
+      "weights": {
+        "portal/clean": "3/8",
+        "portal/covered": "1/32",
+        "portal/uncovered": "3/32",
+        "beam/clean": "3/8",
+        "beam/covered": "1/32",
+        "beam/uncovered": "3/32"
+      }
+    },
+    {
+      "id": "mix-13",
+      "prevalence": "1/4",
+      "coverage": "1/2",
+      "weights": {
+        "portal/clean": "3/8",
+        "portal/covered": "1/16",
+        "portal/uncovered": "1/16",
+        "beam/clean": "3/8",
+        "beam/covered": "1/16",
+        "beam/uncovered": "1/16"
+      }
+    },
+    {
+      "id": "mix-14",
+      "prevalence": "1/4",
+      "coverage": "3/4",
+      "weights": {
+        "portal/clean": "3/8",
+        "portal/covered": "3/32",
+        "portal/uncovered": "1/32",
+        "beam/clean": "3/8",
+        "beam/covered": "3/32",
+        "beam/uncovered": "1/32"
+      }
+    },
+    {
+      "id": "mix-15",
+      "prevalence": "1/4",
+      "coverage": "1",
+      "weights": {
+        "portal/clean": "3/8",
+        "portal/covered": "1/8",
+        "portal/uncovered": "0",
+        "beam/clean": "3/8",
+        "beam/covered": "1/8",
+        "beam/uncovered": "0"
+      }
+    },
+    {
+      "id": "mix-16",
+      "prevalence": "1/2",
+      "coverage": "0",
+      "weights": {
+        "portal/clean": "1/4",
+        "portal/covered": "0",
+        "portal/uncovered": "1/4",
+        "beam/clean": "1/4",
+        "beam/covered": "0",
+        "beam/uncovered": "1/4"
+      }
+    },
+    {
+      "id": "mix-17",
+      "prevalence": "1/2",
+      "coverage": "1/4",
+      "weights": {
+        "portal/clean": "1/4",
+        "portal/covered": "1/16",
+        "portal/uncovered": "3/16",
+        "beam/clean": "1/4",
+        "beam/covered": "1/16",
+        "beam/uncovered": "3/16"
+      }
+    },
+    {
+      "id": "mix-18",
+      "prevalence": "1/2",
+      "coverage": "1/2",
+      "weights": {
+        "portal/clean": "1/4",
+        "portal/covered": "1/8",
+        "portal/uncovered": "1/8",
+        "beam/clean": "1/4",
+        "beam/covered": "1/8",
+        "beam/uncovered": "1/8"
+      }
+    },
+    {
+      "id": "mix-19",
+      "prevalence": "1/2",
+      "coverage": "3/4",
+      "weights": {
+        "portal/clean": "1/4",
+        "portal/covered": "3/16",
+        "portal/uncovered": "1/16",
+        "beam/clean": "1/4",
+        "beam/covered": "3/16",
+        "beam/uncovered": "1/16"
+      }
+    },
+    {
+      "id": "mix-20",
+      "prevalence": "1/2",
+      "coverage": "1",
+      "weights": {
+        "portal/clean": "1/4",
+        "portal/covered": "1/4",
+        "portal/uncovered": "0",
+        "beam/clean": "1/4",
+        "beam/covered": "1/4",
+        "beam/uncovered": "0"
+      }
+    },
+    {
+      "id": "mix-21",
+      "prevalence": "2/3",
+      "coverage": "0",
+      "weights": {
+        "portal/clean": "1/6",
+        "portal/covered": "0",
+        "portal/uncovered": "1/3",
+        "beam/clean": "1/6",
+        "beam/covered": "0",
+        "beam/uncovered": "1/3"
+      }
+    },
+    {
+      "id": "mix-22",
+      "prevalence": "2/3",
+      "coverage": "1/4",
+      "weights": {
+        "portal/clean": "1/6",
+        "portal/covered": "1/12",
+        "portal/uncovered": "1/4",
+        "beam/clean": "1/6",
+        "beam/covered": "1/12",
+        "beam/uncovered": "1/4"
+      }
+    },
+    {
+      "id": "mix-23",
+      "prevalence": "2/3",
+      "coverage": "1/2",
+      "weights": {
+        "portal/clean": "1/6",
+        "portal/covered": "1/6",
+        "portal/uncovered": "1/6",
+        "beam/clean": "1/6",
+        "beam/covered": "1/6",
+        "beam/uncovered": "1/6"
+      }
+    },
+    {
+      "id": "mix-24",
+      "prevalence": "2/3",
+      "coverage": "3/4",
+      "weights": {
+        "portal/clean": "1/6",
+        "portal/covered": "1/4",
+        "portal/uncovered": "1/12",
+        "beam/clean": "1/6",
+        "beam/covered": "1/4",
+        "beam/uncovered": "1/12"
+      }
+    },
+    {
+      "id": "mix-25",
+      "prevalence": "2/3",
+      "coverage": "1",
+      "weights": {
+        "portal/clean": "1/6",
+        "portal/covered": "1/3",
+        "portal/uncovered": "0",
+        "beam/clean": "1/6",
+        "beam/covered": "1/3",
+        "beam/uncovered": "0"
+      }
+    }
+  ]
+}

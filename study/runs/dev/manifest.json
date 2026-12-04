@@ -1,0 +1,51 @@
+{
+  "version": 1,
+  "split": "dev",
+  "sealed_at": "2026-11-19T17:55:25.227609+00:00",
+  "fixture_seed": 1729,
+  "order_seed": 1733,
+  "freeze_sha256": null,
+  "freeze_path": null,
+  "approved_budget": null,
+  "repeat": false,
+  "unedited": false,
+  "artifacts": 8,
+  "trials": 8,
+  "calls": 39,
+  "scheduled_calls": 36,
+  "model_verification": {
+    "S": {
+      "model": "gpt-6.1-sol",
+      "reported_models": null,
+      "catalog_reported_model": "gpt-6.1-sol",
+      "effort": "low",
+      "verification_disposition": "verified",
+      "session": "01a1f4ec-b586-7e83-8295-40809844bac1"
+    },
+    "Astra": {
+      "model": "gpt-6-astra",
+      "reported_models": null,
+      "catalog_reported_model": "gpt-6-astra",
+      "effort": "low",
+      "verification_disposition": "verified",
+      "session": "01a1f4ec-c352-7b50-9649-21db4f8720d7"
+    },
+    "Terra": {
+      "model": "gpt-6.1-terra",
+      "reported_models": null,
+      "catalog_reported_model": "gpt-6.1-terra",
+      "effort": "low",
+      "verification_disposition": "verified",
+      "session": "01a1f4ec-cdb3-7040-b94a-750e51561b69"
+    }
+  },
+  "hashes": {
+    "predictions.jsonl": "ee73d8a754e736062f528310f7d38857211c31458ce89f765323fe139386cb34",
+    "reference.jsonl": "de4768cf8851ab5afad9d7521f13c40fae6627b1ec0c5c901911e80e9809bb4f",
+    "sources.jsonl": "826dd46512e4515f77607f1eb23ee6ca4dca8a799772d5619dccbc678db2bd20",
+    "packets.jsonl": "199a4422f1e2262e8ca105b366d6ffcbb821f55c6c17a18d0f8aaa460ec02e3e",
+    "calls.jsonl": "2fe6231eded85f31cf195bc800eb81e32f7ebcae09bcf86f64a90e8b1edfc1b5",
+    "model_verification.jsonl": "837319489b1ef948c08a08254a820abbef632a7900247a59c814f8afe91bddc2"
+  },
+  "collection_ledger_sha256": "d2e3f7d29f00e25de67ee5e58b16335f5306dcb748c5163ff0709d5b729f2046"
+}

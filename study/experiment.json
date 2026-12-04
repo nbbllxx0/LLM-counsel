@@ -1,0 +1,6 @@
+{
+  "subset_command": "python bench.py dev --fixture-seed 1729 --order-seed 1733 --out runs/dev",
+  "full_command": "python operator_experiment.py full --tier 1",
+  "subset_results": "results/subset.json",
+  "full_results": "results/full.json"
+}

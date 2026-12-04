@@ -1,0 +1,187 @@
+{
+  "metrics": {
+    "Corpus and execution coverage": 288,
+    "Verified consequential catches": 0.640625,
+    "Paired gains, lost catches, and quantitative upper bounds": 18.055555555555554,
+    "Consequential false releases": 0.2604166666666667,
+    "False flags and escalation burden": 156,
+    "Wrong council agreement": 0.006944444444444444,
+    "Solo council member performance and comparison with the best single member": -0.13541666666666666,
+    "Replay coverage and use": 1.0,
+    "Review and study resource use": 0.28439297719328266,
+    "Incremental effort per additional consequential catch": -2.5176698395266333,
+    "Break-even review volume": "NA — empty denominator or unresolved estimate",
+    "Replay authoring-time threshold": "NA — empty denominator or unresolved estimate",
+    "Repeat and unedited-report sensitivity": "NA — repeat block omitted or overall figure only"
+  },
+  "per_dataset": {
+    "portal": {
+      "Corpus and execution coverage": 144,
+      "Verified consequential catches": 0.65625,
+      "Paired gains, lost catches, and quantitative upper bounds": 18.75,
+      "Consequential false releases": 0.21875,
+      "False flags and escalation burden": 81,
+      "Wrong council agreement": "NA — see overall raw council agreement",
+      "Solo council member performance and comparison with the best single member": "NA — see overall solo council comparison",
+      "Replay coverage and use": "NA — no in-scope discrepancies or overall figure only",
+      "Review and study resource use": 0.26789649864582665,
+      "Incremental effort per additional consequential catch": "NA — no resolved two-upgrade efficiency estimate for this split or mix",
+      "Break-even review volume": "NA — no resolved two-upgrade efficiency estimate for this split or mix",
+      "Replay authoring-time threshold": "NA — no resolved two-upgrade efficiency estimate for this split or mix",
+      "Repeat and unedited-report sensitivity": "NA — repeat block omitted or overall figure only"
+    },
+    "beam": {
+      "Corpus and execution coverage": 144,
+      "Verified consequential catches": 0.625,
+      "Paired gains, lost catches, and quantitative upper bounds": 22.22222222222222,
+      "Consequential false releases": 0.3020833333333333,
+      "False flags and escalation burden": 75,
+      "Wrong council agreement": "NA — see overall raw council agreement",
+      "Solo council member performance and comparison with the best single member": "NA — see overall solo council comparison",
+      "Replay coverage and use": "NA — no in-scope discrepancies or overall figure only",
+      "Review and study resource use": 0.3008894557407386,
+      "Incremental effort per additional consequential catch": "NA — no resolved two-upgrade efficiency estimate for this split or mix",
+      "Break-even review volume": "NA — no resolved two-upgrade efficiency estimate for this split or mix",
+      "Replay authoring-time threshold": "NA — no resolved two-upgrade efficiency estimate for this split or mix",
+      "Repeat and unedited-report sensitivity": "NA — repeat block omitted or overall figure only"
+    }
+  },
+  "notes": "Tier 2 primary first trials only. Headline metrics refer to replay assistance and the replay-minus-council bound. Separate paired estimates, trial denominators, cost components, and conditional scenarios are in the sealed summary. Human effort and natural error prevalence were unmeasured.",
+  "comparators": {
+    "S": {
+      "metrics": {
+        "sensitivity": 0.4895833333333333,
+        "false_releases": 0.3125,
+        "false_flags": 0.14583333333333334
+      },
+      "notes": "Tier 2 primary first trials"
+    },
+    "C": {
+      "metrics": {
+        "sensitivity": 0.453125,
+        "false_releases": 0.2916666666666667,
+        "false_flags": 0.020833333333333332
+      },
+      "notes": "Tier 2 primary first trials"
+    },
+    "R": {
+      "metrics": {
+        "sensitivity": 0.640625,
+        "false_releases": 0.2604166666666667,
+        "false_flags": 0.125
+      },
+      "notes": "Tier 2 primary first trials"
+    },
+    "Astra": {
+      "metrics": {
+        "sensitivity": 0.65625,
+        "false_releases": 0.19791666666666666,
+        "false_flags": 0.125
+      },
+      "notes": "Tier 2 primary first trials"
+    },
+    "Terra": {
+      "metrics": {
+        "sensitivity": 0.0,
+        "false_releases": 0.5104166666666666,
+        "false_flags": 0.041666666666666664
+      },
+      "notes": "Tier 2 primary first trials"
+    }
+  },
+  "denominators": {
+    "primary_fixtures": 96,
+    "primary_and_strata": {
+      "all": {
+        "screened": 288,
+        "faulty": 192,
+        "clean": 96
+      },
+      "beam": {
+        "screened": 144,
+        "faulty": 96,
+        "clean": 48
+      },
+      "portal": {
+        "screened": 144,
+        "faulty": 96,
+        "clean": 48
+      },
+      "clean": {
+        "screened": 96,
+        "faulty": 0,
+        "clean": 96
+      },
+      "covered": {
+        "screened": 96,
+        "faulty": 96,
+        "clean": 0
+      },
+      "uncovered": {
+        "screened": 96,
+        "faulty": 96,
+        "clean": 0
+      },
+      "false_pass": {
+        "screened": 96,
+        "faulty": 96,
+        "clean": 0
+      },
+      "false_fail": {
+        "screened": 96,
+        "faulty": 96,
+        "clean": 0
+      },
+      "uncovered_same_observable_different_combination": {
+        "screened": 96,
+        "faulty": 96,
+        "clean": 0
+      },
+      "beam/clean": {
+        "screened": 48,
+        "faulty": 0,
+        "clean": 48
+      },
+      "beam/covered": {
+        "screened": 48,
+        "faulty": 48,
+        "clean": 0
+      },
+      "beam/uncovered": {
+        "screened": 48,
+        "faulty": 48,
+        "clean": 0
+      },
+      "portal/clean": {
+        "screened": 48,
+        "faulty": 0,
+        "clean": 48
+      },
+      "portal/covered": {
+        "screened": 48,
+        "faulty": 48,
+        "clean": 0
+      },
+      "portal/uncovered": {
+        "screened": 48,
+        "faulty": 48,
+        "clean": 0
+      },
+      "mechanism/near_threshold": {
+        "screened": 192,
+        "faulty": 192,
+        "clean": 0
+      },
+      "reference_margin/0.02_to_0.05_inclusive": {
+        "screened": 192,
+        "faulty": 192,
+        "clean": 0
+      },
+      "reference_margin/above_0.05": {
+        "screened": 0,
+        "faulty": 0,
+        "clean": 0
+      }
+    }
+  }
+}

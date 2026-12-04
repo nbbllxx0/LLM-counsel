@@ -1,0 +1,6 @@
+{
+  "subset_command": "python bench.py hard-dev --fixture-seed 83017 --order-seed 83019 --out runs/dev",
+  "full_command": "cmd.exe /d /c \"python bench.py hard-dry-run --fixture-seed 83037 --order-seed 83039 --bootstrap-seed 73063 --dev runs/dev --out runs/dry && python bench.py hard-full --fixture-seed 83037 --order-seed 83039 --freeze runs/dev/freeze.json --approval approvals/full.json --out runs/full && python bench.py score --input runs/full --bootstrap-seed 73063\"",
+  "subset_results": "results/subset.json",
+  "full_results": "results/full.json"
+}

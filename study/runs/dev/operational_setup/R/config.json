@@ -1,0 +1,24 @@
+{
+  "slots": [
+    "R"
+  ],
+  "extraction": {
+    "claim_id": "SVC-D",
+    "combination": "SVC",
+    "observable_key": "D"
+  },
+  "worker": "replay_worker.py",
+  "failed_replay": "ABSTAIN",
+  "table_field": "submitted_response_table",
+  "models": {
+    "R": [
+      "codex",
+      "gpt-6.1-sol",
+      "low",
+      1000
+    ]
+  },
+  "cli_versions": {
+    "codex": "codex-cli 0.170.0"
+  }
+}

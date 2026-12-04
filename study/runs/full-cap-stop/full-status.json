@@ -1,0 +1,173 @@
+{
+  "metrics": {
+    "Corpus and execution coverage": 0,
+    "Verified consequential catches": "NA - binding per-call CPU cap stopped collection before sealing",
+    "Paired gains, lost catches, and quantitative upper bounds": "NA - binding per-call CPU cap stopped collection before sealing",
+    "Consequential false releases": "NA - binding per-call CPU cap stopped collection before sealing",
+    "False flags and escalation burden": "NA - binding per-call CPU cap stopped collection before sealing",
+    "Wrong council agreement": "NA - binding per-call CPU cap stopped collection before sealing",
+    "Solo council member performance and comparison with the best single member": "NA - binding per-call CPU cap stopped collection before sealing",
+    "Replay coverage and use": "NA - binding per-call CPU cap stopped collection before sealing",
+    "Review and study resource use": "NA - binding per-call CPU cap stopped collection before sealing",
+    "Incremental effort per additional consequential catch": "NA - binding per-call CPU cap stopped collection before sealing",
+    "Break-even review volume": "NA - binding per-call CPU cap stopped collection before sealing",
+    "Replay authoring-time threshold": "NA - binding per-call CPU cap stopped collection before sealing",
+    "Repeat and unedited-report sensitivity": "NA - binding per-call CPU cap stopped collection before sealing"
+  },
+  "per_dataset": {
+    "portal": {
+      "Corpus and execution coverage": 0,
+      "Verified consequential catches": "NA - binding per-call CPU cap stopped collection before sealing",
+      "Paired gains, lost catches, and quantitative upper bounds": "NA - binding per-call CPU cap stopped collection before sealing",
+      "Consequential false releases": "NA - binding per-call CPU cap stopped collection before sealing",
+      "False flags and escalation burden": "NA - binding per-call CPU cap stopped collection before sealing",
+      "Wrong council agreement": "NA - binding per-call CPU cap stopped collection before sealing",
+      "Solo council member performance and comparison with the best single member": "NA - binding per-call CPU cap stopped collection before sealing",
+      "Replay coverage and use": "NA - binding per-call CPU cap stopped collection before sealing",
+      "Review and study resource use": "NA - binding per-call CPU cap stopped collection before sealing",
+      "Incremental effort per additional consequential catch": "NA - binding per-call CPU cap stopped collection before sealing",
+      "Break-even review volume": "NA - binding per-call CPU cap stopped collection before sealing",
+      "Replay authoring-time threshold": "NA - binding per-call CPU cap stopped collection before sealing",
+      "Repeat and unedited-report sensitivity": "NA - binding per-call CPU cap stopped collection before sealing"
+    },
+    "beam": {
+      "Corpus and execution coverage": 0,
+      "Verified consequential catches": "NA - binding per-call CPU cap stopped collection before sealing",
+      "Paired gains, lost catches, and quantitative upper bounds": "NA - binding per-call CPU cap stopped collection before sealing",
+      "Consequential false releases": "NA - binding per-call CPU cap stopped collection before sealing",
+      "False flags and escalation burden": "NA - binding per-call CPU cap stopped collection before sealing",
+      "Wrong council agreement": "NA - binding per-call CPU cap stopped collection before sealing",
+      "Solo council member performance and comparison with the best single member": "NA - binding per-call CPU cap stopped collection before sealing",
+      "Replay coverage and use": "NA - binding per-call CPU cap stopped collection before sealing",
+      "Review and study resource use": "NA - binding per-call CPU cap stopped collection before sealing",
+      "Incremental effort per additional consequential catch": "NA - binding per-call CPU cap stopped collection before sealing",
+      "Break-even review volume": "NA - binding per-call CPU cap stopped collection before sealing",
+      "Replay authoring-time threshold": "NA - binding per-call CPU cap stopped collection before sealing",
+      "Repeat and unedited-report sensitivity": "NA - binding per-call CPU cap stopped collection before sealing"
+    }
+  },
+  "notes": "Held-out collection stopped at a binding model-call CPU cap. The aggregate coverage metric counts sealed primary trials. Completed unsealed trials are recorded separately as execution coverage.",
+  "scheduled_primary": {
+    "fixtures": 24,
+    "first_trials": 72,
+    "producer_calls": 24,
+    "reviewer_calls": 288
+  },
+  "unsealed_coverage": {
+    "completed_primary_trials": 0,
+    "completed_primary_by_family": {
+      "portal": 0,
+      "beam": 0
+    },
+    "attempted_calls": {
+      "producer": 1
+    },
+    "combination_and_replay_solves": {
+      "production": 72,
+      "reference": 72,
+      "replay": 0
+    },
+    "failures_by_role": {
+      "producer": {
+        "timeout": 1
+      }
+    },
+    "calls_with_reported_tokens": 0
+  },
+  "recorded_live_spend": {
+    "overall": {
+      "wall_s": 36.627691900030186,
+      "cpu_s": 16.203125,
+      "calls": 1,
+      "solves": 144,
+      "token_telemetry_calls": 0
+    },
+    "by_stage": {
+      "corpus": {
+        "wall_s": 36.627691900030186,
+        "cpu_s": 16.203125,
+        "calls": 1,
+        "solves": 144,
+        "token_telemetry_calls": 0
+      }
+    },
+    "by_unit": {
+      "codex_tool_catalog": {
+        "wall_s": 0.037246500003675465,
+        "cpu_s": 0.109375,
+        "calls": 0,
+        "solves": 0,
+        "token_telemetry_calls": 0
+      },
+      "production_portal": {
+        "wall_s": 0.00894940000580391,
+        "cpu_s": 0.0,
+        "calls": 0,
+        "solves": 36,
+        "token_telemetry_calls": 0
+      },
+      "reference_portal": {
+        "wall_s": 0.0077594000031240284,
+        "cpu_s": 0.0,
+        "calls": 0,
+        "solves": 36,
+        "token_telemetry_calls": 0
+      },
+      "production_beam": {
+        "wall_s": 0.009899600023345556,
+        "cpu_s": 0.0,
+        "calls": 0,
+        "solves": 36,
+        "token_telemetry_calls": 0
+      },
+      "reference_beam": {
+        "wall_s": 0.007700499991187826,
+        "cpu_s": 0.0,
+        "calls": 0,
+        "solves": 36,
+        "token_telemetry_calls": 0
+      },
+      "producer_overhead": {
+        "wall_s": 0.0003775000004679896,
+        "cpu_s": 0.0,
+        "calls": 0,
+        "solves": 0,
+        "token_telemetry_calls": 0
+      },
+      "call_producer": {
+        "wall_s": 36.55575900000258,
+        "cpu_s": 16.09375,
+        "calls": 1,
+        "solves": 0,
+        "token_telemetry_calls": 0
+      }
+    },
+    "tokens": {},
+    "clock_scope": "Sequential unit wall time and local CPU for the Python runner plus directly launched CLI and replay processes"
+  },
+  "binding_approved_totals": {
+    "calls": 456,
+    "wall_s": 11624.967006827299,
+    "cpu_s": 370.01953125
+  },
+  "stop": {
+    "reason": "Model call exceeded the cap at corpus/call_producer: 16.093750000 vs 0.796875000 cpu_s",
+    "unit": "call_producer",
+    "observed": {
+      "wall_s": 36.55575900000258,
+      "cpu_s": 16.09375
+    },
+    "cap": {
+      "wall_s": 36.75566699999763,
+      "cpu_s": 0.796875
+    },
+    "cpu_s_excess": 15.296875
+  },
+  "optional_coverage": {
+    "repeat_trials_scheduled": 12,
+    "repeat_trials_completed": 0,
+    "unedited_trials_maximum": 24,
+    "unedited_trials_completed": 0,
+    "eligible_unedited_proposals": "NA - producer corpus was incomplete"
+  }
+}

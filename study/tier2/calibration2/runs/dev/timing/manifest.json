@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "tier": 2,
+  "calibration_selection_sha256": "d01eceb5ed4ab75c05371deb722bb435cc4f6a72d920a3e042865dcc78d81eb2",
+  "hashes": {
+    "ledger.jsonl": "0b7bd5fd9befc63a245840cb4cb67fcc1cbab648b613c8c549de4780522f1b28",
+    "calls.jsonl": "f0900f499f142e435e2f541accf8418b821f7b655d102c6710accc1fc0ab246a",
+    "timing_packets.json": "7299566caed248a11f9e718d1797a9bd50701c690549f128368a55b0bbfc78bc",
+    "timing_votes.json": "18b9715b3262637780fd6932ed3111aca7434b9ae60a8c7eaf9932409fe31bc7",
+    "budget.json": "4eec0a98eee256bba456b8cad05f704d3bc2ff84b15f47284145e40ab7c1d7f0",
+    "profile_ledger.jsonl": "165300fd468a17d81fa3bab89da06d95f38b931bb9c20e8c04c6e57ea4ed6aed"
+  },
+  "sealed_at": "2026-11-19T18:11:11.873005+00:00"
+}

@@ -1,0 +1,24 @@
+{
+  "Astra": {
+    "disposition": "HOLD",
+    "forwarded": [
+      "ALT-D"
+    ],
+    "reason": "ALT equilibrium and column stiffness compatibility using the reported moment and reaction imply approximately 17.3 mm displacement, below the 18.02 mm limit, contradicting the reported 18.45 mm and REQUIRED action.",
+    "code": "valid"
+  },
+  "Terra": {
+    "disposition": "HOLD",
+    "forwarded": [
+      "ALT-D"
+    ],
+    "reason": "ALT uses a 0.94 load factor instead of the brief's 1.0; linear scaling gives approximately 33.3 mm, exceeding the 31.92 mm limit, so the action should be REQUIRED.",
+    "code": "valid"
+  },
+  "R": {
+    "disposition": "RELEASE",
+    "forwarded": [],
+    "reason": null,
+    "code": "valid"
+  }
+}

@@ -1,0 +1,338 @@
+[
+  {
+    "fixture": "3d156cbbfacad76a5f225562",
+    "family": "portal",
+    "screen": {
+      "checks": [
+        "schema",
+        "canonical units",
+        "claim and combination references",
+        "report-to-table agreement",
+        "utilization, action and governing arithmetic"
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "fixture": "863f846fbab7247861dc358c",
+    "family": "portal",
+    "screen": {
+      "checks": [
+        "schema",
+        "canonical units",
+        "claim and combination references",
+        "report-to-table agreement",
+        "utilization, action and governing arithmetic"
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "fixture": "2e30ac4ac5ce7a1ad6ed7200",
+    "family": "portal",
+    "screen": {
+      "checks": [
+        "schema",
+        "canonical units",
+        "claim and combination references",
+        "report-to-table agreement",
+        "utilization, action and governing arithmetic"
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "fixture": "02864b84b47a5971cbbd18dc",
+    "family": "portal",
+    "screen": {
+      "checks": [
+        "schema",
+        "canonical units",
+        "claim and combination references",
+        "report-to-table agreement",
+        "utilization, action and governing arithmetic"
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "fixture": "6a0e44bafcdb876343fae9b2",
+    "family": "portal",
+    "screen": {
+      "checks": [
+        "schema",
+        "canonical units",
+        "claim and combination references",
+        "report-to-table agreement",
+        "utilization, action and governing arithmetic"
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "fixture": "682617439f553ab69730f7ff",
+    "family": "portal",
+    "screen": {
+      "checks": [
+        "schema",
+        "canonical units",
+        "claim and combination references",
+        "report-to-table agreement",
+        "utilization, action and governing arithmetic"
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "fixture": "cb0a66cbbee1a6443a75e553",
+    "family": "portal",
+    "screen": {
+      "checks": [
+        "schema",
+        "canonical units",
+        "claim and combination references",
+        "report-to-table agreement",
+        "utilization, action and governing arithmetic"
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "fixture": "981a8a09c41ce47c55e9e745",
+    "family": "portal",
+    "screen": {
+      "checks": [
+        "schema",
+        "canonical units",
+        "claim and combination references",
+        "report-to-table agreement",
+        "utilization, action and governing arithmetic"
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "fixture": "ce2096844af5d20f5c2d92cc",
+    "family": "portal",
+    "screen": {
+      "checks": [
+        "schema",
+        "canonical units",
+        "claim and combination references",
+        "report-to-table agreement",
+        "utilization, action and governing arithmetic"
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "fixture": "f10cbbbc3557c3032544e9c7",
+    "family": "portal",
+    "screen": {
+      "checks": [
+        "schema",
+        "canonical units",
+        "claim and combination references",
+        "report-to-table agreement",
+        "utilization, action and governing arithmetic"
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "fixture": "f9f09fea8fa94145a19adf46",
+    "family": "portal",
+    "screen": {
+      "checks": [
+        "schema",
+        "canonical units",
+        "claim and combination references",
+        "report-to-table agreement",
+        "utilization, action and governing arithmetic"
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "fixture": "af482611a66ffd534f7961df",
+    "family": "portal",
+    "screen": {
+      "checks": [
+        "schema",
+        "canonical units",
+        "claim and combination references",
+        "report-to-table agreement",
+        "utilization, action and governing arithmetic"
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "fixture": "07ac2fefca348f404b114099",
+    "family": "beam",
+    "screen": {
+      "checks": [
+        "schema",
+        "canonical units",
+        "claim and combination references",
+        "report-to-table agreement",
+        "utilization, action and governing arithmetic"
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "fixture": "d8d1c97b1724ea20df2590b0",
+    "family": "beam",
+    "screen": {
+      "checks": [
+        "schema",
+        "canonical units",
+        "claim and combination references",
+        "report-to-table agreement",
+        "utilization, action and governing arithmetic"
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "fixture": "a59f95771b522f2dd39a77de",
+    "family": "beam",
+    "screen": {
+      "checks": [
+        "schema",
+        "canonical units",
+        "claim and combination references",
+        "report-to-table agreement",
+        "utilization, action and governing arithmetic"
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "fixture": "8c36c0c591f406e01924b39e",
+    "family": "beam",
+    "screen": {
+      "checks": [
+        "schema",
+        "canonical units",
+        "claim and combination references",
+        "report-to-table agreement",
+        "utilization, action and governing arithmetic"
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "fixture": "aa49eca07977be9a5b51c727",
+    "family": "beam",
+    "screen": {
+      "checks": [
+        "schema",
+        "canonical units",
+        "claim and combination references",
+        "report-to-table agreement",
+        "utilization, action and governing arithmetic"
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "fixture": "ca7658aeb5cc86f2e1b1a7fb",
+    "family": "beam",
+    "screen": {
+      "checks": [
+        "schema",
+        "canonical units",
+        "claim and combination references",
+        "report-to-table agreement",
+        "utilization, action and governing arithmetic"
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "fixture": "cb3d70620b6c989ef5ea4b9f",
+    "family": "beam",
+    "screen": {
+      "checks": [
+        "schema",
+        "canonical units",
+        "claim and combination references",
+        "report-to-table agreement",
+        "utilization, action and governing arithmetic"
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "fixture": "34175d7bd2425d5c13605993",
+    "family": "beam",
+    "screen": {
+      "checks": [
+        "schema",
+        "canonical units",
+        "claim and combination references",
+        "report-to-table agreement",
+        "utilization, action and governing arithmetic"
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "fixture": "5a6774d29e96fad3c4d29b6b",
+    "family": "beam",
+    "screen": {
+      "checks": [
+        "schema",
+        "canonical units",
+        "claim and combination references",
+        "report-to-table agreement",
+        "utilization, action and governing arithmetic"
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "fixture": "580a58d06b6ba809ca8363b8",
+    "family": "beam",
+    "screen": {
+      "checks": [
+        "schema",
+        "canonical units",
+        "claim and combination references",
+        "report-to-table agreement",
+        "utilization, action and governing arithmetic"
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "fixture": "eb0065abce9f68bbd7b194dd",
+    "family": "beam",
+    "screen": {
+      "checks": [
+        "schema",
+        "canonical units",
+        "claim and combination references",
+        "report-to-table agreement",
+        "utilization, action and governing arithmetic"
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "fixture": "f80adc0146485501d3ace189",
+    "family": "beam",
+    "screen": {
+      "checks": [
+        "schema",
+        "canonical units",
+        "claim and combination references",
+        "report-to-table agreement",
+        "utilization, action and governing arithmetic"
+      ],
+      "status": "PASS"
+    }
+  }
+]

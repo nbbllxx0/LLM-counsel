@@ -1,0 +1,46 @@
+{
+  "B1b": {
+    "metrics": {},
+    "per_dataset": {},
+    "notes": "Optional receipt-cue control deferred to an author decision. Matched cue-only, status, numerical and misleading receipts would require new subject calls under a separately authorized design. B1 addresses attribution within the current design."
+  },
+  "B11": {
+    "metrics": {
+      "Consequential false releases": 0.5208333333333334,
+      "bootstrap draws": 10000,
+      "R minus S false-release difference (percentage points)": 8.333333333333332,
+      "R minus S paired 95% lower limit (percentage points)": -5.208333333333334,
+      "R minus S paired 95% upper limit (percentage points)": 21.875,
+      "R-only releases versus S": 27,
+      "S-only releases versus R": 19,
+      "Both release in R minus S": 23,
+      "Neither releases in R minus S": 27,
+      "R minus C false-release difference (percentage points)": 14.583333333333334,
+      "R minus C paired 95% lower limit (percentage points)": 2.083333333333333,
+      "R minus C paired 95% upper limit (percentage points)": 27.083333333333332,
+      "R-only releases versus C": 28,
+      "C-only releases versus R": 14,
+      "Both release in R minus C": 22,
+      "Neither releases in R minus C": 32
+    },
+    "per_dataset": {
+      "Tier 2 unchecked faults": {
+        "fixtures": 96,
+        "faulty reports": 96,
+        "reports with matching receipts": 96,
+        "S false releases": 42,
+        "C false releases": 36,
+        "R false releases": 50,
+        "S false-release rate": 0.4375,
+        "C false-release rate": 0.375,
+        "R false-release rate": 0.5208333333333334
+      }
+    },
+    "notes": "Consequential false releases is the R rate on unchecked Tier 2 faults. Contrasts use the frozen paired percentile bootstrap over whole fixtures within family. A positive difference means more false releases under R. The R–S interval spans zero and the R–C interval is positive. All R receipts matched on these reports. The contrasts compare complete policies and cannot identify the effect of the matching cue. Reproduced against the sealed summary with zero model calls or solves. Per-report inputs are in results/revision_b11_observations.jsonl."
+  },
+  "B22": {
+    "metrics": {},
+    "per_dataset": {},
+    "notes": "Out of the fixed design. A homogeneous council of three samples from the strongest model would require a new roster and subject calls. B3 scopes the comparison to the tested heterogeneous council."
+  }
+}

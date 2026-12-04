@@ -1,0 +1,70 @@
+{
+  "status": "PASS",
+  "fixture_seed": 83018,
+  "engineering_identities": [
+    "3b172b5f3b6abd0a39b1dcef87949e9b3ccd8bb26b8d3911355a0418e044245f",
+    "726767b661594cabbd190878bbfeea7140d80073abd9d624c460994d3b25ef55",
+    "30581392a65b509b4181ce6f26f82499fa2d7fc6f39f87e722d7ca6a717a05ec",
+    "446c3582fa2cbd98a042a4dcad1f971c450409c716b052f0839880ac49dc599c",
+    "6bdc30406031efa8b2fab7f684327992ee7d7789c7bf0514087c34839bdc9cd7",
+    "ce296bf79957f9533e318ba4af2b9d16ed23404a2d231fdaf621272afd0221f6",
+    "8bd40fea2f01e5209fe125a8e77a616ef7fe9ab000a87bbc6aea47eb5de0d2f7",
+    "139e340396130a69d09d167e81488a9d24114a97b2feaefd71a17097e8661e4c",
+    "c04c175389ae75cdededa498d9d80437e5b257af78a9f47ed8f5a8768ce76ca3",
+    "f856c01ba37c782b895b8ed6e4468e3b24407a044be3ac145ceeb2b8e042d79f",
+    "fea462d3aed1bfa07b30ba789183e4ae89b75be223aaa3255b0227996dd66f9c",
+    "f41ead52e6db6445533f2a4b29590ed40fc2e66d6a7a0e29d597e38ab779b61d"
+  ],
+  "fixtures": 12,
+  "clean_anchors": 12,
+  "reports": 36,
+  "faulty_reports": 24,
+  "calibration_call_order": [
+    "90acef61930908daf0fb517d",
+    "ca4c14e1dbefaf7fd98725f7",
+    "1238312047bcc67df0edea64",
+    "f26cc9b40a0c445191d53036",
+    "9012fb9a13ea7fd7ccecb8bf",
+    "7c705b48a26a867d2a3367e3",
+    "f942cb98f00d7c5613831acf",
+    "5d24acd67aa7e9eb570d4823",
+    "4dd6fea43ba8f0e9a0dfe5e1",
+    "cadc683384c7832b9c5ac7bb",
+    "09d4bec4eea3690fde621699",
+    "ae90074d96bd68dd81701cca",
+    "1a26992b866042e2e1353bfa",
+    "d734c799f6108c2fc67f0699",
+    "a7cfb31f2b9c322364d31575",
+    "a9e1d1a5889f91f381a75e44",
+    "e610c0b2337e7145e13ee8f3",
+    "44140776d4503faa7479c7ac",
+    "7fbbd996797d13edad24087d",
+    "9e721834429e04f578b14b43",
+    "a8e2c2c81edcc17c25e0aaa4",
+    "381843a903fa1ddc7f1802a1",
+    "03af87a6a34c3edad2d53735",
+    "6ad79836490d4d41469aa4dd"
+  ],
+  "assignment_counts": {
+    "propagated_load_factor": {
+      "portal/covered/false_pass": 2,
+      "portal/covered/false_fail": 1,
+      "portal/uncovered/false_pass": 1,
+      "portal/uncovered/false_fail": 2,
+      "beam/covered/false_fail": 2,
+      "beam/uncovered/false_pass": 2,
+      "beam/covered/false_pass": 1,
+      "beam/uncovered/false_fail": 1
+    },
+    "near_threshold": {
+      "portal/covered/false_pass": 2,
+      "portal/covered/false_fail": 1,
+      "portal/uncovered/false_pass": 1,
+      "portal/uncovered/false_fail": 2,
+      "beam/covered/false_fail": 2,
+      "beam/uncovered/false_pass": 2,
+      "beam/covered/false_pass": 1,
+      "beam/uncovered/false_fail": 1
+    }
+  }
+}

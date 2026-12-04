@@ -1,0 +1,80 @@
+{
+  "units": {
+    "arm_overhead_C": {
+      "wall_s": 1.0,
+      "cpu_s": 1.0
+    },
+    "arm_overhead_R": {
+      "wall_s": 1.0,
+      "cpu_s": 1.0
+    },
+    "arm_overhead_S": {
+      "wall_s": 1.0,
+      "cpu_s": 1.0
+    },
+    "call_Astra": {
+      "wall_s": 24.575628899998264,
+      "cpu_s": 0.9140625
+    },
+    "call_R": {
+      "wall_s": 22.338178500005597,
+      "cpu_s": 0.5390625
+    },
+    "call_S": {
+      "wall_s": 34.249251600005664,
+      "cpu_s": 0.6328125
+    },
+    "call_Terra": {
+      "wall_s": 17.744660250002198,
+      "cpu_s": 0.609375
+    },
+    "packet_R": {
+      "wall_s": 1.0,
+      "cpu_s": 1.0
+    },
+    "packet_overhead": {
+      "wall_s": 1.0,
+      "cpu_s": 1.0
+    },
+    "review_overhead": {
+      "wall_s": 1.0,
+      "cpu_s": 1.0
+    },
+    "seal_block": {
+      "wall_s": 1.0,
+      "cpu_s": 1.0
+    }
+  },
+  "stages": {
+    "review": {
+      "counts": {
+        "packet_overhead": 12,
+        "review_overhead": 12,
+        "arm_overhead_S": 12,
+        "arm_overhead_C": 12,
+        "arm_overhead_R": 12,
+        "packet_R": 12,
+        "call_S": 12,
+        "call_Astra": 12,
+        "call_Terra": 12,
+        "call_R": 12
+      },
+      "wall_s": 1186.9209198002354,
+      "cpu_s": 33.46875
+    },
+    "sealing": {
+      "counts": {
+        "seal_block": 12
+      },
+      "wall_s": 0.027928800005611265,
+      "cpu_s": 0.00390625
+    }
+  },
+  "total": {
+    "wall_s": 1186.948848600241,
+    "cpu_s": 33.47265625
+  },
+  "slots": 48,
+  "calls": 48,
+  "solves": 0
+}

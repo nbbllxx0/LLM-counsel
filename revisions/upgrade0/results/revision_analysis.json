@@ -1,0 +1,6875 @@
+{
+  "post_hoc": true,
+  "bootstrap": {
+    "draws": 10000,
+    "seed": 73063,
+    "unit": "fixture, resampled within family"
+  },
+  "revision_execution": {
+    "new_model_calls": 0,
+    "new_numerical_solves": 0
+  },
+  "policy_rules": {
+    "receipt_only": "HOLD and forward the checked claim on a valid discrepancy. RELEASE on a valid match. Otherwise ABSTAIN.",
+    "S_with_receipt_override": "Use the discrepancy rule. On a valid match keep the stored S disposition and IDs. Otherwise ABSTAIN.",
+    "either_S_or_Astra_HOLD": "HOLD and forward the union of valid S and Astra HOLD IDs if any. Otherwise keep C.",
+    "any_council_HOLD": "HOLD and forward the union of valid HOLD IDs from all three members if any. Otherwise keep C.",
+    "C_original_Terra_cutoffs": "Use the frozen council rule with ABSTAIN for each recovered original Terra timeout."
+  },
+  "outcomes": {
+    "all": {
+      "denominators": {
+        "screened": 288,
+        "faulty": 192,
+        "clean": 96
+      },
+      "fixtures": 96,
+      "policies": {
+        "S": {
+          "catch": {
+            "count": 94,
+            "denominator": 192,
+            "rate": 0.4895833333333333,
+            "interval": {
+              "low": 0.421875,
+              "high": 0.5572916666666666,
+              "draws": 10000
+            }
+          },
+          "catch_yield": {
+            "count": 94,
+            "denominator": 288,
+            "rate": 0.3263888888888889,
+            "interval": {
+              "low": 0.28125,
+              "high": 0.3715277777777778,
+              "draws": 10000
+            }
+          },
+          "false_release": {
+            "count": 60,
+            "denominator": 192,
+            "rate": 0.3125,
+            "interval": {
+              "low": 0.2552083333333333,
+              "high": 0.3697916666666667,
+              "draws": 10000
+            }
+          },
+          "false_hold": {
+            "count": 14,
+            "denominator": 96,
+            "rate": 0.14583333333333334,
+            "interval": {
+              "low": 0.08333333333333333,
+              "high": 0.21875,
+              "draws": 10000
+            }
+          },
+          "triage": {
+            "count": 151,
+            "denominator": 288,
+            "rate": 0.5243055555555556,
+            "interval": {
+              "low": 0.4756944444444444,
+              "high": 0.5729166666666666,
+              "draws": 10000
+            }
+          },
+          "ids": {
+            "count": 124,
+            "denominator": 288,
+            "rate": 0.4305555555555556,
+            "interval": {
+              "low": 0.3784722222222222,
+              "high": 0.4826388888888889,
+              "draws": 10000
+            }
+          },
+          "abstain": {
+            "count": 27,
+            "denominator": 288,
+            "rate": 0.09375,
+            "interval": {
+              "low": 0.06241319444444452,
+              "high": 0.1284722222222222,
+              "draws": 10000
+            }
+          },
+          "correct_ids_on_fault": {
+            "count": 16,
+            "denominator": 192,
+            "rate": 0.08333333333333333
+          },
+          "abstain_faulty": {
+            "count": 22,
+            "denominator": 192,
+            "rate": 0.11458333333333333
+          },
+          "abstain_clean": {
+            "count": 5,
+            "denominator": 96,
+            "rate": 0.052083333333333336
+          },
+          "triage_zero_ids": {
+            "count": 27,
+            "denominator": 288,
+            "rate": 0.09375
+          },
+          "dispositions": {
+            "ABSTAIN": 27,
+            "RELEASE": 137,
+            "HOLD": 124
+          }
+        },
+        "C": {
+          "catch": {
+            "count": 87,
+            "denominator": 192,
+            "rate": 0.453125,
+            "interval": {
+              "low": 0.3854166666666667,
+              "high": 0.5208333333333334,
+              "draws": 10000
+            }
+          },
+          "catch_yield": {
+            "count": 87,
+            "denominator": 288,
+            "rate": 0.3020833333333333,
+            "interval": {
+              "low": 0.2569444444444444,
+              "high": 0.3472222222222222,
+              "draws": 10000
+            }
+          },
+          "false_release": {
+            "count": 56,
+            "denominator": 192,
+            "rate": 0.2916666666666667,
+            "interval": {
+              "low": 0.23958333333333334,
+              "high": 0.34375,
+              "draws": 10000
+            }
+          },
+          "false_hold": {
+            "count": 2,
+            "denominator": 96,
+            "rate": 0.020833333333333332,
+            "interval": {
+              "low": 0.0,
+              "high": 0.052083333333333336,
+              "draws": 10000
+            }
+          },
+          "triage": {
+            "count": 154,
+            "denominator": 288,
+            "rate": 0.5347222222222222,
+            "interval": {
+              "low": 0.4930555555555556,
+              "high": 0.5763888888888888,
+              "draws": 10000
+            }
+          },
+          "ids": {
+            "count": 119,
+            "denominator": 288,
+            "rate": 0.4131944444444444,
+            "interval": {
+              "low": 0.3472222222222222,
+              "high": 0.4791666666666667,
+              "draws": 10000
+            }
+          },
+          "abstain": {
+            "count": 62,
+            "denominator": 288,
+            "rate": 0.2152777777777778,
+            "interval": {
+              "low": 0.1736111111111111,
+              "high": 0.2604166666666667,
+              "draws": 10000
+            }
+          },
+          "correct_ids_on_fault": {
+            "count": 29,
+            "denominator": 192,
+            "rate": 0.15104166666666666
+          },
+          "abstain_faulty": {
+            "count": 46,
+            "denominator": 192,
+            "rate": 0.23958333333333334
+          },
+          "abstain_clean": {
+            "count": 16,
+            "denominator": 96,
+            "rate": 0.16666666666666666
+          },
+          "triage_zero_ids": {
+            "count": 62,
+            "denominator": 288,
+            "rate": 0.2152777777777778
+          },
+          "dispositions": {
+            "ABSTAIN": 62,
+            "RELEASE": 134,
+            "HOLD": 92
+          }
+        },
+        "R": {
+          "catch": {
+            "count": 123,
+            "denominator": 192,
+            "rate": 0.640625,
+            "interval": {
+              "low": 0.5989583333333334,
+              "high": 0.6875,
+              "draws": 10000
+            }
+          },
+          "catch_yield": {
+            "count": 123,
+            "denominator": 288,
+            "rate": 0.4270833333333333,
+            "interval": {
+              "low": 0.3993055555555556,
+              "high": 0.4583333333333333,
+              "draws": 10000
+            }
+          },
+          "false_release": {
+            "count": 50,
+            "denominator": 192,
+            "rate": 0.2604166666666667,
+            "interval": {
+              "low": 0.21354166666666666,
+              "high": 0.3072916666666667,
+              "draws": 10000
+            }
+          },
+          "false_hold": {
+            "count": 12,
+            "denominator": 96,
+            "rate": 0.125,
+            "interval": {
+              "low": 0.0625,
+              "high": 0.19791666666666666,
+              "draws": 10000
+            }
+          },
+          "triage": {
+            "count": 156,
+            "denominator": 288,
+            "rate": 0.5416666666666666,
+            "interval": {
+              "low": 0.5034722222222222,
+              "high": 0.5833333333333334,
+              "draws": 10000
+            }
+          },
+          "ids": {
+            "count": 152,
+            "denominator": 288,
+            "rate": 0.5277777777777778,
+            "interval": {
+              "low": 0.4895833333333333,
+              "high": 0.5694444444444444,
+              "draws": 10000
+            }
+          },
+          "abstain": {
+            "count": 4,
+            "denominator": 288,
+            "rate": 0.013888888888888888,
+            "interval": {
+              "low": 0.003472222222222222,
+              "high": 0.027777777777777776,
+              "draws": 10000
+            }
+          },
+          "correct_ids_on_fault": {
+            "count": 17,
+            "denominator": 192,
+            "rate": 0.08854166666666667
+          },
+          "abstain_faulty": {
+            "count": 2,
+            "denominator": 192,
+            "rate": 0.010416666666666666
+          },
+          "abstain_clean": {
+            "count": 2,
+            "denominator": 96,
+            "rate": 0.020833333333333332
+          },
+          "triage_zero_ids": {
+            "count": 4,
+            "denominator": 288,
+            "rate": 0.013888888888888888
+          },
+          "dispositions": {
+            "HOLD": 152,
+            "RELEASE": 132,
+            "ABSTAIN": 4
+          }
+        },
+        "receipt_only": {
+          "catch": {
+            "count": 96,
+            "denominator": 192,
+            "rate": 0.5,
+            "interval": {
+              "low": 0.5,
+              "high": 0.5,
+              "draws": 10000
+            }
+          },
+          "catch_yield": {
+            "count": 96,
+            "denominator": 288,
+            "rate": 0.3333333333333333,
+            "interval": {
+              "low": 0.3333333333333333,
+              "high": 0.3333333333333333,
+              "draws": 10000
+            }
+          },
+          "false_release": {
+            "count": 96,
+            "denominator": 192,
+            "rate": 0.5,
+            "interval": {
+              "low": 0.5,
+              "high": 0.5,
+              "draws": 10000
+            }
+          },
+          "false_hold": {
+            "count": 0,
+            "denominator": 96,
+            "rate": 0.0,
+            "interval": {
+              "low": 0.0,
+              "high": 0.0,
+              "draws": 10000
+            }
+          },
+          "triage": {
+            "count": 96,
+            "denominator": 288,
+            "rate": 0.3333333333333333,
+            "interval": {
+              "low": 0.3333333333333333,
+              "high": 0.3333333333333333,
+              "draws": 10000
+            }
+          },
+          "ids": {
+            "count": 96,
+            "denominator": 288,
+            "rate": 0.3333333333333333,
+            "interval": {
+              "low": 0.3333333333333333,
+              "high": 0.3333333333333333,
+              "draws": 10000
+            }
+          },
+          "abstain": {
+            "count": 0,
+            "denominator": 288,
+            "rate": 0.0,
+            "interval": {
+              "low": 0.0,
+              "high": 0.0,
+              "draws": 10000
+            }
+          },
+          "correct_ids_on_fault": {
+            "count": 0,
+            "denominator": 192,
+            "rate": 0.0
+          },
+          "abstain_faulty": {
+            "count": 0,
+            "denominator": 192,
+            "rate": 0.0
+          },
+          "abstain_clean": {
+            "count": 0,
+            "denominator": 96,
+            "rate": 0.0
+          },
+          "triage_zero_ids": {
+            "count": 0,
+            "denominator": 288,
+            "rate": 0.0
+          },
+          "dispositions": {
+            "HOLD": 96,
+            "RELEASE": 192
+          }
+        },
+        "S_with_receipt_override": {
+          "catch": {
+            "count": 125,
+            "denominator": 192,
+            "rate": 0.6510416666666666,
+            "interval": {
+              "low": 0.6041666666666666,
+              "high": 0.6979166666666666,
+              "draws": 10000
+            }
+          },
+          "catch_yield": {
+            "count": 125,
+            "denominator": 288,
+            "rate": 0.4340277777777778,
+            "interval": {
+              "low": 0.4027777777777778,
+              "high": 0.4652777777777778,
+              "draws": 10000
+            }
+          },
+          "false_release": {
+            "count": 42,
+            "denominator": 192,
+            "rate": 0.21875,
+            "interval": {
+              "low": 0.171875,
+              "high": 0.265625,
+              "draws": 10000
+            }
+          },
+          "false_hold": {
+            "count": 14,
+            "denominator": 96,
+            "rate": 0.14583333333333334,
+            "interval": {
+              "low": 0.08333333333333333,
+              "high": 0.21875,
+              "draws": 10000
+            }
+          },
+          "triage": {
+            "count": 169,
+            "denominator": 288,
+            "rate": 0.5868055555555556,
+            "interval": {
+              "low": 0.5451388888888888,
+              "high": 0.6284722222222222,
+              "draws": 10000
+            }
+          },
+          "ids": {
+            "count": 153,
+            "denominator": 288,
+            "rate": 0.53125,
+            "interval": {
+              "low": 0.4930555555555556,
+              "high": 0.5729166666666666,
+              "draws": 10000
+            }
+          },
+          "abstain": {
+            "count": 16,
+            "denominator": 288,
+            "rate": 0.05555555555555555,
+            "interval": {
+              "low": 0.03125,
+              "high": 0.08333333333333333,
+              "draws": 10000
+            }
+          },
+          "correct_ids_on_fault": {
+            "count": 14,
+            "denominator": 192,
+            "rate": 0.07291666666666667
+          },
+          "abstain_faulty": {
+            "count": 11,
+            "denominator": 192,
+            "rate": 0.057291666666666664
+          },
+          "abstain_clean": {
+            "count": 5,
+            "denominator": 96,
+            "rate": 0.052083333333333336
+          },
+          "triage_zero_ids": {
+            "count": 16,
+            "denominator": 288,
+            "rate": 0.05555555555555555
+          },
+          "dispositions": {
+            "HOLD": 153,
+            "RELEASE": 119,
+            "ABSTAIN": 16
+          }
+        },
+        "either_S_or_Astra_HOLD": {
+          "catch": {
+            "count": 152,
+            "denominator": 192,
+            "rate": 0.7916666666666666,
+            "interval": {
+              "low": 0.7395833333333334,
+              "high": 0.84375,
+              "draws": 10000
+            }
+          },
+          "catch_yield": {
+            "count": 152,
+            "denominator": 288,
+            "rate": 0.5277777777777778,
+            "interval": {
+              "low": 0.4930555555555556,
+              "high": 0.5625,
+              "draws": 10000
+            }
+          },
+          "false_release": {
+            "count": 20,
+            "denominator": 192,
+            "rate": 0.10416666666666667,
+            "interval": {
+              "low": 0.0625,
+              "high": 0.14583333333333334,
+              "draws": 10000
+            }
+          },
+          "false_hold": {
+            "count": 24,
+            "denominator": 96,
+            "rate": 0.25,
+            "interval": {
+              "low": 0.16666666666666666,
+              "high": 0.34375,
+              "draws": 10000
+            }
+          },
+          "triage": {
+            "count": 200,
+            "denominator": 288,
+            "rate": 0.6944444444444444,
+            "interval": {
+              "low": 0.6527777777777778,
+              "high": 0.7361111111111112,
+              "draws": 10000
+            }
+          },
+          "ids": {
+            "count": 207,
+            "denominator": 288,
+            "rate": 0.71875,
+            "interval": {
+              "low": 0.6631944444444444,
+              "high": 0.7743055555555556,
+              "draws": 10000
+            }
+          },
+          "abstain": {
+            "count": 12,
+            "denominator": 288,
+            "rate": 0.041666666666666664,
+            "interval": {
+              "low": 0.020833333333333332,
+              "high": 0.06597222222222222,
+              "draws": 10000
+            }
+          },
+          "correct_ids_on_fault": {
+            "count": 30,
+            "denominator": 192,
+            "rate": 0.15625
+          },
+          "abstain_faulty": {
+            "count": 8,
+            "denominator": 192,
+            "rate": 0.041666666666666664
+          },
+          "abstain_clean": {
+            "count": 4,
+            "denominator": 96,
+            "rate": 0.041666666666666664
+          },
+          "triage_zero_ids": {
+            "count": 12,
+            "denominator": 288,
+            "rate": 0.041666666666666664
+          },
+          "dispositions": {
+            "HOLD": 188,
+            "RELEASE": 88,
+            "ABSTAIN": 12
+          }
+        },
+        "any_council_HOLD": {
+          "catch": {
+            "count": 152,
+            "denominator": 192,
+            "rate": 0.7916666666666666,
+            "interval": {
+              "low": 0.7395833333333334,
+              "high": 0.84375,
+              "draws": 10000
+            }
+          },
+          "catch_yield": {
+            "count": 152,
+            "denominator": 288,
+            "rate": 0.5277777777777778,
+            "interval": {
+              "low": 0.4930555555555556,
+              "high": 0.5625,
+              "draws": 10000
+            }
+          },
+          "false_release": {
+            "count": 20,
+            "denominator": 192,
+            "rate": 0.10416666666666667,
+            "interval": {
+              "low": 0.0625,
+              "high": 0.14583333333333334,
+              "draws": 10000
+            }
+          },
+          "false_hold": {
+            "count": 28,
+            "denominator": 96,
+            "rate": 0.2916666666666667,
+            "interval": {
+              "low": 0.20833333333333334,
+              "high": 0.3854166666666667,
+              "draws": 10000
+            }
+          },
+          "triage": {
+            "count": 203,
+            "denominator": 288,
+            "rate": 0.7048611111111112,
+            "interval": {
+              "low": 0.6631944444444444,
+              "high": 0.7465277777777778,
+              "draws": 10000
+            }
+          },
+          "ids": {
+            "count": 219,
+            "denominator": 288,
+            "rate": 0.7604166666666666,
+            "interval": {
+              "low": 0.6979166666666666,
+              "high": 0.8194444444444444,
+              "draws": 10000
+            }
+          },
+          "abstain": {
+            "count": 11,
+            "denominator": 288,
+            "rate": 0.03819444444444445,
+            "interval": {
+              "low": 0.020833333333333332,
+              "high": 0.059027777777777776,
+              "draws": 10000
+            }
+          },
+          "correct_ids_on_fault": {
+            "count": 38,
+            "denominator": 192,
+            "rate": 0.19791666666666666
+          },
+          "abstain_faulty": {
+            "count": 8,
+            "denominator": 192,
+            "rate": 0.041666666666666664
+          },
+          "abstain_clean": {
+            "count": 3,
+            "denominator": 96,
+            "rate": 0.03125
+          },
+          "triage_zero_ids": {
+            "count": 11,
+            "denominator": 288,
+            "rate": 0.03819444444444445
+          },
+          "dispositions": {
+            "HOLD": 192,
+            "RELEASE": 85,
+            "ABSTAIN": 11
+          }
+        },
+        "C_original_Terra_cutoffs": {
+          "catch": {
+            "count": 87,
+            "denominator": 192,
+            "rate": 0.453125,
+            "interval": {
+              "low": 0.3854166666666667,
+              "high": 0.5208333333333334,
+              "draws": 10000
+            }
+          },
+          "catch_yield": {
+            "count": 87,
+            "denominator": 288,
+            "rate": 0.3020833333333333,
+            "interval": {
+              "low": 0.2569444444444444,
+              "high": 0.3472222222222222,
+              "draws": 10000
+            }
+          },
+          "false_release": {
+            "count": 53,
+            "denominator": 192,
+            "rate": 0.2760416666666667,
+            "interval": {
+              "low": 0.22395833333333334,
+              "high": 0.328125,
+              "draws": 10000
+            }
+          },
+          "false_hold": {
+            "count": 2,
+            "denominator": 96,
+            "rate": 0.020833333333333332,
+            "interval": {
+              "low": 0.0,
+              "high": 0.052083333333333336,
+              "draws": 10000
+            }
+          },
+          "triage": {
+            "count": 157,
+            "denominator": 288,
+            "rate": 0.5451388888888888,
+            "interval": {
+              "low": 0.5034722222222222,
+              "high": 0.5868055555555556,
+              "draws": 10000
+            }
+          },
+          "ids": {
+            "count": 119,
+            "denominator": 288,
+            "rate": 0.4131944444444444,
+            "interval": {
+              "low": 0.3472222222222222,
+              "high": 0.4791666666666667,
+              "draws": 10000
+            }
+          },
+          "abstain": {
+            "count": 65,
+            "denominator": 288,
+            "rate": 0.22569444444444445,
+            "interval": {
+              "low": 0.1840277777777778,
+              "high": 0.2708333333333333,
+              "draws": 10000
+            }
+          },
+          "correct_ids_on_fault": {
+            "count": 29,
+            "denominator": 192,
+            "rate": 0.15104166666666666
+          },
+          "abstain_faulty": {
+            "count": 49,
+            "denominator": 192,
+            "rate": 0.2552083333333333
+          },
+          "abstain_clean": {
+            "count": 16,
+            "denominator": 96,
+            "rate": 0.16666666666666666
+          },
+          "triage_zero_ids": {
+            "count": 65,
+            "denominator": 288,
+            "rate": 0.22569444444444445
+          },
+          "dispositions": {
+            "ABSTAIN": 65,
+            "RELEASE": 131,
+            "HOLD": 92
+          }
+        }
+      },
+      "paired": {
+        "R minus C": {
+          "differences": {
+            "catch": {
+              "count": 36,
+              "denominator": 192,
+              "rate": 0.1875,
+              "interval": {
+                "low": 0.109375,
+                "high": 0.2708333333333333,
+                "draws": 10000
+              }
+            },
+            "catch_yield": {
+              "count": 36,
+              "denominator": 288,
+              "rate": 0.125,
+              "interval": {
+                "low": 0.07291666666666667,
+                "high": 0.18055555555555555,
+                "draws": 10000
+              }
+            },
+            "false_release": {
+              "count": -6,
+              "denominator": 192,
+              "rate": -0.03125,
+              "interval": {
+                "low": -0.09895833333333333,
+                "high": 0.036458333333333336,
+                "draws": 10000
+              }
+            },
+            "false_hold": {
+              "count": 10,
+              "denominator": 96,
+              "rate": 0.10416666666666667,
+              "interval": {
+                "low": 0.03125,
+                "high": 0.17708333333333334,
+                "draws": 10000
+              }
+            },
+            "triage": {
+              "count": 2,
+              "denominator": 288,
+              "rate": 0.006944444444444444,
+              "interval": {
+                "low": -0.052083333333333336,
+                "high": 0.06597222222222222,
+                "draws": 10000
+              }
+            },
+            "ids": {
+              "count": 33,
+              "denominator": 288,
+              "rate": 0.11458333333333333,
+              "interval": {
+                "low": 0.034722222222222224,
+                "high": 0.19444444444444445,
+                "draws": 10000
+              }
+            },
+            "abstain": {
+              "count": -58,
+              "denominator": 288,
+              "rate": -0.2013888888888889,
+              "interval": {
+                "low": -0.2465277777777778,
+                "high": -0.15625,
+                "draws": 10000
+              }
+            }
+          },
+          "faulty_cells": {
+            "first_only": 25,
+            "second_only": 61,
+            "both": 62,
+            "neither": 44
+          },
+          "lost_catches": {
+            "incorrect_HOLD": 9,
+            "RELEASE": 15,
+            "ABSTAIN": 1
+          },
+          "bounds": {
+            "R minus C": {
+              "paired_upper_per_100_screened": 18.055555555555554,
+              "zero_event_upper_per_100_screened": null
+            },
+            "C minus R": {
+              "paired_upper_per_100_screened": -7.291666666666667,
+              "zero_event_upper_per_100_screened": null
+            }
+          },
+          "false_release_transitions": {
+            "new": 28,
+            "removed": 34,
+            "both": 22,
+            "neither": 108,
+            "denominator": 192,
+            "difference": -0.03125
+          },
+          "false_hold_transitions": {
+            "new": 12,
+            "removed": 2,
+            "both": 0,
+            "neither": 82,
+            "denominator": 96,
+            "difference": 0.10416666666666667
+          }
+        },
+        "R minus S": {
+          "differences": {
+            "catch": {
+              "count": 29,
+              "denominator": 192,
+              "rate": 0.15104166666666666,
+              "interval": {
+                "low": 0.07291666666666667,
+                "high": 0.22916666666666666,
+                "draws": 10000
+              }
+            },
+            "catch_yield": {
+              "count": 29,
+              "denominator": 288,
+              "rate": 0.10069444444444445,
+              "interval": {
+                "low": 0.04861111111111111,
+                "high": 0.1527777777777778,
+                "draws": 10000
+              }
+            },
+            "false_release": {
+              "count": -10,
+              "denominator": 192,
+              "rate": -0.052083333333333336,
+              "interval": {
+                "low": -0.13020833333333334,
+                "high": 0.020833333333333332,
+                "draws": 10000
+              }
+            },
+            "false_hold": {
+              "count": -2,
+              "denominator": 96,
+              "rate": -0.020833333333333332,
+              "interval": {
+                "low": -0.11484374999999976,
+                "high": 0.07291666666666667,
+                "draws": 10000
+              }
+            },
+            "triage": {
+              "count": 5,
+              "denominator": 288,
+              "rate": 0.017361111111111112,
+              "interval": {
+                "low": -0.04861111111111111,
+                "high": 0.08680555555555555,
+                "draws": 10000
+              }
+            },
+            "ids": {
+              "count": 28,
+              "denominator": 288,
+              "rate": 0.09722222222222222,
+              "interval": {
+                "low": 0.027777777777777776,
+                "high": 0.16666666666666666,
+                "draws": 10000
+              }
+            },
+            "abstain": {
+              "count": -23,
+              "denominator": 288,
+              "rate": -0.0798611111111111,
+              "interval": {
+                "low": -0.11805555555555555,
+                "high": -0.041666666666666664,
+                "draws": 10000
+              }
+            }
+          },
+          "faulty_cells": {
+            "first_only": 21,
+            "second_only": 50,
+            "both": 73,
+            "neither": 48
+          },
+          "lost_catches": {
+            "incorrect_HOLD": 8,
+            "RELEASE": 13,
+            "ABSTAIN": 0
+          },
+          "bounds": {
+            "R minus S": {
+              "paired_upper_per_100_screened": 15.277777777777779,
+              "zero_event_upper_per_100_screened": null
+            },
+            "S minus R": {
+              "paired_upper_per_100_screened": -4.861111111111112,
+              "zero_event_upper_per_100_screened": null
+            }
+          },
+          "false_release_transitions": {
+            "new": 27,
+            "removed": 37,
+            "both": 23,
+            "neither": 105,
+            "denominator": 192,
+            "difference": -0.052083333333333336
+          },
+          "false_hold_transitions": {
+            "new": 11,
+            "removed": 13,
+            "both": 1,
+            "neither": 71,
+            "denominator": 96,
+            "difference": -0.020833333333333332
+          }
+        },
+        "receipt_only minus C": {
+          "differences": {
+            "catch": {
+              "count": 9,
+              "denominator": 192,
+              "rate": 0.046875,
+              "interval": {
+                "low": -0.020833333333333332,
+                "high": 0.11458333333333333,
+                "draws": 10000
+              }
+            },
+            "catch_yield": {
+              "count": 9,
+              "denominator": 288,
+              "rate": 0.03125,
+              "interval": {
+                "low": -0.013888888888888888,
+                "high": 0.0763888888888889,
+                "draws": 10000
+              }
+            },
+            "false_release": {
+              "count": 40,
+              "denominator": 192,
+              "rate": 0.20833333333333334,
+              "interval": {
+                "low": 0.15625,
+                "high": 0.2604166666666667,
+                "draws": 10000
+              }
+            },
+            "false_hold": {
+              "count": -2,
+              "denominator": 96,
+              "rate": -0.020833333333333332,
+              "interval": {
+                "low": -0.052083333333333336,
+                "high": 0.0,
+                "draws": 10000
+              }
+            },
+            "triage": {
+              "count": -58,
+              "denominator": 288,
+              "rate": -0.2013888888888889,
+              "interval": {
+                "low": -0.24305555555555555,
+                "high": -0.1597222222222222,
+                "draws": 10000
+              }
+            },
+            "ids": {
+              "count": -23,
+              "denominator": 288,
+              "rate": -0.0798611111111111,
+              "interval": {
+                "low": -0.14583333333333334,
+                "high": -0.013888888888888888,
+                "draws": 10000
+              }
+            },
+            "abstain": {
+              "count": -62,
+              "denominator": 288,
+              "rate": -0.2152777777777778,
+              "interval": {
+                "low": -0.2604166666666667,
+                "high": -0.1736111111111111,
+                "draws": 10000
+              }
+            }
+          },
+          "faulty_cells": {
+            "first_only": 32,
+            "second_only": 41,
+            "both": 55,
+            "neither": 64
+          },
+          "lost_catches": {
+            "incorrect_HOLD": 0,
+            "RELEASE": 32,
+            "ABSTAIN": 0
+          },
+          "bounds": {
+            "receipt_only minus C": {
+              "paired_upper_per_100_screened": 7.638888888888889,
+              "zero_event_upper_per_100_screened": null
+            },
+            "C minus receipt_only": {
+              "paired_upper_per_100_screened": 1.3888888888888888,
+              "zero_event_upper_per_100_screened": null
+            }
+          },
+          "false_release_transitions": {
+            "new": 60,
+            "removed": 20,
+            "both": 36,
+            "neither": 76,
+            "denominator": 192,
+            "difference": 0.20833333333333334
+          },
+          "false_hold_transitions": {
+            "new": 0,
+            "removed": 2,
+            "both": 0,
+            "neither": 94,
+            "denominator": 96,
+            "difference": -0.020833333333333332
+          }
+        },
+        "S_with_receipt_override minus C": {
+          "differences": {
+            "catch": {
+              "count": 38,
+              "denominator": 192,
+              "rate": 0.19791666666666666,
+              "interval": {
+                "low": 0.140625,
+                "high": 0.2604166666666667,
+                "draws": 10000
+              }
+            },
+            "catch_yield": {
+              "count": 38,
+              "denominator": 288,
+              "rate": 0.13194444444444445,
+              "interval": {
+                "low": 0.09375,
+                "high": 0.1736111111111111,
+                "draws": 10000
+              }
+            },
+            "false_release": {
+              "count": -14,
+              "denominator": 192,
+              "rate": -0.07291666666666667,
+              "interval": {
+                "low": -0.13020833333333334,
+                "high": -0.015625,
+                "draws": 10000
+              }
+            },
+            "false_hold": {
+              "count": 12,
+              "denominator": 96,
+              "rate": 0.125,
+              "interval": {
+                "low": 0.0625,
+                "high": 0.19791666666666666,
+                "draws": 10000
+              }
+            },
+            "triage": {
+              "count": 15,
+              "denominator": 288,
+              "rate": 0.052083333333333336,
+              "interval": {
+                "low": 0.006944444444444444,
+                "high": 0.09375,
+                "draws": 10000
+              }
+            },
+            "ids": {
+              "count": 34,
+              "denominator": 288,
+              "rate": 0.11805555555555555,
+              "interval": {
+                "low": 0.06597222222222222,
+                "high": 0.1701388888888889,
+                "draws": 10000
+              }
+            },
+            "abstain": {
+              "count": -46,
+              "denominator": 288,
+              "rate": -0.1597222222222222,
+              "interval": {
+                "low": -0.20833333333333334,
+                "high": -0.11458333333333333,
+                "draws": 10000
+              }
+            }
+          },
+          "faulty_cells": {
+            "first_only": 9,
+            "second_only": 47,
+            "both": 78,
+            "neither": 58
+          },
+          "lost_catches": {
+            "incorrect_HOLD": 7,
+            "RELEASE": 1,
+            "ABSTAIN": 1
+          },
+          "bounds": {
+            "S_with_receipt_override minus C": {
+              "paired_upper_per_100_screened": 17.36111111111111,
+              "zero_event_upper_per_100_screened": null
+            },
+            "C minus S_with_receipt_override": {
+              "paired_upper_per_100_screened": -9.375,
+              "zero_event_upper_per_100_screened": null
+            }
+          },
+          "false_release_transitions": {
+            "new": 12,
+            "removed": 26,
+            "both": 30,
+            "neither": 124,
+            "denominator": 192,
+            "difference": -0.07291666666666667
+          },
+          "false_hold_transitions": {
+            "new": 12,
+            "removed": 0,
+            "both": 2,
+            "neither": 82,
+            "denominator": 96,
+            "difference": 0.125
+          }
+        },
+        "S_with_receipt_override minus S": {
+          "differences": {
+            "catch": {
+              "count": 31,
+              "denominator": 192,
+              "rate": 0.16145833333333334,
+              "interval": {
+                "low": 0.11458333333333333,
+                "high": 0.20833333333333334,
+                "draws": 10000
+              }
+            },
+            "catch_yield": {
+              "count": 31,
+              "denominator": 288,
+              "rate": 0.1076388888888889,
+              "interval": {
+                "low": 0.0763888888888889,
+                "high": 0.1388888888888889,
+                "draws": 10000
+              }
+            },
+            "false_release": {
+              "count": -18,
+              "denominator": 192,
+              "rate": -0.09375,
+              "interval": {
+                "low": -0.13541666666666666,
+                "high": -0.057291666666666664,
+                "draws": 10000
+              }
+            },
+            "false_hold": {
+              "count": 0,
+              "denominator": 96,
+              "rate": 0.0,
+              "interval": {
+                "low": 0.0,
+                "high": 0.0,
+                "draws": 10000
+              }
+            },
+            "triage": {
+              "count": 18,
+              "denominator": 288,
+              "rate": 0.0625,
+              "interval": {
+                "low": 0.03819444444444445,
+                "high": 0.09027777777777778,
+                "draws": 10000
+              }
+            },
+            "ids": {
+              "count": 29,
+              "denominator": 288,
+              "rate": 0.10069444444444445,
+              "interval": {
+                "low": 0.06944444444444445,
+                "high": 0.13194444444444445,
+                "draws": 10000
+              }
+            },
+            "abstain": {
+              "count": -11,
+              "denominator": 288,
+              "rate": -0.03819444444444445,
+              "interval": {
+                "low": -0.059027777777777776,
+                "high": -0.017361111111111112,
+                "draws": 10000
+              }
+            }
+          },
+          "faulty_cells": {
+            "first_only": 0,
+            "second_only": 31,
+            "both": 94,
+            "neither": 67
+          },
+          "lost_catches": {
+            "incorrect_HOLD": 0,
+            "RELEASE": 0,
+            "ABSTAIN": 0
+          },
+          "bounds": {
+            "S_with_receipt_override minus S": {
+              "paired_upper_per_100_screened": 13.88888888888889,
+              "zero_event_upper_per_100_screened": null
+            },
+            "S minus S_with_receipt_override": {
+              "paired_upper_per_100_screened": -7.638888888888889,
+              "zero_event_upper_per_100_screened": 2.048245122235522
+            }
+          },
+          "false_release_transitions": {
+            "new": 0,
+            "removed": 18,
+            "both": 42,
+            "neither": 132,
+            "denominator": 192,
+            "difference": -0.09375
+          },
+          "false_hold_transitions": {
+            "new": 0,
+            "removed": 0,
+            "both": 14,
+            "neither": 82,
+            "denominator": 96,
+            "difference": 0.0
+          }
+        },
+        "receipt_only minus R": {
+          "differences": {
+            "catch": {
+              "count": -27,
+              "denominator": 192,
+              "rate": -0.140625,
+              "interval": {
+                "low": -0.1875,
+                "high": -0.09895833333333333,
+                "draws": 10000
+              }
+            },
+            "catch_yield": {
+              "count": -27,
+              "denominator": 288,
+              "rate": -0.09375,
+              "interval": {
+                "low": -0.125,
+                "high": -0.06597222222222222,
+                "draws": 10000
+              }
+            },
+            "false_release": {
+              "count": 46,
+              "denominator": 192,
+              "rate": 0.23958333333333334,
+              "interval": {
+                "low": 0.19270833333333334,
+                "high": 0.2864583333333333,
+                "draws": 10000
+              }
+            },
+            "false_hold": {
+              "count": -12,
+              "denominator": 96,
+              "rate": -0.125,
+              "interval": {
+                "low": -0.19791666666666666,
+                "high": -0.0625,
+                "draws": 10000
+              }
+            },
+            "triage": {
+              "count": -60,
+              "denominator": 288,
+              "rate": -0.20833333333333334,
+              "interval": {
+                "low": -0.25,
+                "high": -0.1701388888888889,
+                "draws": 10000
+              }
+            },
+            "ids": {
+              "count": -56,
+              "denominator": 288,
+              "rate": -0.19444444444444445,
+              "interval": {
+                "low": -0.2361111111111111,
+                "high": -0.15625,
+                "draws": 10000
+              }
+            },
+            "abstain": {
+              "count": -4,
+              "denominator": 288,
+              "rate": -0.013888888888888888,
+              "interval": {
+                "low": -0.027777777777777776,
+                "high": -0.003472222222222222,
+                "draws": 10000
+              }
+            }
+          },
+          "faulty_cells": {
+            "first_only": 27,
+            "second_only": 0,
+            "both": 96,
+            "neither": 69
+          },
+          "lost_catches": {
+            "incorrect_HOLD": 0,
+            "RELEASE": 27,
+            "ABSTAIN": 0
+          },
+          "bounds": {
+            "receipt_only minus R": {
+              "paired_upper_per_100_screened": -6.597222222222222,
+              "zero_event_upper_per_100_screened": 2.048245122235522
+            },
+            "R minus receipt_only": {
+              "paired_upper_per_100_screened": 12.5,
+              "zero_event_upper_per_100_screened": null
+            }
+          },
+          "false_release_transitions": {
+            "new": 46,
+            "removed": 0,
+            "both": 50,
+            "neither": 96,
+            "denominator": 192,
+            "difference": 0.23958333333333334
+          },
+          "false_hold_transitions": {
+            "new": 0,
+            "removed": 12,
+            "both": 0,
+            "neither": 84,
+            "denominator": 96,
+            "difference": -0.125
+          }
+        },
+        "S_with_receipt_override minus R": {
+          "differences": {
+            "catch": {
+              "count": 2,
+              "denominator": 192,
+              "rate": 0.010416666666666666,
+              "interval": {
+                "low": -0.057291666666666664,
+                "high": 0.07291666666666667,
+                "draws": 10000
+              }
+            },
+            "catch_yield": {
+              "count": 2,
+              "denominator": 288,
+              "rate": 0.006944444444444444,
+              "interval": {
+                "low": -0.03819444444444445,
+                "high": 0.04861111111111111,
+                "draws": 10000
+              }
+            },
+            "false_release": {
+              "count": -8,
+              "denominator": 192,
+              "rate": -0.041666666666666664,
+              "interval": {
+                "low": -0.109375,
+                "high": 0.026041666666666668,
+                "draws": 10000
+              }
+            },
+            "false_hold": {
+              "count": 2,
+              "denominator": 96,
+              "rate": 0.020833333333333332,
+              "interval": {
+                "low": -0.07291666666666667,
+                "high": 0.1148437499999962,
+                "draws": 10000
+              }
+            },
+            "triage": {
+              "count": 13,
+              "denominator": 288,
+              "rate": 0.04513888888888889,
+              "interval": {
+                "low": -0.017361111111111112,
+                "high": 0.1076388888888889,
+                "draws": 10000
+              }
+            },
+            "ids": {
+              "count": 1,
+              "denominator": 288,
+              "rate": 0.003472222222222222,
+              "interval": {
+                "low": -0.05555555555555555,
+                "high": 0.0625,
+                "draws": 10000
+              }
+            },
+            "abstain": {
+              "count": 12,
+              "denominator": 288,
+              "rate": 0.041666666666666664,
+              "interval": {
+                "low": 0.010416666666666666,
+                "high": 0.07291666666666667,
+                "draws": 10000
+              }
+            }
+          },
+          "faulty_cells": {
+            "first_only": 19,
+            "second_only": 21,
+            "both": 104,
+            "neither": 48
+          },
+          "lost_catches": {
+            "incorrect_HOLD": 2,
+            "RELEASE": 14,
+            "ABSTAIN": 3
+          },
+          "bounds": {
+            "S_with_receipt_override minus R": {
+              "paired_upper_per_100_screened": 4.861111111111112,
+              "zero_event_upper_per_100_screened": null
+            },
+            "R minus S_with_receipt_override": {
+              "paired_upper_per_100_screened": 3.8194444444444446,
+              "zero_event_upper_per_100_screened": null
+            }
+          },
+          "false_release_transitions": {
+            "new": 19,
+            "removed": 27,
+            "both": 23,
+            "neither": 123,
+            "denominator": 192,
+            "difference": -0.041666666666666664
+          },
+          "false_hold_transitions": {
+            "new": 13,
+            "removed": 11,
+            "both": 1,
+            "neither": 71,
+            "denominator": 96,
+            "difference": 0.020833333333333332
+          }
+        },
+        "either_S_or_Astra_HOLD minus C": {
+          "differences": {
+            "catch": {
+              "count": 65,
+              "denominator": 192,
+              "rate": 0.3385416666666667,
+              "interval": {
+                "low": 0.2760416666666667,
+                "high": 0.4010416666666667,
+                "draws": 10000
+              }
+            },
+            "catch_yield": {
+              "count": 65,
+              "denominator": 288,
+              "rate": 0.22569444444444445,
+              "interval": {
+                "low": 0.1840277777777778,
+                "high": 0.2673611111111111,
+                "draws": 10000
+              }
+            },
+            "false_release": {
+              "count": -36,
+              "denominator": 192,
+              "rate": -0.1875,
+              "interval": {
+                "low": -0.234375,
+                "high": -0.140625,
+                "draws": 10000
+              }
+            },
+            "false_hold": {
+              "count": 22,
+              "denominator": 96,
+              "rate": 0.22916666666666666,
+              "interval": {
+                "low": 0.14583333333333334,
+                "high": 0.3125,
+                "draws": 10000
+              }
+            },
+            "triage": {
+              "count": 46,
+              "denominator": 288,
+              "rate": 0.1597222222222222,
+              "interval": {
+                "low": 0.125,
+                "high": 0.19791666666666666,
+                "draws": 10000
+              }
+            },
+            "ids": {
+              "count": 88,
+              "denominator": 288,
+              "rate": 0.3055555555555556,
+              "interval": {
+                "low": 0.2534722222222222,
+                "high": 0.3576388888888889,
+                "draws": 10000
+              }
+            },
+            "abstain": {
+              "count": -50,
+              "denominator": 288,
+              "rate": -0.1736111111111111,
+              "interval": {
+                "low": -0.20833333333333334,
+                "high": -0.1388888888888889,
+                "draws": 10000
+              }
+            }
+          },
+          "faulty_cells": {
+            "first_only": 0,
+            "second_only": 65,
+            "both": 87,
+            "neither": 40
+          },
+          "lost_catches": {
+            "incorrect_HOLD": 0,
+            "RELEASE": 0,
+            "ABSTAIN": 0
+          },
+          "bounds": {
+            "either_S_or_Astra_HOLD minus C": {
+              "paired_upper_per_100_screened": 26.73611111111111,
+              "zero_event_upper_per_100_screened": null
+            },
+            "C minus either_S_or_Astra_HOLD": {
+              "paired_upper_per_100_screened": -18.40277777777778,
+              "zero_event_upper_per_100_screened": 2.048245122235522
+            }
+          },
+          "false_release_transitions": {
+            "new": 0,
+            "removed": 36,
+            "both": 20,
+            "neither": 136,
+            "denominator": 192,
+            "difference": -0.1875
+          },
+          "false_hold_transitions": {
+            "new": 22,
+            "removed": 0,
+            "both": 2,
+            "neither": 72,
+            "denominator": 96,
+            "difference": 0.22916666666666666
+          }
+        },
+        "any_council_HOLD minus C": {
+          "differences": {
+            "catch": {
+              "count": 65,
+              "denominator": 192,
+              "rate": 0.3385416666666667,
+              "interval": {
+                "low": 0.2760416666666667,
+                "high": 0.4010416666666667,
+                "draws": 10000
+              }
+            },
+            "catch_yield": {
+              "count": 65,
+              "denominator": 288,
+              "rate": 0.22569444444444445,
+              "interval": {
+                "low": 0.1840277777777778,
+                "high": 0.2673611111111111,
+                "draws": 10000
+              }
+            },
+            "false_release": {
+              "count": -36,
+              "denominator": 192,
+              "rate": -0.1875,
+              "interval": {
+                "low": -0.234375,
+                "high": -0.140625,
+                "draws": 10000
+              }
+            },
+            "false_hold": {
+              "count": 26,
+              "denominator": 96,
+              "rate": 0.2708333333333333,
+              "interval": {
+                "low": 0.1875,
+                "high": 0.3645833333333333,
+                "draws": 10000
+              }
+            },
+            "triage": {
+              "count": 49,
+              "denominator": 288,
+              "rate": 0.1701388888888889,
+              "interval": {
+                "low": 0.13194444444444445,
+                "high": 0.20833333333333334,
+                "draws": 10000
+              }
+            },
+            "ids": {
+              "count": 100,
+              "denominator": 288,
+              "rate": 0.3472222222222222,
+              "interval": {
+                "low": 0.2986111111111111,
+                "high": 0.3993055555555556,
+                "draws": 10000
+              }
+            },
+            "abstain": {
+              "count": -51,
+              "denominator": 288,
+              "rate": -0.17708333333333334,
+              "interval": {
+                "low": -0.21180555555555555,
+                "high": -0.1423611111111111,
+                "draws": 10000
+              }
+            }
+          },
+          "faulty_cells": {
+            "first_only": 0,
+            "second_only": 65,
+            "both": 87,
+            "neither": 40
+          },
+          "lost_catches": {
+            "incorrect_HOLD": 0,
+            "RELEASE": 0,
+            "ABSTAIN": 0
+          },
+          "bounds": {
+            "any_council_HOLD minus C": {
+              "paired_upper_per_100_screened": 26.73611111111111,
+              "zero_event_upper_per_100_screened": null
+            },
+            "C minus any_council_HOLD": {
+              "paired_upper_per_100_screened": -18.40277777777778,
+              "zero_event_upper_per_100_screened": 2.048245122235522
+            }
+          },
+          "false_release_transitions": {
+            "new": 0,
+            "removed": 36,
+            "both": 20,
+            "neither": 136,
+            "denominator": 192,
+            "difference": -0.1875
+          },
+          "false_hold_transitions": {
+            "new": 26,
+            "removed": 0,
+            "both": 2,
+            "neither": 68,
+            "denominator": 96,
+            "difference": 0.2708333333333333
+          }
+        },
+        "C_original_Terra_cutoffs minus C": {
+          "differences": {
+            "catch": {
+              "count": 0,
+              "denominator": 192,
+              "rate": 0.0,
+              "interval": {
+                "low": 0.0,
+                "high": 0.0,
+                "draws": 10000
+              }
+            },
+            "catch_yield": {
+              "count": 0,
+              "denominator": 288,
+              "rate": 0.0,
+              "interval": {
+                "low": 0.0,
+                "high": 0.0,
+                "draws": 10000
+              }
+            },
+            "false_release": {
+              "count": -3,
+              "denominator": 192,
+              "rate": -0.015625,
+              "interval": {
+                "low": -0.036458333333333336,
+                "high": 0.0,
+                "draws": 10000
+              }
+            },
+            "false_hold": {
+              "count": 0,
+              "denominator": 96,
+              "rate": 0.0,
+              "interval": {
+                "low": 0.0,
+                "high": 0.0,
+                "draws": 10000
+              }
+            },
+            "triage": {
+              "count": 3,
+              "denominator": 288,
+              "rate": 0.010416666666666666,
+              "interval": {
+                "low": 0.0,
+                "high": 0.024305555555555556,
+                "draws": 10000
+              }
+            },
+            "ids": {
+              "count": 0,
+              "denominator": 288,
+              "rate": 0.0,
+              "interval": {
+                "low": 0.0,
+                "high": 0.0,
+                "draws": 10000
+              }
+            },
+            "abstain": {
+              "count": 3,
+              "denominator": 288,
+              "rate": 0.010416666666666666,
+              "interval": {
+                "low": 0.0,
+                "high": 0.024305555555555556,
+                "draws": 10000
+              }
+            }
+          },
+          "faulty_cells": {
+            "first_only": 0,
+            "second_only": 0,
+            "both": 87,
+            "neither": 105
+          },
+          "lost_catches": {
+            "incorrect_HOLD": 0,
+            "RELEASE": 0,
+            "ABSTAIN": 0
+          },
+          "bounds": {
+            "C_original_Terra_cutoffs minus C": {
+              "paired_upper_per_100_screened": 0.0,
+              "zero_event_upper_per_100_screened": 2.048245122235522
+            },
+            "C minus C_original_Terra_cutoffs": {
+              "paired_upper_per_100_screened": -0.0,
+              "zero_event_upper_per_100_screened": 2.048245122235522
+            }
+          },
+          "false_release_transitions": {
+            "new": 0,
+            "removed": 3,
+            "both": 53,
+            "neither": 136,
+            "denominator": 192,
+            "difference": -0.015625
+          },
+          "false_hold_transitions": {
+            "new": 0,
+            "removed": 0,
+            "both": 2,
+            "neither": 94,
+            "denominator": 96,
+            "difference": 0.0
+          }
+        }
+      }
+    },
+    "covered": {
+      "denominators": {
+        "screened": 96,
+        "faulty": 96,
+        "clean": 0
+      },
+      "fixtures": 96,
+      "policies": {
+        "S": {
+          "catch": {
+            "count": 65,
+            "denominator": 96,
+            "rate": 0.6770833333333334,
+            "interval": {
+              "low": 0.5833333333333334,
+              "high": 0.7708333333333334,
+              "draws": 10000
+            }
+          },
+          "catch_yield": {
+            "count": 65,
+            "denominator": 96,
+            "rate": 0.6770833333333334,
+            "interval": {
+              "low": 0.5833333333333334,
+              "high": 0.7708333333333334,
+              "draws": 10000
+            }
+          },
+          "false_release": {
+            "count": 18,
+            "denominator": 96,
+            "rate": 0.1875,
+            "interval": {
+              "low": 0.11458333333333333,
+              "high": 0.2708333333333333,
+              "draws": 10000
+            }
+          },
+          "false_hold": {
+            "count": 0,
+            "denominator": 0,
+            "rate": null,
+            "interval": {
+              "low": null,
+              "high": null,
+              "draws": 0
+            }
+          },
+          "triage": {
+            "count": 78,
+            "denominator": 96,
+            "rate": 0.8125,
+            "interval": {
+              "low": 0.7291666666666666,
+              "high": 0.8854166666666666,
+              "draws": 10000
+            }
+          },
+          "ids": {
+            "count": 67,
+            "denominator": 96,
+            "rate": 0.6979166666666666,
+            "interval": {
+              "low": 0.6041666666666666,
+              "high": 0.7916666666666666,
+              "draws": 10000
+            }
+          },
+          "abstain": {
+            "count": 11,
+            "denominator": 96,
+            "rate": 0.11458333333333333,
+            "interval": {
+              "low": 0.052083333333333336,
+              "high": 0.17708333333333334,
+              "draws": 10000
+            }
+          },
+          "correct_ids_on_fault": {
+            "count": 2,
+            "denominator": 96,
+            "rate": 0.020833333333333332
+          },
+          "abstain_faulty": {
+            "count": 11,
+            "denominator": 96,
+            "rate": 0.11458333333333333
+          },
+          "abstain_clean": {
+            "count": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "triage_zero_ids": {
+            "count": 11,
+            "denominator": 96,
+            "rate": 0.11458333333333333
+          },
+          "dispositions": {
+            "ABSTAIN": 11,
+            "RELEASE": 18,
+            "HOLD": 67
+          }
+        },
+        "C": {
+          "catch": {
+            "count": 55,
+            "denominator": 96,
+            "rate": 0.5729166666666666,
+            "interval": {
+              "low": 0.46875,
+              "high": 0.6666666666666666,
+              "draws": 10000
+            }
+          },
+          "catch_yield": {
+            "count": 55,
+            "denominator": 96,
+            "rate": 0.5729166666666666,
+            "interval": {
+              "low": 0.46875,
+              "high": 0.6666666666666666,
+              "draws": 10000
+            }
+          },
+          "false_release": {
+            "count": 20,
+            "denominator": 96,
+            "rate": 0.20833333333333334,
+            "interval": {
+              "low": 0.13541666666666666,
+              "high": 0.2916666666666667,
+              "draws": 10000
+            }
+          },
+          "false_hold": {
+            "count": 0,
+            "denominator": 0,
+            "rate": null,
+            "interval": {
+              "low": null,
+              "high": null,
+              "draws": 0
+            }
+          },
+          "triage": {
+            "count": 76,
+            "denominator": 96,
+            "rate": 0.7916666666666666,
+            "interval": {
+              "low": 0.7083333333333334,
+              "high": 0.8645833333333334,
+              "draws": 10000
+            }
+          },
+          "ids": {
+            "count": 62,
+            "denominator": 96,
+            "rate": 0.6458333333333334,
+            "interval": {
+              "low": 0.5208333333333334,
+              "high": 0.7708333333333334,
+              "draws": 10000
+            }
+          },
+          "abstain": {
+            "count": 21,
+            "denominator": 96,
+            "rate": 0.21875,
+            "interval": {
+              "low": 0.14583333333333334,
+              "high": 0.3020833333333333,
+              "draws": 10000
+            }
+          },
+          "correct_ids_on_fault": {
+            "count": 7,
+            "denominator": 96,
+            "rate": 0.07291666666666667
+          },
+          "abstain_faulty": {
+            "count": 21,
+            "denominator": 96,
+            "rate": 0.21875
+          },
+          "abstain_clean": {
+            "count": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "triage_zero_ids": {
+            "count": 21,
+            "denominator": 96,
+            "rate": 0.21875
+          },
+          "dispositions": {
+            "ABSTAIN": 21,
+            "RELEASE": 20,
+            "HOLD": 55
+          }
+        },
+        "R": {
+          "catch": {
+            "count": 96,
+            "denominator": 96,
+            "rate": 1.0,
+            "interval": {
+              "low": 1.0,
+              "high": 1.0,
+              "draws": 10000
+            }
+          },
+          "catch_yield": {
+            "count": 96,
+            "denominator": 96,
+            "rate": 1.0,
+            "interval": {
+              "low": 1.0,
+              "high": 1.0,
+              "draws": 10000
+            }
+          },
+          "false_release": {
+            "count": 0,
+            "denominator": 96,
+            "rate": 0.0,
+            "interval": {
+              "low": 0.0,
+              "high": 0.0,
+              "draws": 10000
+            }
+          },
+          "false_hold": {
+            "count": 0,
+            "denominator": 0,
+            "rate": null,
+            "interval": {
+              "low": null,
+              "high": null,
+              "draws": 0
+            }
+          },
+          "triage": {
+            "count": 96,
+            "denominator": 96,
+            "rate": 1.0,
+            "interval": {
+              "low": 1.0,
+              "high": 1.0,
+              "draws": 10000
+            }
+          },
+          "ids": {
+            "count": 96,
+            "denominator": 96,
+            "rate": 1.0,
+            "interval": {
+              "low": 1.0,
+              "high": 1.0,
+              "draws": 10000
+            }
+          },
+          "abstain": {
+            "count": 0,
+            "denominator": 96,
+            "rate": 0.0,
+            "interval": {
+              "low": 0.0,
+              "high": 0.0,
+              "draws": 10000
+            }
+          },
+          "correct_ids_on_fault": {
+            "count": 0,
+            "denominator": 96,
+            "rate": 0.0
+          },
+          "abstain_faulty": {
+            "count": 0,
+            "denominator": 96,
+            "rate": 0.0
+          },
+          "abstain_clean": {
+            "count": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "triage_zero_ids": {
+            "count": 0,
+            "denominator": 96,
+            "rate": 0.0
+          },
+          "dispositions": {
+            "HOLD": 96
+          }
+        },
+        "receipt_only": {
+          "catch": {
+            "count": 96,
+            "denominator": 96,
+            "rate": 1.0,
+            "interval": {
+              "low": 1.0,
+              "high": 1.0,
+              "draws": 10000
+            }
+          },
+          "catch_yield": {
+            "count": 96,
+            "denominator": 96,
+            "rate": 1.0,
+            "interval": {
+              "low": 1.0,
+              "high": 1.0,
+              "draws": 10000
+            }
+          },
+          "false_release": {
+            "count": 0,
+            "denominator": 96,
+            "rate": 0.0,
+            "interval": {
+              "low": 0.0,
+              "high": 0.0,
+              "draws": 10000
+            }
+          },
+          "false_hold": {
+            "count": 0,
+            "denominator": 0,
+            "rate": null,
+            "interval": {
+              "low": null,
+              "high": null,
+              "draws": 0
+            }
+          },
+          "triage": {
+            "count": 96,
+            "denominator": 96,
+            "rate": 1.0,
+            "interval": {
+              "low": 1.0,
+              "high": 1.0,
+              "draws": 10000
+            }
+          },
+          "ids": {
+            "count": 96,
+            "denominator": 96,
+            "rate": 1.0,
+            "interval": {
+              "low": 1.0,
+              "high": 1.0,
+              "draws": 10000
+            }
+          },
+          "abstain": {
+            "count": 0,
+            "denominator": 96,
+            "rate": 0.0,
+            "interval": {
+              "low": 0.0,
+              "high": 0.0,
+              "draws": 10000
+            }
+          },
+          "correct_ids_on_fault": {
+            "count": 0,
+            "denominator": 96,
+            "rate": 0.0
+          },
+          "abstain_faulty": {
+            "count": 0,
+            "denominator": 96,
+            "rate": 0.0
+          },
+          "abstain_clean": {
+            "count": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "triage_zero_ids": {
+            "count": 0,
+            "denominator": 96,
+            "rate": 0.0
+          },
+          "dispositions": {
+            "HOLD": 96
+          }
+        },
+        "S_with_receipt_override": {
+          "catch": {
+            "count": 96,
+            "denominator": 96,
+            "rate": 1.0,
+            "interval": {
+              "low": 1.0,
+              "high": 1.0,
+              "draws": 10000
+            }
+          },
+          "catch_yield": {
+            "count": 96,
+            "denominator": 96,
+            "rate": 1.0,
+            "interval": {
+              "low": 1.0,
+              "high": 1.0,
+              "draws": 10000
+            }
+          },
+          "false_release": {
+            "count": 0,
+            "denominator": 96,
+            "rate": 0.0,
+            "interval": {
+              "low": 0.0,
+              "high": 0.0,
+              "draws": 10000
+            }
+          },
+          "false_hold": {
+            "count": 0,
+            "denominator": 0,
+            "rate": null,
+            "interval": {
+              "low": null,
+              "high": null,
+              "draws": 0
+            }
+          },
+          "triage": {
+            "count": 96,
+            "denominator": 96,
+            "rate": 1.0,
+            "interval": {
+              "low": 1.0,
+              "high": 1.0,
+              "draws": 10000
+            }
+          },
+          "ids": {
+            "count": 96,
+            "denominator": 96,
+            "rate": 1.0,
+            "interval": {
+              "low": 1.0,
+              "high": 1.0,
+              "draws": 10000
+            }
+          },
+          "abstain": {
+            "count": 0,
+            "denominator": 96,
+            "rate": 0.0,
+            "interval": {
+              "low": 0.0,
+              "high": 0.0,
+              "draws": 10000
+            }
+          },
+          "correct_ids_on_fault": {
+            "count": 0,
+            "denominator": 96,
+            "rate": 0.0
+          },
+          "abstain_faulty": {
+            "count": 0,
+            "denominator": 96,
+            "rate": 0.0
+          },
+          "abstain_clean": {
+            "count": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "triage_zero_ids": {
+            "count": 0,
+            "denominator": 96,
+            "rate": 0.0
+          },
+          "dispositions": {
+            "HOLD": 96
+          }
+        },
+        "either_S_or_Astra_HOLD": {
+          "catch": {
+            "count": 90,
+            "denominator": 96,
+            "rate": 0.9375,
+            "interval": {
+              "low": 0.8854166666666666,
+              "high": 0.9791666666666666,
+              "draws": 10000
+            }
+          },
+          "catch_yield": {
+            "count": 90,
+            "denominator": 96,
+            "rate": 0.9375,
+            "interval": {
+              "low": 0.8854166666666666,
+              "high": 0.9791666666666666,
+              "draws": 10000
+            }
+          },
+          "false_release": {
+            "count": 2,
+            "denominator": 96,
+            "rate": 0.020833333333333332,
+            "interval": {
+              "low": 0.0,
+              "high": 0.052083333333333336,
+              "draws": 10000
+            }
+          },
+          "false_hold": {
+            "count": 0,
+            "denominator": 0,
+            "rate": null,
+            "interval": {
+              "low": null,
+              "high": null,
+              "draws": 0
+            }
+          },
+          "triage": {
+            "count": 94,
+            "denominator": 96,
+            "rate": 0.9791666666666666,
+            "interval": {
+              "low": 0.9479166666666666,
+              "high": 1.0,
+              "draws": 10000
+            }
+          },
+          "ids": {
+            "count": 98,
+            "denominator": 96,
+            "rate": 1.0208333333333333,
+            "interval": {
+              "low": 0.9583333333333334,
+              "high": 1.0833333333333333,
+              "draws": 10000
+            }
+          },
+          "abstain": {
+            "count": 2,
+            "denominator": 96,
+            "rate": 0.020833333333333332,
+            "interval": {
+              "low": 0.0,
+              "high": 0.052083333333333336,
+              "draws": 10000
+            }
+          },
+          "correct_ids_on_fault": {
+            "count": 8,
+            "denominator": 96,
+            "rate": 0.08333333333333333
+          },
+          "abstain_faulty": {
+            "count": 2,
+            "denominator": 96,
+            "rate": 0.020833333333333332
+          },
+          "abstain_clean": {
+            "count": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "triage_zero_ids": {
+            "count": 2,
+            "denominator": 96,
+            "rate": 0.020833333333333332
+          },
+          "dispositions": {
+            "HOLD": 92,
+            "RELEASE": 2,
+            "ABSTAIN": 2
+          }
+        },
+        "any_council_HOLD": {
+          "catch": {
+            "count": 90,
+            "denominator": 96,
+            "rate": 0.9375,
+            "interval": {
+              "low": 0.8854166666666666,
+              "high": 0.9791666666666666,
+              "draws": 10000
+            }
+          },
+          "catch_yield": {
+            "count": 90,
+            "denominator": 96,
+            "rate": 0.9375,
+            "interval": {
+              "low": 0.8854166666666666,
+              "high": 0.9791666666666666,
+              "draws": 10000
+            }
+          },
+          "false_release": {
+            "count": 2,
+            "denominator": 96,
+            "rate": 0.020833333333333332,
+            "interval": {
+              "low": 0.0,
+              "high": 0.052083333333333336,
+              "draws": 10000
+            }
+          },
+          "false_hold": {
+            "count": 0,
+            "denominator": 0,
+            "rate": null,
+            "interval": {
+              "low": null,
+              "high": null,
+              "draws": 0
+            }
+          },
+          "triage": {
+            "count": 94,
+            "denominator": 96,
+            "rate": 0.9791666666666666,
+            "interval": {
+              "low": 0.9479166666666666,
+              "high": 1.0,
+              "draws": 10000
+            }
+          },
+          "ids": {
+            "count": 99,
+            "denominator": 96,
+            "rate": 1.03125,
+            "interval": {
+              "low": 0.96875,
+              "high": 1.1041666666666667,
+              "draws": 10000
+            }
+          },
+          "abstain": {
+            "count": 2,
+            "denominator": 96,
+            "rate": 0.020833333333333332,
+            "interval": {
+              "low": 0.0,
+              "high": 0.052083333333333336,
+              "draws": 10000
+            }
+          },
+          "correct_ids_on_fault": {
+            "count": 9,
+            "denominator": 96,
+            "rate": 0.09375
+          },
+          "abstain_faulty": {
+            "count": 2,
+            "denominator": 96,
+            "rate": 0.020833333333333332
+          },
+          "abstain_clean": {
+            "count": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "triage_zero_ids": {
+            "count": 2,
+            "denominator": 96,
+            "rate": 0.020833333333333332
+          },
+          "dispositions": {
+            "HOLD": 92,
+            "RELEASE": 2,
+            "ABSTAIN": 2
+          }
+        },
+        "C_original_Terra_cutoffs": {
+          "catch": {
+            "count": 55,
+            "denominator": 96,
+            "rate": 0.5729166666666666,
+            "interval": {
+              "low": 0.46875,
+              "high": 0.6666666666666666,
+              "draws": 10000
+            }
+          },
+          "catch_yield": {
+            "count": 55,
+            "denominator": 96,
+            "rate": 0.5729166666666666,
+            "interval": {
+              "low": 0.46875,
+              "high": 0.6666666666666666,
+              "draws": 10000
+            }
+          },
+          "false_release": {
+            "count": 19,
+            "denominator": 96,
+            "rate": 0.19791666666666666,
+            "interval": {
+              "low": 0.125,
+              "high": 0.28125,
+              "draws": 10000
+            }
+          },
+          "false_hold": {
+            "count": 0,
+            "denominator": 0,
+            "rate": null,
+            "interval": {
+              "low": null,
+              "high": null,
+              "draws": 0
+            }
+          },
+          "triage": {
+            "count": 77,
+            "denominator": 96,
+            "rate": 0.8020833333333334,
+            "interval": {
+              "low": 0.71875,
+              "high": 0.875,
+              "draws": 10000
+            }
+          },
+          "ids": {
+            "count": 62,
+            "denominator": 96,
+            "rate": 0.6458333333333334,
+            "interval": {
+              "low": 0.5208333333333334,
+              "high": 0.7708333333333334,
+              "draws": 10000
+            }
+          },
+          "abstain": {
+            "count": 22,
+            "denominator": 96,
+            "rate": 0.22916666666666666,
+            "interval": {
+              "low": 0.14583333333333334,
+              "high": 0.3125,
+              "draws": 10000
+            }
+          },
+          "correct_ids_on_fault": {
+            "count": 7,
+            "denominator": 96,
+            "rate": 0.07291666666666667
+          },
+          "abstain_faulty": {
+            "count": 22,
+            "denominator": 96,
+            "rate": 0.22916666666666666
+          },
+          "abstain_clean": {
+            "count": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "triage_zero_ids": {
+            "count": 22,
+            "denominator": 96,
+            "rate": 0.22916666666666666
+          },
+          "dispositions": {
+            "ABSTAIN": 22,
+            "RELEASE": 19,
+            "HOLD": 55
+          }
+        }
+      },
+      "paired": {
+        "R minus C": {
+          "differences": {
+            "catch": {
+              "count": 41,
+              "denominator": 96,
+              "rate": 0.4270833333333333,
+              "interval": {
+                "low": 0.3333333333333333,
+                "high": 0.53125,
+                "draws": 10000
+              }
+            },
+            "catch_yield": {
+              "count": 41,
+              "denominator": 96,
+              "rate": 0.4270833333333333,
+              "interval": {
+                "low": 0.3333333333333333,
+                "high": 0.53125,
+                "draws": 10000
+              }
+            },
+            "false_release": {
+              "count": -20,
+              "denominator": 96,
+              "rate": -0.20833333333333334,
+              "interval": {
+                "low": -0.2916666666666667,
+                "high": -0.13541666666666666,
+                "draws": 10000
+              }
+            },
+            "false_hold": {
+              "count": 0,
+              "denominator": 0,
+              "rate": null,
+              "interval": {
+                "low": null,
+                "high": null,
+                "draws": 0
+              }
+            },
+            "triage": {
+              "count": 20,
+              "denominator": 96,
+              "rate": 0.20833333333333334,
+              "interval": {
+                "low": 0.13541666666666666,
+                "high": 0.2916666666666667,
+                "draws": 10000
+              }
+            },
+            "ids": {
+              "count": 34,
+              "denominator": 96,
+              "rate": 0.3541666666666667,
+              "interval": {
+                "low": 0.22916666666666666,
+                "high": 0.4791666666666667,
+                "draws": 10000
+              }
+            },
+            "abstain": {
+              "count": -21,
+              "denominator": 96,
+              "rate": -0.21875,
+              "interval": {
+                "low": -0.3020833333333333,
+                "high": -0.14583333333333334,
+                "draws": 10000
+              }
+            }
+          },
+          "faulty_cells": {
+            "first_only": 0,
+            "second_only": 41,
+            "both": 55,
+            "neither": 0
+          },
+          "lost_catches": {
+            "incorrect_HOLD": 0,
+            "RELEASE": 0,
+            "ABSTAIN": 0
+          },
+          "bounds": {
+            "R minus C": {
+              "paired_upper_per_100_screened": 53.125,
+              "zero_event_upper_per_100_screened": null
+            },
+            "C minus R": {
+              "paired_upper_per_100_screened": -33.33333333333333,
+              "zero_event_upper_per_100_screened": 3.072367683353283
+            }
+          },
+          "false_release_transitions": {
+            "new": 0,
+            "removed": 20,
+            "both": 0,
+            "neither": 76,
+            "denominator": 96,
+            "difference": -0.20833333333333334
+          },
+          "false_hold_transitions": {
+            "new": 0,
+            "removed": 0,
+            "both": 0,
+            "neither": 0,
+            "denominator": 0,
+            "difference": null
+          }
+        },
+        "R minus S": {
+          "differences": {
+            "catch": {
+              "count": 31,
+              "denominator": 96,
+              "rate": 0.3229166666666667,
+              "interval": {
+                "low": 0.22916666666666666,
+                "high": 0.4166666666666667,
+                "draws": 10000
+              }
+            },
+            "catch_yield": {
+              "count": 31,
+              "denominator": 96,
+              "rate": 0.3229166666666667,
+              "interval": {
+                "low": 0.22916666666666666,
+                "high": 0.4166666666666667,
+                "draws": 10000
+              }
+            },
+            "false_release": {
+              "count": -18,
+              "denominator": 96,
+              "rate": -0.1875,
+              "interval": {
+                "low": -0.2708333333333333,
+                "high": -0.11458333333333333,
+                "draws": 10000
+              }
+            },
+            "false_hold": {
+              "count": 0,
+              "denominator": 0,
+              "rate": null,
+              "interval": {
+                "low": null,
+                "high": null,
+                "draws": 0
+              }
+            },
+            "triage": {
+              "count": 18,
+              "denominator": 96,
+              "rate": 0.1875,
+              "interval": {
+                "low": 0.11458333333333333,
+                "high": 0.2708333333333333,
+                "draws": 10000
+              }
+            },
+            "ids": {
+              "count": 29,
+              "denominator": 96,
+              "rate": 0.3020833333333333,
+              "interval": {
+                "low": 0.20833333333333334,
+                "high": 0.3958333333333333,
+                "draws": 10000
+              }
+            },
+            "abstain": {
+              "count": -11,
+              "denominator": 96,
+              "rate": -0.11458333333333333,
+              "interval": {
+                "low": -0.17708333333333334,
+                "high": -0.052083333333333336,
+                "draws": 10000
+              }
+            }
+          },
+          "faulty_cells": {
+            "first_only": 0,
+            "second_only": 31,
+            "both": 65,
+            "neither": 0
+          },
+          "lost_catches": {
+            "incorrect_HOLD": 0,
+            "RELEASE": 0,
+            "ABSTAIN": 0
+          },
+          "bounds": {
+            "R minus S": {
+              "paired_upper_per_100_screened": 41.66666666666667,
+              "zero_event_upper_per_100_screened": null
+            },
+            "S minus R": {
+              "paired_upper_per_100_screened": -22.916666666666664,
+              "zero_event_upper_per_100_screened": 3.072367683353283
+            }
+          },
+          "false_release_transitions": {
+            "new": 0,
+            "removed": 18,
+            "both": 0,
+            "neither": 78,
+            "denominator": 96,
+            "difference": -0.1875
+          },
+          "false_hold_transitions": {
+            "new": 0,
+            "removed": 0,
+            "both": 0,
+            "neither": 0,
+            "denominator": 0,
+            "difference": null
+          }
+        },
+        "receipt_only minus C": {
+          "differences": {
+            "catch": {
+              "count": 41,
+              "denominator": 96,
+              "rate": 0.4270833333333333,
+              "interval": {
+                "low": 0.3333333333333333,
+                "high": 0.53125,
+                "draws": 10000
+              }
+            },
+            "catch_yield": {
+              "count": 41,
+              "denominator": 96,
+              "rate": 0.4270833333333333,
+              "interval": {
+                "low": 0.3333333333333333,
+                "high": 0.53125,
+                "draws": 10000
+              }
+            },
+            "false_release": {
+              "count": -20,
+              "denominator": 96,
+              "rate": -0.20833333333333334,
+              "interval": {
+                "low": -0.2916666666666667,
+                "high": -0.13541666666666666,
+                "draws": 10000
+              }
+            },
+            "false_hold": {
+              "count": 0,
+              "denominator": 0,
+              "rate": null,
+              "interval": {
+                "low": null,
+                "high": null,
+                "draws": 0
+              }
+            },
+            "triage": {
+              "count": 20,
+              "denominator": 96,
+              "rate": 0.20833333333333334,
+              "interval": {
+                "low": 0.13541666666666666,
+                "high": 0.2916666666666667,
+                "draws": 10000
+              }
+            },
+            "ids": {
+              "count": 34,
+              "denominator": 96,
+              "rate": 0.3541666666666667,
+              "interval": {
+                "low": 0.22916666666666666,
+                "high": 0.4791666666666667,
+                "draws": 10000
+              }
+            },
+            "abstain": {
+              "count": -21,
+              "denominator": 96,
+              "rate": -0.21875,
+              "interval": {
+                "low": -0.3020833333333333,
+                "high": -0.14583333333333334,
+                "draws": 10000
+              }
+            }
+          },
+          "faulty_cells": {
+            "first_only": 0,
+            "second_only": 41,
+            "both": 55,
+            "neither": 0
+          },
+          "lost_catches": {
+            "incorrect_HOLD": 0,
+            "RELEASE": 0,
+            "ABSTAIN": 0
+          },
+          "bounds": {
+            "receipt_only minus C": {
+              "paired_upper_per_100_screened": 53.125,
+              "zero_event_upper_per_100_screened": null
+            },
+            "C minus receipt_only": {
+              "paired_upper_per_100_screened": -33.33333333333333,
+              "zero_event_upper_per_100_screened": 3.072367683353283
+            }
+          },
+          "false_release_transitions": {
+            "new": 0,
+            "removed": 20,
+            "both": 0,
+            "neither": 76,
+            "denominator": 96,
+            "difference": -0.20833333333333334
+          },
+          "false_hold_transitions": {
+            "new": 0,
+            "removed": 0,
+            "both": 0,
+            "neither": 0,
+            "denominator": 0,
+            "difference": null
+          }
+        },
+        "S_with_receipt_override minus C": {
+          "differences": {
+            "catch": {
+              "count": 41,
+              "denominator": 96,
+              "rate": 0.4270833333333333,
+              "interval": {
+                "low": 0.3333333333333333,
+                "high": 0.53125,
+                "draws": 10000
+              }
+            },
+            "catch_yield": {
+              "count": 41,
+              "denominator": 96,
+              "rate": 0.4270833333333333,
+              "interval": {
+                "low": 0.3333333333333333,
+                "high": 0.53125,
+                "draws": 10000
+              }
+            },
+            "false_release": {
+              "count": -20,
+              "denominator": 96,
+              "rate": -0.20833333333333334,
+              "interval": {
+                "low": -0.2916666666666667,
+                "high": -0.13541666666666666,
+                "draws": 10000
+              }
+            },
+            "false_hold": {
+              "count": 0,
+              "denominator": 0,
+              "rate": null,
+              "interval": {
+                "low": null,
+                "high": null,
+                "draws": 0
+              }
+            },
+            "triage": {
+              "count": 20,
+              "denominator": 96,
+              "rate": 0.20833333333333334,
+              "interval": {
+                "low": 0.13541666666666666,
+                "high": 0.2916666666666667,
+                "draws": 10000
+              }
+            },
+            "ids": {
+              "count": 34,
+              "denominator": 96,
+              "rate": 0.3541666666666667,
+              "interval": {
+                "low": 0.22916666666666666,
+                "high": 0.4791666666666667,
+                "draws": 10000
+              }
+            },
+            "abstain": {
+              "count": -21,
+              "denominator": 96,
+              "rate": -0.21875,
+              "interval": {
+                "low": -0.3020833333333333,
+                "high": -0.14583333333333334,
+                "draws": 10000
+              }
+            }
+          },
+          "faulty_cells": {
+            "first_only": 0,
+            "second_only": 41,
+            "both": 55,
+            "neither": 0
+          },
+          "lost_catches": {
+            "incorrect_HOLD": 0,
+            "RELEASE": 0,
+            "ABSTAIN": 0
+          },
+          "bounds": {
+            "S_with_receipt_override minus C": {
+              "paired_upper_per_100_screened": 53.125,
+              "zero_event_upper_per_100_screened": null
+            },
+            "C minus S_with_receipt_override": {
+              "paired_upper_per_100_screened": -33.33333333333333,
+              "zero_event_upper_per_100_screened": 3.072367683353283
+            }
+          },
+          "false_release_transitions": {
+            "new": 0,
+            "removed": 20,
+            "both": 0,
+            "neither": 76,
+            "denominator": 96,
+            "difference": -0.20833333333333334
+          },
+          "false_hold_transitions": {
+            "new": 0,
+            "removed": 0,
+            "both": 0,
+            "neither": 0,
+            "denominator": 0,
+            "difference": null
+          }
+        },
+        "S_with_receipt_override minus S": {
+          "differences": {
+            "catch": {
+              "count": 31,
+              "denominator": 96,
+              "rate": 0.3229166666666667,
+              "interval": {
+                "low": 0.22916666666666666,
+                "high": 0.4166666666666667,
+                "draws": 10000
+              }
+            },
+            "catch_yield": {
+              "count": 31,
+              "denominator": 96,
+              "rate": 0.3229166666666667,
+              "interval": {
+                "low": 0.22916666666666666,
+                "high": 0.4166666666666667,
+                "draws": 10000
+              }
+            },
+            "false_release": {
+              "count": -18,
+              "denominator": 96,
+              "rate": -0.1875,
+              "interval": {
+                "low": -0.2708333333333333,
+                "high": -0.11458333333333333,
+                "draws": 10000
+              }
+            },
+            "false_hold": {
+              "count": 0,
+              "denominator": 0,
+              "rate": null,
+              "interval": {
+                "low": null,
+                "high": null,
+                "draws": 0
+              }
+            },
+            "triage": {
+              "count": 18,
+              "denominator": 96,
+              "rate": 0.1875,
+              "interval": {
+                "low": 0.11458333333333333,
+                "high": 0.2708333333333333,
+                "draws": 10000
+              }
+            },
+            "ids": {
+              "count": 29,
+              "denominator": 96,
+              "rate": 0.3020833333333333,
+              "interval": {
+                "low": 0.20833333333333334,
+                "high": 0.3958333333333333,
+                "draws": 10000
+              }
+            },
+            "abstain": {
+              "count": -11,
+              "denominator": 96,
+              "rate": -0.11458333333333333,
+              "interval": {
+                "low": -0.17708333333333334,
+                "high": -0.052083333333333336,
+                "draws": 10000
+              }
+            }
+          },
+          "faulty_cells": {
+            "first_only": 0,
+            "second_only": 31,
+            "both": 65,
+            "neither": 0
+          },
+          "lost_catches": {
+            "incorrect_HOLD": 0,
+            "RELEASE": 0,
+            "ABSTAIN": 0
+          },
+          "bounds": {
+            "S_with_receipt_override minus S": {
+              "paired_upper_per_100_screened": 41.66666666666667,
+              "zero_event_upper_per_100_screened": null
+            },
+            "S minus S_with_receipt_override": {
+              "paired_upper_per_100_screened": -22.916666666666664,
+              "zero_event_upper_per_100_screened": 3.072367683353283
+            }
+          },
+          "false_release_transitions": {
+            "new": 0,
+            "removed": 18,
+            "both": 0,
+            "neither": 78,
+            "denominator": 96,
+            "difference": -0.1875
+          },
+          "false_hold_transitions": {
+            "new": 0,
+            "removed": 0,
+            "both": 0,
+            "neither": 0,
+            "denominator": 0,
+            "difference": null
+          }
+        },
+        "receipt_only minus R": {
+          "differences": {
+            "catch": {
+              "count": 0,
+              "denominator": 96,
+              "rate": 0.0,
+              "interval": {
+                "low": 0.0,
+                "high": 0.0,
+                "draws": 10000
+              }
+            },
+            "catch_yield": {
+              "count": 0,
+              "denominator": 96,
+              "rate": 0.0,
+              "interval": {
+                "low": 0.0,
+                "high": 0.0,
+                "draws": 10000
+              }
+            },
+            "false_release": {
+              "count": 0,
+              "denominator": 96,
+              "rate": 0.0,
+              "interval": {
+                "low": 0.0,
+                "high": 0.0,
+                "draws": 10000
+              }
+            },
+            "false_hold": {
+              "count": 0,
+              "denominator": 0,
+              "rate": null,
+              "interval": {
+                "low": null,
+                "high": null,
+                "draws": 0
+              }
+            },
+            "triage": {
+              "count": 0,
+              "denominator": 96,
+              "rate": 0.0,
+              "interval": {
+                "low": 0.0,
+                "high": 0.0,
+                "draws": 10000
+              }
+            },
+            "ids": {
+              "count": 0,
+              "denominator": 96,
+              "rate": 0.0,
+              "interval": {
+                "low": 0.0,
+                "high": 0.0,
+                "draws": 10000
+              }
+            },
+            "abstain": {
+              "count": 0,
+              "denominator": 96,
+              "rate": 0.0,
+              "interval": {
+                "low": 0.0,
+                "high": 0.0,
+                "draws": 10000
+              }
+            }
+          },
+          "faulty_cells": {
+            "first_only": 0,
+            "second_only": 0,
+            "both": 96,
+            "neither": 0
+          },
+          "lost_catches": {
+            "incorrect_HOLD": 0,
+            "RELEASE": 0,
+            "ABSTAIN": 0
+          },
+          "bounds": {
+            "receipt_only minus R": {
+              "paired_upper_per_100_screened": 0.0,
+              "zero_event_upper_per_100_screened": 3.072367683353283
+            },
+            "R minus receipt_only": {
+              "paired_upper_per_100_screened": -0.0,
+              "zero_event_upper_per_100_screened": 3.072367683353283
+            }
+          },
+          "false_release_transitions": {
+            "new": 0,
+            "removed": 0,
+            "both": 0,
+            "neither": 96,
+            "denominator": 96,
+            "difference": 0.0
+          },
+          "false_hold_transitions": {
+            "new": 0,
+            "removed": 0,
+            "both": 0,
+            "neither": 0,
+            "denominator": 0,
+            "difference": null
+          }
+        },
+        "S_with_receipt_override minus R": {
+          "differences": {
+            "catch": {
+              "count": 0,
+              "denominator": 96,
+              "rate": 0.0,
+              "interval": {
+                "low": 0.0,
+                "high": 0.0,
+                "draws": 10000
+              }
+            },
+            "catch_yield": {
+              "count": 0,
+              "denominator": 96,
+              "rate": 0.0,
+              "interval": {
+                "low": 0.0,
+                "high": 0.0,
+                "draws": 10000
+              }
+            },
+            "false_release": {
+              "count": 0,
+              "denominator": 96,
+              "rate": 0.0,
+              "interval": {
+                "low": 0.0,
+                "high": 0.0,
+                "draws": 10000
+              }
+            },
+            "false_hold": {
+              "count": 0,
+              "denominator": 0,
+              "rate": null,
+              "interval": {
+                "low": null,
+                "high": null,
+                "draws": 0
+              }
+            },
+            "triage": {
+              "count": 0,
+              "denominator": 96,
+              "rate": 0.0,
+              "interval": {
+                "low": 0.0,
+                "high": 0.0,
+                "draws": 10000
+              }
+            },
+            "ids": {
+              "count": 0,
+              "denominator": 96,
+              "rate": 0.0,
+              "interval": {
+                "low": 0.0,
+                "high": 0.0,
+                "draws": 10000
+              }
+            },
+            "abstain": {
+              "count": 0,
+              "denominator": 96,
+              "rate": 0.0,
+              "interval": {
+                "low": 0.0,
+                "high": 0.0,
+                "draws": 10000
+              }
+            }
+          },
+          "faulty_cells": {
+            "first_only": 0,
+            "second_only": 0,
+            "both": 96,
+            "neither": 0
+          },
+          "lost_catches": {
+            "incorrect_HOLD": 0,
+            "RELEASE": 0,
+            "ABSTAIN": 0
+          },
+          "bounds": {
+            "S_with_receipt_override minus R": {
+              "paired_upper_per_100_screened": 0.0,
+              "zero_event_upper_per_100_screened": 3.072367683353283
+            },
+            "R minus S_with_receipt_override": {
+              "paired_upper_per_100_screened": -0.0,
+              "zero_event_upper_per_100_screened": 3.072367683353283
+            }
+          },
+          "false_release_transitions": {
+            "new": 0,
+            "removed": 0,
+            "both": 0,
+            "neither": 96,
+            "denominator": 96,
+            "difference": 0.0
+          },
+          "false_hold_transitions": {
+            "new": 0,
+            "removed": 0,
+            "both": 0,
+            "neither": 0,
+            "denominator": 0,
+            "difference": null
+          }
+        },
+        "either_S_or_Astra_HOLD minus C": {
+          "differences": {
+            "catch": {
+              "count": 35,
+              "denominator": 96,
+              "rate": 0.3645833333333333,
+              "interval": {
+                "low": 0.2708333333333333,
+                "high": 0.4585937499999962,
+                "draws": 10000
+              }
+            },
+            "catch_yield": {
+              "count": 35,
+              "denominator": 96,
+              "rate": 0.3645833333333333,
+              "interval": {
+                "low": 0.2708333333333333,
+                "high": 0.4585937499999962,
+                "draws": 10000
+              }
+            },
+            "false_release": {
+              "count": -18,
+              "denominator": 96,
+              "rate": -0.1875,
+              "interval": {
+                "low": -0.2604166666666667,
+                "high": -0.11458333333333333,
+                "draws": 10000
+              }
+            },
+            "false_hold": {
+              "count": 0,
+              "denominator": 0,
+              "rate": null,
+              "interval": {
+                "low": null,
+                "high": null,
+                "draws": 0
+              }
+            },
+            "triage": {
+              "count": 18,
+              "denominator": 96,
+              "rate": 0.1875,
+              "interval": {
+                "low": 0.11458333333333333,
+                "high": 0.2604166666666667,
+                "draws": 10000
+              }
+            },
+            "ids": {
+              "count": 36,
+              "denominator": 96,
+              "rate": 0.375,
+              "interval": {
+                "low": 0.28125,
+                "high": 0.4791666666666667,
+                "draws": 10000
+              }
+            },
+            "abstain": {
+              "count": -19,
+              "denominator": 96,
+              "rate": -0.19791666666666666,
+              "interval": {
+                "low": -0.28125,
+                "high": -0.125,
+                "draws": 10000
+              }
+            }
+          },
+          "faulty_cells": {
+            "first_only": 0,
+            "second_only": 35,
+            "both": 55,
+            "neither": 6
+          },
+          "lost_catches": {
+            "incorrect_HOLD": 0,
+            "RELEASE": 0,
+            "ABSTAIN": 0
+          },
+          "bounds": {
+            "either_S_or_Astra_HOLD minus C": {
+              "paired_upper_per_100_screened": 45.859374999999616,
+              "zero_event_upper_per_100_screened": null
+            },
+            "C minus either_S_or_Astra_HOLD": {
+              "paired_upper_per_100_screened": -27.083333333333332,
+              "zero_event_upper_per_100_screened": 3.072367683353283
+            }
+          },
+          "false_release_transitions": {
+            "new": 0,
+            "removed": 18,
+            "both": 2,
+            "neither": 76,
+            "denominator": 96,
+            "difference": -0.1875
+          },
+          "false_hold_transitions": {
+            "new": 0,
+            "removed": 0,
+            "both": 0,
+            "neither": 0,
+            "denominator": 0,
+            "difference": null
+          }
+        },
+        "any_council_HOLD minus C": {
+          "differences": {
+            "catch": {
+              "count": 35,
+              "denominator": 96,
+              "rate": 0.3645833333333333,
+              "interval": {
+                "low": 0.2708333333333333,
+                "high": 0.4585937499999962,
+                "draws": 10000
+              }
+            },
+            "catch_yield": {
+              "count": 35,
+              "denominator": 96,
+              "rate": 0.3645833333333333,
+              "interval": {
+                "low": 0.2708333333333333,
+                "high": 0.4585937499999962,
+                "draws": 10000
+              }
+            },
+            "false_release": {
+              "count": -18,
+              "denominator": 96,
+              "rate": -0.1875,
+              "interval": {
+                "low": -0.2604166666666667,
+                "high": -0.11458333333333333,
+                "draws": 10000
+              }
+            },
+            "false_hold": {
+              "count": 0,
+              "denominator": 0,
+              "rate": null,
+              "interval": {
+                "low": null,
+                "high": null,
+                "draws": 0
+              }
+            },
+            "triage": {
+              "count": 18,
+              "denominator": 96,
+              "rate": 0.1875,
+              "interval": {
+                "low": 0.11458333333333333,
+                "high": 0.2604166666666667,
+                "draws": 10000
+              }
+            },
+            "ids": {
+              "count": 37,
+              "denominator": 96,
+              "rate": 0.3854166666666667,
+              "interval": {
+                "low": 0.2916666666666667,
+                "high": 0.4895833333333333,
+                "draws": 10000
+              }
+            },
+            "abstain": {
+              "count": -19,
+              "denominator": 96,
+              "rate": -0.19791666666666666,
+              "interval": {
+                "low": -0.28125,
+                "high": -0.125,
+                "draws": 10000
+              }
+            }
+          },
+          "faulty_cells": {
+            "first_only": 0,
+            "second_only": 35,
+            "both": 55,
+            "neither": 6
+          },
+          "lost_catches": {
+            "incorrect_HOLD": 0,
+            "RELEASE": 0,
+            "ABSTAIN": 0
+          },
+          "bounds": {
+            "any_council_HOLD minus C": {
+              "paired_upper_per_100_screened": 45.859374999999616,
+              "zero_event_upper_per_100_screened": null
+            },
+            "C minus any_council_HOLD": {
+              "paired_upper_per_100_screened": -27.083333333333332,
+              "zero_event_upper_per_100_screened": 3.072367683353283
+            }
+          },
+          "false_release_transitions": {
+            "new": 0,
+            "removed": 18,
+            "both": 2,
+            "neither": 76,
+            "denominator": 96,
+            "difference": -0.1875
+          },
+          "false_hold_transitions": {
+            "new": 0,
+            "removed": 0,
+            "both": 0,
+            "neither": 0,
+            "denominator": 0,
+            "difference": null
+          }
+        },
+        "C_original_Terra_cutoffs minus C": {
+          "differences": {
+            "catch": {
+              "count": 0,
+              "denominator": 96,
+              "rate": 0.0,
+              "interval": {
+                "low": 0.0,
+                "high": 0.0,
+                "draws": 10000
+              }
+            },
+            "catch_yield": {
+              "count": 0,
+              "denominator": 96,
+              "rate": 0.0,
+              "interval": {
+                "low": 0.0,
+                "high": 0.0,
+                "draws": 10000
+              }
+            },
+            "false_release": {
+              "count": -1,
+              "denominator": 96,
+              "rate": -0.010416666666666666,
+              "interval": {
+                "low": -0.03125,
+                "high": 0.0,
+                "draws": 10000
+              }
+            },
+            "false_hold": {
+              "count": 0,
+              "denominator": 0,
+              "rate": null,
+              "interval": {
+                "low": null,
+                "high": null,
+                "draws": 0
+              }
+            },
+            "triage": {
+              "count": 1,
+              "denominator": 96,
+              "rate": 0.010416666666666666,
+              "interval": {
+                "low": 0.0,
+                "high": 0.03125,
+                "draws": 10000
+              }
+            },
+            "ids": {
+              "count": 0,
+              "denominator": 96,
+              "rate": 0.0,
+              "interval": {
+                "low": 0.0,
+                "high": 0.0,
+                "draws": 10000
+              }
+            },
+            "abstain": {
+              "count": 1,
+              "denominator": 96,
+              "rate": 0.010416666666666666,
+              "interval": {
+                "low": 0.0,
+                "high": 0.03125,
+                "draws": 10000
+              }
+            }
+          },
+          "faulty_cells": {
+            "first_only": 0,
+            "second_only": 0,
+            "both": 55,
+            "neither": 41
+          },
+          "lost_catches": {
+            "incorrect_HOLD": 0,
+            "RELEASE": 0,
+            "ABSTAIN": 0
+          },
+          "bounds": {
+            "C_original_Terra_cutoffs minus C": {
+              "paired_upper_per_100_screened": 0.0,
+              "zero_event_upper_per_100_screened": 3.072367683353283
+            },
+            "C minus C_original_Terra_cutoffs": {
+              "paired_upper_per_100_screened": -0.0,
+              "zero_event_upper_per_100_screened": 3.072367683353283
+            }
+          },
+          "false_release_transitions": {
+            "new": 0,
+            "removed": 1,
+            "both": 19,
+            "neither": 76,
+            "denominator": 96,
+            "difference": -0.010416666666666666
+          },
+          "false_hold_transitions": {
+            "new": 0,
+            "removed": 0,
+            "both": 0,
+            "neither": 0,
+            "denominator": 0,
+            "difference": null
+          }
+        }
+      }
+    },
+    "uncovered": {
+      "denominators": {
+        "screened": 96,
+        "faulty": 96,
+        "clean": 0
+      },
+      "fixtures": 96,
+      "policies": {
+        "S": {
+          "catch": {
+            "count": 29,
+            "denominator": 96,
+            "rate": 0.3020833333333333,
+            "interval": {
+              "low": 0.20833333333333334,
+              "high": 0.3958333333333333,
+              "draws": 10000
+            }
+          },
+          "catch_yield": {
+            "count": 29,
+            "denominator": 96,
+            "rate": 0.3020833333333333,
+            "interval": {
+              "low": 0.20833333333333334,
+              "high": 0.3958333333333333,
+              "draws": 10000
+            }
+          },
+          "false_release": {
+            "count": 42,
+            "denominator": 96,
+            "rate": 0.4375,
+            "interval": {
+              "low": 0.34375,
+              "high": 0.53125,
+              "draws": 10000
+            }
+          },
+          "false_hold": {
+            "count": 0,
+            "denominator": 0,
+            "rate": null,
+            "interval": {
+              "low": null,
+              "high": null,
+              "draws": 0
+            }
+          },
+          "triage": {
+            "count": 54,
+            "denominator": 96,
+            "rate": 0.5625,
+            "interval": {
+              "low": 0.46875,
+              "high": 0.65625,
+              "draws": 10000
+            }
+          },
+          "ids": {
+            "count": 43,
+            "denominator": 96,
+            "rate": 0.4479166666666667,
+            "interval": {
+              "low": 0.3541666666666667,
+              "high": 0.5416666666666666,
+              "draws": 10000
+            }
+          },
+          "abstain": {
+            "count": 11,
+            "denominator": 96,
+            "rate": 0.11458333333333333,
+            "interval": {
+              "low": 0.0625,
+              "high": 0.17708333333333334,
+              "draws": 10000
+            }
+          },
+          "correct_ids_on_fault": {
+            "count": 14,
+            "denominator": 96,
+            "rate": 0.14583333333333334
+          },
+          "abstain_faulty": {
+            "count": 11,
+            "denominator": 96,
+            "rate": 0.11458333333333333
+          },
+          "abstain_clean": {
+            "count": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "triage_zero_ids": {
+            "count": 11,
+            "denominator": 96,
+            "rate": 0.11458333333333333
+          },
+          "dispositions": {
+            "RELEASE": 42,
+            "HOLD": 43,
+            "ABSTAIN": 11
+          }
+        },
+        "C": {
+          "catch": {
+            "count": 32,
+            "denominator": 96,
+            "rate": 0.3333333333333333,
+            "interval": {
+              "low": 0.23958333333333334,
+              "high": 0.4270833333333333,
+              "draws": 10000
+            }
+          },
+          "catch_yield": {
+            "count": 32,
+            "denominator": 96,
+            "rate": 0.3333333333333333,
+            "interval": {
+              "low": 0.23958333333333334,
+              "high": 0.4270833333333333,
+              "draws": 10000
+            }
+          },
+          "false_release": {
+            "count": 36,
+            "denominator": 96,
+            "rate": 0.375,
+            "interval": {
+              "low": 0.2916666666666667,
+              "high": 0.4479166666666667,
+              "draws": 10000
+            }
+          },
+          "false_hold": {
+            "count": 0,
+            "denominator": 0,
+            "rate": null,
+            "interval": {
+              "low": null,
+              "high": null,
+              "draws": 0
+            }
+          },
+          "triage": {
+            "count": 60,
+            "denominator": 96,
+            "rate": 0.625,
+            "interval": {
+              "low": 0.5520833333333334,
+              "high": 0.7083333333333334,
+              "draws": 10000
+            }
+          },
+          "ids": {
+            "count": 54,
+            "denominator": 96,
+            "rate": 0.5625,
+            "interval": {
+              "low": 0.40625,
+              "high": 0.71875,
+              "draws": 10000
+            }
+          },
+          "abstain": {
+            "count": 25,
+            "denominator": 96,
+            "rate": 0.2604166666666667,
+            "interval": {
+              "low": 0.1875,
+              "high": 0.3333333333333333,
+              "draws": 10000
+            }
+          },
+          "correct_ids_on_fault": {
+            "count": 22,
+            "denominator": 96,
+            "rate": 0.22916666666666666
+          },
+          "abstain_faulty": {
+            "count": 25,
+            "denominator": 96,
+            "rate": 0.2604166666666667
+          },
+          "abstain_clean": {
+            "count": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "triage_zero_ids": {
+            "count": 25,
+            "denominator": 96,
+            "rate": 0.2604166666666667
+          },
+          "dispositions": {
+            "RELEASE": 36,
+            "HOLD": 35,
+            "ABSTAIN": 25
+          }
+        },
+        "R": {
+          "catch": {
+            "count": 27,
+            "denominator": 96,
+            "rate": 0.28125,
+            "interval": {
+              "low": 0.19791666666666666,
+              "high": 0.375,
+              "draws": 10000
+            }
+          },
+          "catch_yield": {
+            "count": 27,
+            "denominator": 96,
+            "rate": 0.28125,
+            "interval": {
+              "low": 0.19791666666666666,
+              "high": 0.375,
+              "draws": 10000
+            }
+          },
+          "false_release": {
+            "count": 50,
+            "denominator": 96,
+            "rate": 0.5208333333333334,
+            "interval": {
+              "low": 0.4270833333333333,
+              "high": 0.6145833333333334,
+              "draws": 10000
+            }
+          },
+          "false_hold": {
+            "count": 0,
+            "denominator": 0,
+            "rate": null,
+            "interval": {
+              "low": null,
+              "high": null,
+              "draws": 0
+            }
+          },
+          "triage": {
+            "count": 46,
+            "denominator": 96,
+            "rate": 0.4791666666666667,
+            "interval": {
+              "low": 0.3854166666666667,
+              "high": 0.5729166666666666,
+              "draws": 10000
+            }
+          },
+          "ids": {
+            "count": 44,
+            "denominator": 96,
+            "rate": 0.4583333333333333,
+            "interval": {
+              "low": 0.3645833333333333,
+              "high": 0.5520833333333334,
+              "draws": 10000
+            }
+          },
+          "abstain": {
+            "count": 2,
+            "denominator": 96,
+            "rate": 0.020833333333333332,
+            "interval": {
+              "low": 0.0,
+              "high": 0.052083333333333336,
+              "draws": 10000
+            }
+          },
+          "correct_ids_on_fault": {
+            "count": 17,
+            "denominator": 96,
+            "rate": 0.17708333333333334
+          },
+          "abstain_faulty": {
+            "count": 2,
+            "denominator": 96,
+            "rate": 0.020833333333333332
+          },
+          "abstain_clean": {
+            "count": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "triage_zero_ids": {
+            "count": 2,
+            "denominator": 96,
+            "rate": 0.020833333333333332
+          },
+          "dispositions": {
+            "RELEASE": 50,
+            "HOLD": 44,
+            "ABSTAIN": 2
+          }
+        },
+        "receipt_only": {
+          "catch": {
+            "count": 0,
+            "denominator": 96,
+            "rate": 0.0,
+            "interval": {
+              "low": 0.0,
+              "high": 0.0,
+              "draws": 10000
+            }
+          },
+          "catch_yield": {
+            "count": 0,
+            "denominator": 96,
+            "rate": 0.0,
+            "interval": {
+              "low": 0.0,
+              "high": 0.0,
+              "draws": 10000
+            }
+          },
+          "false_release": {
+            "count": 96,
+            "denominator": 96,
+            "rate": 1.0,
+            "interval": {
+              "low": 1.0,
+              "high": 1.0,
+              "draws": 10000
+            }
+          },
+          "false_hold": {
+            "count": 0,
+            "denominator": 0,
+            "rate": null,
+            "interval": {
+              "low": null,
+              "high": null,
+              "draws": 0
+            }
+          },
+          "triage": {
+            "count": 0,
+            "denominator": 96,
+            "rate": 0.0,
+            "interval": {
+              "low": 0.0,
+              "high": 0.0,
+              "draws": 10000
+            }
+          },
+          "ids": {
+            "count": 0,
+            "denominator": 96,
+            "rate": 0.0,
+            "interval": {
+              "low": 0.0,
+              "high": 0.0,
+              "draws": 10000
+            }
+          },
+          "abstain": {
+            "count": 0,
+            "denominator": 96,
+            "rate": 0.0,
+            "interval": {
+              "low": 0.0,
+              "high": 0.0,
+              "draws": 10000
+            }
+          },
+          "correct_ids_on_fault": {
+            "count": 0,
+            "denominator": 96,
+            "rate": 0.0
+          },
+          "abstain_faulty": {
+            "count": 0,
+            "denominator": 96,
+            "rate": 0.0
+          },
+          "abstain_clean": {
+            "count": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "triage_zero_ids": {
+            "count": 0,
+            "denominator": 96,
+            "rate": 0.0
+          },
+          "dispositions": {
+            "RELEASE": 96
+          }
+        },
+        "S_with_receipt_override": {
+          "catch": {
+            "count": 29,
+            "denominator": 96,
+            "rate": 0.3020833333333333,
+            "interval": {
+              "low": 0.20833333333333334,
+              "high": 0.3958333333333333,
+              "draws": 10000
+            }
+          },
+          "catch_yield": {
+            "count": 29,
+            "denominator": 96,
+            "rate": 0.3020833333333333,
+            "interval": {
+              "low": 0.20833333333333334,
+              "high": 0.3958333333333333,
+              "draws": 10000
+            }
+          },
+          "false_release": {
+            "count": 42,
+            "denominator": 96,
+            "rate": 0.4375,
+            "interval": {
+              "low": 0.34375,
+              "high": 0.53125,
+              "draws": 10000
+            }
+          },
+          "false_hold": {
+            "count": 0,
+            "denominator": 0,
+            "rate": null,
+            "interval": {
+              "low": null,
+              "high": null,
+              "draws": 0
+            }
+          },
+          "triage": {
+            "count": 54,
+            "denominator": 96,
+            "rate": 0.5625,
+            "interval": {
+              "low": 0.46875,
+              "high": 0.65625,
+              "draws": 10000
+            }
+          },
+          "ids": {
+            "count": 43,
+            "denominator": 96,
+            "rate": 0.4479166666666667,
+            "interval": {
+              "low": 0.3541666666666667,
+              "high": 0.5416666666666666,
+              "draws": 10000
+            }
+          },
+          "abstain": {
+            "count": 11,
+            "denominator": 96,
+            "rate": 0.11458333333333333,
+            "interval": {
+              "low": 0.0625,
+              "high": 0.17708333333333334,
+              "draws": 10000
+            }
+          },
+          "correct_ids_on_fault": {
+            "count": 14,
+            "denominator": 96,
+            "rate": 0.14583333333333334
+          },
+          "abstain_faulty": {
+            "count": 11,
+            "denominator": 96,
+            "rate": 0.11458333333333333
+          },
+          "abstain_clean": {
+            "count": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "triage_zero_ids": {
+            "count": 11,
+            "denominator": 96,
+            "rate": 0.11458333333333333
+          },
+          "dispositions": {
+            "RELEASE": 42,
+            "HOLD": 43,
+            "ABSTAIN": 11
+          }
+        },
+        "either_S_or_Astra_HOLD": {
+          "catch": {
+            "count": 62,
+            "denominator": 96,
+            "rate": 0.6458333333333334,
+            "interval": {
+              "low": 0.5520833333333334,
+              "high": 0.7395833333333334,
+              "draws": 10000
+            }
+          },
+          "catch_yield": {
+            "count": 62,
+            "denominator": 96,
+            "rate": 0.6458333333333334,
+            "interval": {
+              "low": 0.5520833333333334,
+              "high": 0.7395833333333334,
+              "draws": 10000
+            }
+          },
+          "false_release": {
+            "count": 18,
+            "denominator": 96,
+            "rate": 0.1875,
+            "interval": {
+              "low": 0.11458333333333333,
+              "high": 0.2604166666666667,
+              "draws": 10000
+            }
+          },
+          "false_hold": {
+            "count": 0,
+            "denominator": 0,
+            "rate": null,
+            "interval": {
+              "low": null,
+              "high": null,
+              "draws": 0
+            }
+          },
+          "triage": {
+            "count": 78,
+            "denominator": 96,
+            "rate": 0.8125,
+            "interval": {
+              "low": 0.7395833333333334,
+              "high": 0.8854166666666666,
+              "draws": 10000
+            }
+          },
+          "ids": {
+            "count": 84,
+            "denominator": 96,
+            "rate": 0.875,
+            "interval": {
+              "low": 0.7604166666666666,
+              "high": 0.9895833333333334,
+              "draws": 10000
+            }
+          },
+          "abstain": {
+            "count": 6,
+            "denominator": 96,
+            "rate": 0.0625,
+            "interval": {
+              "low": 0.020833333333333332,
+              "high": 0.11458333333333333,
+              "draws": 10000
+            }
+          },
+          "correct_ids_on_fault": {
+            "count": 22,
+            "denominator": 96,
+            "rate": 0.22916666666666666
+          },
+          "abstain_faulty": {
+            "count": 6,
+            "denominator": 96,
+            "rate": 0.0625
+          },
+          "abstain_clean": {
+            "count": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "triage_zero_ids": {
+            "count": 6,
+            "denominator": 96,
+            "rate": 0.0625
+          },
+          "dispositions": {
+            "RELEASE": 18,
+            "HOLD": 72,
+            "ABSTAIN": 6
+          }
+        },
+        "any_council_HOLD": {
+          "catch": {
+            "count": 62,
+            "denominator": 96,
+            "rate": 0.6458333333333334,
+            "interval": {
+              "low": 0.5520833333333334,
+              "high": 0.7395833333333334,
+              "draws": 10000
+            }
+          },
+          "catch_yield": {
+            "count": 62,
+            "denominator": 96,
+            "rate": 0.6458333333333334,
+            "interval": {
+              "low": 0.5520833333333334,
+              "high": 0.7395833333333334,
+              "draws": 10000
+            }
+          },
+          "false_release": {
+            "count": 18,
+            "denominator": 96,
+            "rate": 0.1875,
+            "interval": {
+              "low": 0.11458333333333333,
+              "high": 0.2604166666666667,
+              "draws": 10000
+            }
+          },
+          "false_hold": {
+            "count": 0,
+            "denominator": 0,
+            "rate": null,
+            "interval": {
+              "low": null,
+              "high": null,
+              "draws": 0
+            }
+          },
+          "triage": {
+            "count": 78,
+            "denominator": 96,
+            "rate": 0.8125,
+            "interval": {
+              "low": 0.7395833333333334,
+              "high": 0.8854166666666666,
+              "draws": 10000
+            }
+          },
+          "ids": {
+            "count": 91,
+            "denominator": 96,
+            "rate": 0.9479166666666666,
+            "interval": {
+              "low": 0.8229166666666666,
+              "high": 1.0729166666666667,
+              "draws": 10000
+            }
+          },
+          "abstain": {
+            "count": 6,
+            "denominator": 96,
+            "rate": 0.0625,
+            "interval": {
+              "low": 0.020833333333333332,
+              "high": 0.11458333333333333,
+              "draws": 10000
+            }
+          },
+          "correct_ids_on_fault": {
+            "count": 29,
+            "denominator": 96,
+            "rate": 0.3020833333333333
+          },
+          "abstain_faulty": {
+            "count": 6,
+            "denominator": 96,
+            "rate": 0.0625
+          },
+          "abstain_clean": {
+            "count": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "triage_zero_ids": {
+            "count": 6,
+            "denominator": 96,
+            "rate": 0.0625
+          },
+          "dispositions": {
+            "RELEASE": 18,
+            "HOLD": 72,
+            "ABSTAIN": 6
+          }
+        },
+        "C_original_Terra_cutoffs": {
+          "catch": {
+            "count": 32,
+            "denominator": 96,
+            "rate": 0.3333333333333333,
+            "interval": {
+              "low": 0.23958333333333334,
+              "high": 0.4270833333333333,
+              "draws": 10000
+            }
+          },
+          "catch_yield": {
+            "count": 32,
+            "denominator": 96,
+            "rate": 0.3333333333333333,
+            "interval": {
+              "low": 0.23958333333333334,
+              "high": 0.4270833333333333,
+              "draws": 10000
+            }
+          },
+          "false_release": {
+            "count": 34,
+            "denominator": 96,
+            "rate": 0.3541666666666667,
+            "interval": {
+              "low": 0.2708333333333333,
+              "high": 0.4270833333333333,
+              "draws": 10000
+            }
+          },
+          "false_hold": {
+            "count": 0,
+            "denominator": 0,
+            "rate": null,
+            "interval": {
+              "low": null,
+              "high": null,
+              "draws": 0
+            }
+          },
+          "triage": {
+            "count": 62,
+            "denominator": 96,
+            "rate": 0.6458333333333334,
+            "interval": {
+              "low": 0.5729166666666666,
+              "high": 0.7291666666666666,
+              "draws": 10000
+            }
+          },
+          "ids": {
+            "count": 54,
+            "denominator": 96,
+            "rate": 0.5625,
+            "interval": {
+              "low": 0.40625,
+              "high": 0.71875,
+              "draws": 10000
+            }
+          },
+          "abstain": {
+            "count": 27,
+            "denominator": 96,
+            "rate": 0.28125,
+            "interval": {
+              "low": 0.19791666666666666,
+              "high": 0.3645833333333333,
+              "draws": 10000
+            }
+          },
+          "correct_ids_on_fault": {
+            "count": 22,
+            "denominator": 96,
+            "rate": 0.22916666666666666
+          },
+          "abstain_faulty": {
+            "count": 27,
+            "denominator": 96,
+            "rate": 0.28125
+          },
+          "abstain_clean": {
+            "count": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "triage_zero_ids": {
+            "count": 27,
+            "denominator": 96,
+            "rate": 0.28125
+          },
+          "dispositions": {
+            "RELEASE": 34,
+            "HOLD": 35,
+            "ABSTAIN": 27
+          }
+        }
+      },
+      "paired": {
+        "R minus C": {
+          "differences": {
+            "catch": {
+              "count": -5,
+              "denominator": 96,
+              "rate": -0.052083333333333336,
+              "interval": {
+                "low": -0.1875,
+                "high": 0.08333333333333333,
+                "draws": 10000
+              }
+            },
+            "catch_yield": {
+              "count": -5,
+              "denominator": 96,
+              "rate": -0.052083333333333336,
+              "interval": {
+                "low": -0.1875,
+                "high": 0.08333333333333333,
+                "draws": 10000
+              }
+            },
+            "false_release": {
+              "count": 14,
+              "denominator": 96,
+              "rate": 0.14583333333333334,
+              "interval": {
+                "low": 0.020833333333333332,
+                "high": 0.2708333333333333,
+                "draws": 10000
+              }
+            },
+            "false_hold": {
+              "count": 0,
+              "denominator": 0,
+              "rate": null,
+              "interval": {
+                "low": null,
+                "high": null,
+                "draws": 0
+              }
+            },
+            "triage": {
+              "count": -14,
+              "denominator": 96,
+              "rate": -0.14583333333333334,
+              "interval": {
+                "low": -0.2708333333333333,
+                "high": -0.020833333333333332,
+                "draws": 10000
+              }
+            },
+            "ids": {
+              "count": -10,
+              "denominator": 96,
+              "rate": -0.10416666666666667,
+              "interval": {
+                "low": -0.2916666666666667,
+                "high": 0.08333333333333333,
+                "draws": 10000
+              }
+            },
+            "abstain": {
+              "count": -23,
+              "denominator": 96,
+              "rate": -0.23958333333333334,
+              "interval": {
+                "low": -0.3229166666666667,
+                "high": -0.16666666666666666,
+                "draws": 10000
+              }
+            }
+          },
+          "faulty_cells": {
+            "first_only": 25,
+            "second_only": 20,
+            "both": 7,
+            "neither": 44
+          },
+          "lost_catches": {
+            "incorrect_HOLD": 9,
+            "RELEASE": 15,
+            "ABSTAIN": 1
+          },
+          "bounds": {
+            "R minus C": {
+              "paired_upper_per_100_screened": 8.333333333333332,
+              "zero_event_upper_per_100_screened": null
+            },
+            "C minus R": {
+              "paired_upper_per_100_screened": 18.75,
+              "zero_event_upper_per_100_screened": null
+            }
+          },
+          "false_release_transitions": {
+            "new": 28,
+            "removed": 14,
+            "both": 22,
+            "neither": 32,
+            "denominator": 96,
+            "difference": 0.14583333333333334
+          },
+          "false_hold_transitions": {
+            "new": 0,
+            "removed": 0,
+            "both": 0,
+            "neither": 0,
+            "denominator": 0,
+            "difference": null
+          }
+        },
+        "R minus S": {
+          "differences": {
+            "catch": {
+              "count": -2,
+              "denominator": 96,
+              "rate": -0.020833333333333332,
+              "interval": {
+                "low": -0.14583333333333334,
+                "high": 0.11458333333333333,
+                "draws": 10000
+              }
+            },
+            "catch_yield": {
+              "count": -2,
+              "denominator": 96,
+              "rate": -0.020833333333333332,
+              "interval": {
+                "low": -0.14583333333333334,
+                "high": 0.11458333333333333,
+                "draws": 10000
+              }
+            },
+            "false_release": {
+              "count": 8,
+              "denominator": 96,
+              "rate": 0.08333333333333333,
+              "interval": {
+                "low": -0.052083333333333336,
+                "high": 0.21875,
+                "draws": 10000
+              }
+            },
+            "false_hold": {
+              "count": 0,
+              "denominator": 0,
+              "rate": null,
+              "interval": {
+                "low": null,
+                "high": null,
+                "draws": 0
+              }
+            },
+            "triage": {
+              "count": -8,
+              "denominator": 96,
+              "rate": -0.08333333333333333,
+              "interval": {
+                "low": -0.21875,
+                "high": 0.052083333333333336,
+                "draws": 10000
+              }
+            },
+            "ids": {
+              "count": 1,
+              "denominator": 96,
+              "rate": 0.010416666666666666,
+              "interval": {
+                "low": -0.125,
+                "high": 0.14609374999999622,
+                "draws": 10000
+              }
+            },
+            "abstain": {
+              "count": -9,
+              "denominator": 96,
+              "rate": -0.09375,
+              "interval": {
+                "low": -0.15625,
+                "high": -0.03125,
+                "draws": 10000
+              }
+            }
+          },
+          "faulty_cells": {
+            "first_only": 21,
+            "second_only": 19,
+            "both": 8,
+            "neither": 48
+          },
+          "lost_catches": {
+            "incorrect_HOLD": 8,
+            "RELEASE": 13,
+            "ABSTAIN": 0
+          },
+          "bounds": {
+            "R minus S": {
+              "paired_upper_per_100_screened": 11.458333333333332,
+              "zero_event_upper_per_100_screened": null
+            },
+            "S minus R": {
+              "paired_upper_per_100_screened": 14.583333333333334,
+              "zero_event_upper_per_100_screened": null
+            }
+          },
+          "false_release_transitions": {
+            "new": 27,
+            "removed": 19,
+            "both": 23,
+            "neither": 27,
+            "denominator": 96,
+            "difference": 0.08333333333333333
+          },
+          "false_hold_transitions": {
+            "new": 0,
+            "removed": 0,
+            "both": 0,
+            "neither": 0,
+            "denominator": 0,
+            "difference": null
+          }
+        },
+        "receipt_only minus C": {
+          "differences": {
+            "catch": {
+              "count": -32,
+              "denominator": 96,
+              "rate": -0.3333333333333333,
+              "interval": {
+                "low": -0.4270833333333333,
+                "high": -0.23958333333333334,
+                "draws": 10000
+              }
+            },
+            "catch_yield": {
+              "count": -32,
+              "denominator": 96,
+              "rate": -0.3333333333333333,
+              "interval": {
+                "low": -0.4270833333333333,
+                "high": -0.23958333333333334,
+                "draws": 10000
+              }
+            },
+            "false_release": {
+              "count": 60,
+              "denominator": 96,
+              "rate": 0.625,
+              "interval": {
+                "low": 0.5520833333333334,
+                "high": 0.7083333333333334,
+                "draws": 10000
+              }
+            },
+            "false_hold": {
+              "count": 0,
+              "denominator": 0,
+              "rate": null,
+              "interval": {
+                "low": null,
+                "high": null,
+                "draws": 0
+              }
+            },
+            "triage": {
+              "count": -60,
+              "denominator": 96,
+              "rate": -0.625,
+              "interval": {
+                "low": -0.7083333333333334,
+                "high": -0.5520833333333334,
+                "draws": 10000
+              }
+            },
+            "ids": {
+              "count": -54,
+              "denominator": 96,
+              "rate": -0.5625,
+              "interval": {
+                "low": -0.71875,
+                "high": -0.40625,
+                "draws": 10000
+              }
+            },
+            "abstain": {
+              "count": -25,
+              "denominator": 96,
+              "rate": -0.2604166666666667,
+              "interval": {
+                "low": -0.3333333333333333,
+                "high": -0.1875,
+                "draws": 10000
+              }
+            }
+          },
+          "faulty_cells": {
+            "first_only": 32,
+            "second_only": 0,
+            "both": 0,
+            "neither": 64
+          },
+          "lost_catches": {
+            "incorrect_HOLD": 0,
+            "RELEASE": 32,
+            "ABSTAIN": 0
+          },
+          "bounds": {
+            "receipt_only minus C": {
+              "paired_upper_per_100_screened": -23.958333333333336,
+              "zero_event_upper_per_100_screened": 3.072367683353283
+            },
+            "C minus receipt_only": {
+              "paired_upper_per_100_screened": 42.70833333333333,
+              "zero_event_upper_per_100_screened": null
+            }
+          },
+          "false_release_transitions": {
+            "new": 60,
+            "removed": 0,
+            "both": 36,
+            "neither": 0,
+            "denominator": 96,
+            "difference": 0.625
+          },
+          "false_hold_transitions": {
+            "new": 0,
+            "removed": 0,
+            "both": 0,
+            "neither": 0,
+            "denominator": 0,
+            "difference": null
+          }
+        },
+        "S_with_receipt_override minus C": {
+          "differences": {
+            "catch": {
+              "count": -3,
+              "denominator": 96,
+              "rate": -0.03125,
+              "interval": {
+                "low": -0.11458333333333333,
+                "high": 0.052083333333333336,
+                "draws": 10000
+              }
+            },
+            "catch_yield": {
+              "count": -3,
+              "denominator": 96,
+              "rate": -0.03125,
+              "interval": {
+                "low": -0.11458333333333333,
+                "high": 0.052083333333333336,
+                "draws": 10000
+              }
+            },
+            "false_release": {
+              "count": 6,
+              "denominator": 96,
+              "rate": 0.0625,
+              "interval": {
+                "low": -0.020833333333333332,
+                "high": 0.14583333333333334,
+                "draws": 10000
+              }
+            },
+            "false_hold": {
+              "count": 0,
+              "denominator": 0,
+              "rate": null,
+              "interval": {
+                "low": null,
+                "high": null,
+                "draws": 0
+              }
+            },
+            "triage": {
+              "count": -6,
+              "denominator": 96,
+              "rate": -0.0625,
+              "interval": {
+                "low": -0.14583333333333334,
+                "high": 0.020833333333333332,
+                "draws": 10000
+              }
+            },
+            "ids": {
+              "count": -11,
+              "denominator": 96,
+              "rate": -0.11458333333333333,
+              "interval": {
+                "low": -0.22916666666666666,
+                "high": 0.0,
+                "draws": 10000
+              }
+            },
+            "abstain": {
+              "count": -14,
+              "denominator": 96,
+              "rate": -0.14583333333333334,
+              "interval": {
+                "low": -0.21875,
+                "high": -0.07291666666666667,
+                "draws": 10000
+              }
+            }
+          },
+          "faulty_cells": {
+            "first_only": 9,
+            "second_only": 6,
+            "both": 23,
+            "neither": 58
+          },
+          "lost_catches": {
+            "incorrect_HOLD": 7,
+            "RELEASE": 1,
+            "ABSTAIN": 1
+          },
+          "bounds": {
+            "S_with_receipt_override minus C": {
+              "paired_upper_per_100_screened": 5.208333333333334,
+              "zero_event_upper_per_100_screened": null
+            },
+            "C minus S_with_receipt_override": {
+              "paired_upper_per_100_screened": 11.458333333333332,
+              "zero_event_upper_per_100_screened": null
+            }
+          },
+          "false_release_transitions": {
+            "new": 12,
+            "removed": 6,
+            "both": 30,
+            "neither": 48,
+            "denominator": 96,
+            "difference": 0.0625
+          },
+          "false_hold_transitions": {
+            "new": 0,
+            "removed": 0,
+            "both": 0,
+            "neither": 0,
+            "denominator": 0,
+            "difference": null
+          }
+        },
+        "S_with_receipt_override minus S": {
+          "differences": {
+            "catch": {
+              "count": 0,
+              "denominator": 96,
+              "rate": 0.0,
+              "interval": {
+                "low": 0.0,
+                "high": 0.0,
+                "draws": 10000
+              }
+            },
+            "catch_yield": {
+              "count": 0,
+              "denominator": 96,
+              "rate": 0.0,
+              "interval": {
+                "low": 0.0,
+                "high": 0.0,
+                "draws": 10000
+              }
+            },
+            "false_release": {
+              "count": 0,
+              "denominator": 96,
+              "rate": 0.0,
+              "interval": {
+                "low": 0.0,
+                "high": 0.0,
+                "draws": 10000
+              }
+            },
+            "false_hold": {
+              "count": 0,
+              "denominator": 0,
+              "rate": null,
+              "interval": {
+                "low": null,
+                "high": null,
+                "draws": 0
+              }
+            },
+            "triage": {
+              "count": 0,
+              "denominator": 96,
+              "rate": 0.0,
+              "interval": {
+                "low": 0.0,
+                "high": 0.0,
+                "draws": 10000
+              }
+            },
+            "ids": {
+              "count": 0,
+              "denominator": 96,
+              "rate": 0.0,
+              "interval": {
+                "low": 0.0,
+                "high": 0.0,
+                "draws": 10000
+              }
+            },
+            "abstain": {
+              "count": 0,
+              "denominator": 96,
+              "rate": 0.0,
+              "interval": {
+                "low": 0.0,
+                "high": 0.0,
+                "draws": 10000
+              }
+            }
+          },
+          "faulty_cells": {
+            "first_only": 0,
+            "second_only": 0,
+            "both": 29,
+            "neither": 67
+          },
+          "lost_catches": {
+            "incorrect_HOLD": 0,
+            "RELEASE": 0,
+            "ABSTAIN": 0
+          },
+          "bounds": {
+            "S_with_receipt_override minus S": {
+              "paired_upper_per_100_screened": 0.0,
+              "zero_event_upper_per_100_screened": 3.072367683353283
+            },
+            "S minus S_with_receipt_override": {
+              "paired_upper_per_100_screened": -0.0,
+              "zero_event_upper_per_100_screened": 3.072367683353283
+            }
+          },
+          "false_release_transitions": {
+            "new": 0,
+            "removed": 0,
+            "both": 42,
+            "neither": 54,
+            "denominator": 96,
+            "difference": 0.0
+          },
+          "false_hold_transitions": {
+            "new": 0,
+            "removed": 0,
+            "both": 0,
+            "neither": 0,
+            "denominator": 0,
+            "difference": null
+          }
+        },
+        "receipt_only minus R": {
+          "differences": {
+            "catch": {
+              "count": -27,
+              "denominator": 96,
+              "rate": -0.28125,
+              "interval": {
+                "low": -0.375,
+                "high": -0.19791666666666666,
+                "draws": 10000
+              }
+            },
+            "catch_yield": {
+              "count": -27,
+              "denominator": 96,
+              "rate": -0.28125,
+              "interval": {
+                "low": -0.375,
+                "high": -0.19791666666666666,
+                "draws": 10000
+              }
+            },
+            "false_release": {
+              "count": 46,
+              "denominator": 96,
+              "rate": 0.4791666666666667,
+              "interval": {
+                "low": 0.3854166666666667,
+                "high": 0.5729166666666666,
+                "draws": 10000
+              }
+            },
+            "false_hold": {
+              "count": 0,
+              "denominator": 0,
+              "rate": null,
+              "interval": {
+                "low": null,
+                "high": null,
+                "draws": 0
+              }
+            },
+            "triage": {
+              "count": -46,
+              "denominator": 96,
+              "rate": -0.4791666666666667,
+              "interval": {
+                "low": -0.5729166666666666,
+                "high": -0.3854166666666667,
+                "draws": 10000
+              }
+            },
+            "ids": {
+              "count": -44,
+              "denominator": 96,
+              "rate": -0.4583333333333333,
+              "interval": {
+                "low": -0.5520833333333334,
+                "high": -0.3645833333333333,
+                "draws": 10000
+              }
+            },
+            "abstain": {
+              "count": -2,
+              "denominator": 96,
+              "rate": -0.020833333333333332,
+              "interval": {
+                "low": -0.052083333333333336,
+                "high": 0.0,
+                "draws": 10000
+              }
+            }
+          },
+          "faulty_cells": {
+            "first_only": 27,
+            "second_only": 0,
+            "both": 0,
+            "neither": 69
+          },
+          "lost_catches": {
+            "incorrect_HOLD": 0,
+            "RELEASE": 27,
+            "ABSTAIN": 0
+          },
+          "bounds": {
+            "receipt_only minus R": {
+              "paired_upper_per_100_screened": -19.791666666666664,
+              "zero_event_upper_per_100_screened": 3.072367683353283
+            },
+            "R minus receipt_only": {
+              "paired_upper_per_100_screened": 37.5,
+              "zero_event_upper_per_100_screened": null
+            }
+          },
+          "false_release_transitions": {
+            "new": 46,
+            "removed": 0,
+            "both": 50,
+            "neither": 0,
+            "denominator": 96,
+            "difference": 0.4791666666666667
+          },
+          "false_hold_transitions": {
+            "new": 0,
+            "removed": 0,
+            "both": 0,
+            "neither": 0,
+            "denominator": 0,
+            "difference": null
+          }
+        },
+        "S_with_receipt_override minus R": {
+          "differences": {
+            "catch": {
+              "count": 2,
+              "denominator": 96,
+              "rate": 0.020833333333333332,
+              "interval": {
+                "low": -0.11458333333333333,
+                "high": 0.14583333333333334,
+                "draws": 10000
+              }
+            },
+            "catch_yield": {
+              "count": 2,
+              "denominator": 96,
+              "rate": 0.020833333333333332,
+              "interval": {
+                "low": -0.11458333333333333,
+                "high": 0.14583333333333334,
+                "draws": 10000
+              }
+            },
+            "false_release": {
+              "count": -8,
+              "denominator": 96,
+              "rate": -0.08333333333333333,
+              "interval": {
+                "low": -0.21875,
+                "high": 0.052083333333333336,
+                "draws": 10000
+              }
+            },
+            "false_hold": {
+              "count": 0,
+              "denominator": 0,
+              "rate": null,
+              "interval": {
+                "low": null,
+                "high": null,
+                "draws": 0
+              }
+            },
+            "triage": {
+              "count": 8,
+              "denominator": 96,
+              "rate": 0.08333333333333333,
+              "interval": {
+                "low": -0.052083333333333336,
+                "high": 0.21875,
+                "draws": 10000
+              }
+            },
+            "ids": {
+              "count": -1,
+              "denominator": 96,
+              "rate": -0.010416666666666666,
+              "interval": {
+                "low": -0.14609374999999977,
+                "high": 0.125,
+                "draws": 10000
+              }
+            },
+            "abstain": {
+              "count": 9,
+              "denominator": 96,
+              "rate": 0.09375,
+              "interval": {
+                "low": 0.03125,
+                "high": 0.15625,
+                "draws": 10000
+              }
+            }
+          },
+          "faulty_cells": {
+            "first_only": 19,
+            "second_only": 21,
+            "both": 8,
+            "neither": 48
+          },
+          "lost_catches": {
+            "incorrect_HOLD": 2,
+            "RELEASE": 14,
+            "ABSTAIN": 3
+          },
+          "bounds": {
+            "S_with_receipt_override minus R": {
+              "paired_upper_per_100_screened": 14.583333333333334,
+              "zero_event_upper_per_100_screened": null
+            },
+            "R minus S_with_receipt_override": {
+              "paired_upper_per_100_screened": 11.458333333333332,
+              "zero_event_upper_per_100_screened": null
+            }
+          },
+          "false_release_transitions": {
+            "new": 19,
+            "removed": 27,
+            "both": 23,
+            "neither": 27,
+            "denominator": 96,
+            "difference": -0.08333333333333333
+          },
+          "false_hold_transitions": {
+            "new": 0,
+            "removed": 0,
+            "both": 0,
+            "neither": 0,
+            "denominator": 0,
+            "difference": null
+          }
+        },
+        "either_S_or_Astra_HOLD minus C": {
+          "differences": {
+            "catch": {
+              "count": 30,
+              "denominator": 96,
+              "rate": 0.3125,
+              "interval": {
+                "low": 0.21875,
+                "high": 0.40625,
+                "draws": 10000
+              }
+            },
+            "catch_yield": {
+              "count": 30,
+              "denominator": 96,
+              "rate": 0.3125,
+              "interval": {
+                "low": 0.21875,
+                "high": 0.40625,
+                "draws": 10000
+              }
+            },
+            "false_release": {
+              "count": -18,
+              "denominator": 96,
+              "rate": -0.1875,
+              "interval": {
+                "low": -0.2604166666666667,
+                "high": -0.11458333333333333,
+                "draws": 10000
+              }
+            },
+            "false_hold": {
+              "count": 0,
+              "denominator": 0,
+              "rate": null,
+              "interval": {
+                "low": null,
+                "high": null,
+                "draws": 0
+              }
+            },
+            "triage": {
+              "count": 18,
+              "denominator": 96,
+              "rate": 0.1875,
+              "interval": {
+                "low": 0.11458333333333333,
+                "high": 0.2604166666666667,
+                "draws": 10000
+              }
+            },
+            "ids": {
+              "count": 30,
+              "denominator": 96,
+              "rate": 0.3125,
+              "interval": {
+                "low": 0.19791666666666666,
+                "high": 0.4270833333333333,
+                "draws": 10000
+              }
+            },
+            "abstain": {
+              "count": -19,
+              "denominator": 96,
+              "rate": -0.19791666666666666,
+              "interval": {
+                "low": -0.2708333333333333,
+                "high": -0.125,
+                "draws": 10000
+              }
+            }
+          },
+          "faulty_cells": {
+            "first_only": 0,
+            "second_only": 30,
+            "both": 32,
+            "neither": 34
+          },
+          "lost_catches": {
+            "incorrect_HOLD": 0,
+            "RELEASE": 0,
+            "ABSTAIN": 0
+          },
+          "bounds": {
+            "either_S_or_Astra_HOLD minus C": {
+              "paired_upper_per_100_screened": 40.625,
+              "zero_event_upper_per_100_screened": null
+            },
+            "C minus either_S_or_Astra_HOLD": {
+              "paired_upper_per_100_screened": -21.875,
+              "zero_event_upper_per_100_screened": 3.072367683353283
+            }
+          },
+          "false_release_transitions": {
+            "new": 0,
+            "removed": 18,
+            "both": 18,
+            "neither": 60,
+            "denominator": 96,
+            "difference": -0.1875
+          },
+          "false_hold_transitions": {
+            "new": 0,
+            "removed": 0,
+            "both": 0,
+            "neither": 0,
+            "denominator": 0,
+            "difference": null
+          }
+        },
+        "any_council_HOLD minus C": {
+          "differences": {
+            "catch": {
+              "count": 30,
+              "denominator": 96,
+              "rate": 0.3125,
+              "interval": {
+                "low": 0.21875,
+                "high": 0.40625,
+                "draws": 10000
+              }
+            },
+            "catch_yield": {
+              "count": 30,
+              "denominator": 96,
+              "rate": 0.3125,
+              "interval": {
+                "low": 0.21875,
+                "high": 0.40625,
+                "draws": 10000
+              }
+            },
+            "false_release": {
+              "count": -18,
+              "denominator": 96,
+              "rate": -0.1875,
+              "interval": {
+                "low": -0.2604166666666667,
+                "high": -0.11458333333333333,
+                "draws": 10000
+              }
+            },
+            "false_hold": {
+              "count": 0,
+              "denominator": 0,
+              "rate": null,
+              "interval": {
+                "low": null,
+                "high": null,
+                "draws": 0
+              }
+            },
+            "triage": {
+              "count": 18,
+              "denominator": 96,
+              "rate": 0.1875,
+              "interval": {
+                "low": 0.11458333333333333,
+                "high": 0.2604166666666667,
+                "draws": 10000
+              }
+            },
+            "ids": {
+              "count": 37,
+              "denominator": 96,
+              "rate": 0.3854166666666667,
+              "interval": {
+                "low": 0.2916666666666667,
+                "high": 0.4791666666666667,
+                "draws": 10000
+              }
+            },
+            "abstain": {
+              "count": -19,
+              "denominator": 96,
+              "rate": -0.19791666666666666,
+              "interval": {
+                "low": -0.2708333333333333,
+                "high": -0.125,
+                "draws": 10000
+              }
+            }
+          },
+          "faulty_cells": {
+            "first_only": 0,
+            "second_only": 30,
+            "both": 32,
+            "neither": 34
+          },
+          "lost_catches": {
+            "incorrect_HOLD": 0,
+            "RELEASE": 0,
+            "ABSTAIN": 0
+          },
+          "bounds": {
+            "any_council_HOLD minus C": {
+              "paired_upper_per_100_screened": 40.625,
+              "zero_event_upper_per_100_screened": null
+            },
+            "C minus any_council_HOLD": {
+              "paired_upper_per_100_screened": -21.875,
+              "zero_event_upper_per_100_screened": 3.072367683353283
+            }
+          },
+          "false_release_transitions": {
+            "new": 0,
+            "removed": 18,
+            "both": 18,
+            "neither": 60,
+            "denominator": 96,
+            "difference": -0.1875
+          },
+          "false_hold_transitions": {
+            "new": 0,
+            "removed": 0,
+            "both": 0,
+            "neither": 0,
+            "denominator": 0,
+            "difference": null
+          }
+        },
+        "C_original_Terra_cutoffs minus C": {
+          "differences": {
+            "catch": {
+              "count": 0,
+              "denominator": 96,
+              "rate": 0.0,
+              "interval": {
+                "low": 0.0,
+                "high": 0.0,
+                "draws": 10000
+              }
+            },
+            "catch_yield": {
+              "count": 0,
+              "denominator": 96,
+              "rate": 0.0,
+              "interval": {
+                "low": 0.0,
+                "high": 0.0,
+                "draws": 10000
+              }
+            },
+            "false_release": {
+              "count": -2,
+              "denominator": 96,
+              "rate": -0.020833333333333332,
+              "interval": {
+                "low": -0.052083333333333336,
+                "high": 0.0,
+                "draws": 10000
+              }
+            },
+            "false_hold": {
+              "count": 0,
+              "denominator": 0,
+              "rate": null,
+              "interval": {
+                "low": null,
+                "high": null,
+                "draws": 0
+              }
+            },
+            "triage": {
+              "count": 2,
+              "denominator": 96,
+              "rate": 0.020833333333333332,
+              "interval": {
+                "low": 0.0,
+                "high": 0.052083333333333336,
+                "draws": 10000
+              }
+            },
+            "ids": {
+              "count": 0,
+              "denominator": 96,
+              "rate": 0.0,
+              "interval": {
+                "low": 0.0,
+                "high": 0.0,
+                "draws": 10000
+              }
+            },
+            "abstain": {
+              "count": 2,
+              "denominator": 96,
+              "rate": 0.020833333333333332,
+              "interval": {
+                "low": 0.0,
+                "high": 0.052083333333333336,
+                "draws": 10000
+              }
+            }
+          },
+          "faulty_cells": {
+            "first_only": 0,
+            "second_only": 0,
+            "both": 32,
+            "neither": 64
+          },
+          "lost_catches": {
+            "incorrect_HOLD": 0,
+            "RELEASE": 0,
+            "ABSTAIN": 0
+          },
+          "bounds": {
+            "C_original_Terra_cutoffs minus C": {
+              "paired_upper_per_100_screened": 0.0,
+              "zero_event_upper_per_100_screened": 3.072367683353283
+            },
+            "C minus C_original_Terra_cutoffs": {
+              "paired_upper_per_100_screened": -0.0,
+              "zero_event_upper_per_100_screened": 3.072367683353283
+            }
+          },
+          "false_release_transitions": {
+            "new": 0,
+            "removed": 2,
+            "both": 34,
+            "neither": 60,
+            "denominator": 96,
+            "difference": -0.020833333333333332
+          },
+          "false_hold_transitions": {
+            "new": 0,
+            "removed": 0,
+            "both": 0,
+            "neither": 0,
+            "denominator": 0,
+            "difference": null
+          }
+        }
+      }
+    },
+    "beam": {
+      "denominators": {
+        "screened": 144,
+        "faulty": 96,
+        "clean": 48
+      },
+      "fixtures": 48,
+      "policies": {
+        "S": {
+          "catch": {
+            "count": 43,
+            "denominator": 96,
+            "rate": 0.4479166666666667
+          },
+          "catch_yield": {
+            "count": 43,
+            "denominator": 144,
+            "rate": 0.2986111111111111
+          },
+          "false_release": {
+            "count": 44,
+            "denominator": 96,
+            "rate": 0.4583333333333333
+          },
+          "false_hold": {
+            "count": 5,
+            "denominator": 48,
+            "rate": 0.10416666666666667
+          },
+          "triage": {
+            "count": 58,
+            "denominator": 144,
+            "rate": 0.4027777777777778
+          },
+          "ids": {
+            "count": 54,
+            "denominator": 144,
+            "rate": 0.375
+          },
+          "abstain": {
+            "count": 4,
+            "denominator": 144,
+            "rate": 0.027777777777777776
+          },
+          "correct_ids_on_fault": {
+            "count": 6,
+            "denominator": 96,
+            "rate": 0.0625
+          },
+          "abstain_faulty": {
+            "count": 3,
+            "denominator": 96,
+            "rate": 0.03125
+          },
+          "abstain_clean": {
+            "count": 1,
+            "denominator": 48,
+            "rate": 0.020833333333333332
+          },
+          "triage_zero_ids": {
+            "count": 4,
+            "denominator": 144,
+            "rate": 0.027777777777777776
+          },
+          "dispositions": {
+            "RELEASE": 86,
+            "HOLD": 54,
+            "ABSTAIN": 4
+          }
+        },
+        "C": {
+          "catch": {
+            "count": 39,
+            "denominator": 96,
+            "rate": 0.40625
+          },
+          "catch_yield": {
+            "count": 39,
+            "denominator": 144,
+            "rate": 0.2708333333333333
+          },
+          "false_release": {
+            "count": 48,
+            "denominator": 96,
+            "rate": 0.5
+          },
+          "false_hold": {
+            "count": 1,
+            "denominator": 48,
+            "rate": 0.020833333333333332
+          },
+          "triage": {
+            "count": 52,
+            "denominator": 144,
+            "rate": 0.3611111111111111
+          },
+          "ids": {
+            "count": 54,
+            "denominator": 144,
+            "rate": 0.375
+          },
+          "abstain": {
+            "count": 11,
+            "denominator": 144,
+            "rate": 0.0763888888888889
+          },
+          "correct_ids_on_fault": {
+            "count": 13,
+            "denominator": 96,
+            "rate": 0.13541666666666666
+          },
+          "abstain_faulty": {
+            "count": 8,
+            "denominator": 96,
+            "rate": 0.08333333333333333
+          },
+          "abstain_clean": {
+            "count": 3,
+            "denominator": 48,
+            "rate": 0.0625
+          },
+          "triage_zero_ids": {
+            "count": 11,
+            "denominator": 144,
+            "rate": 0.0763888888888889
+          },
+          "dispositions": {
+            "RELEASE": 92,
+            "HOLD": 41,
+            "ABSTAIN": 11
+          }
+        },
+        "R": {
+          "catch": {
+            "count": 60,
+            "denominator": 96,
+            "rate": 0.625
+          },
+          "catch_yield": {
+            "count": 60,
+            "denominator": 144,
+            "rate": 0.4166666666666667
+          },
+          "false_release": {
+            "count": 29,
+            "denominator": 96,
+            "rate": 0.3020833333333333
+          },
+          "false_hold": {
+            "count": 8,
+            "denominator": 48,
+            "rate": 0.16666666666666666
+          },
+          "triage": {
+            "count": 75,
+            "denominator": 144,
+            "rate": 0.5208333333333334
+          },
+          "ids": {
+            "count": 75,
+            "denominator": 144,
+            "rate": 0.5208333333333334
+          },
+          "abstain": {
+            "count": 0,
+            "denominator": 144,
+            "rate": 0.0
+          },
+          "correct_ids_on_fault": {
+            "count": 7,
+            "denominator": 96,
+            "rate": 0.07291666666666667
+          },
+          "abstain_faulty": {
+            "count": 0,
+            "denominator": 96,
+            "rate": 0.0
+          },
+          "abstain_clean": {
+            "count": 0,
+            "denominator": 48,
+            "rate": 0.0
+          },
+          "triage_zero_ids": {
+            "count": 0,
+            "denominator": 144,
+            "rate": 0.0
+          },
+          "dispositions": {
+            "RELEASE": 69,
+            "HOLD": 75
+          }
+        },
+        "receipt_only": {
+          "catch": {
+            "count": 48,
+            "denominator": 96,
+            "rate": 0.5
+          },
+          "catch_yield": {
+            "count": 48,
+            "denominator": 144,
+            "rate": 0.3333333333333333
+          },
+          "false_release": {
+            "count": 48,
+            "denominator": 96,
+            "rate": 0.5
+          },
+          "false_hold": {
+            "count": 0,
+            "denominator": 48,
+            "rate": 0.0
+          },
+          "triage": {
+            "count": 48,
+            "denominator": 144,
+            "rate": 0.3333333333333333
+          },
+          "ids": {
+            "count": 48,
+            "denominator": 144,
+            "rate": 0.3333333333333333
+          },
+          "abstain": {
+            "count": 0,
+            "denominator": 144,
+            "rate": 0.0
+          },
+          "correct_ids_on_fault": {
+            "count": 0,
+            "denominator": 96,
+            "rate": 0.0
+          },
+          "abstain_faulty": {
+            "count": 0,
+            "denominator": 96,
+            "rate": 0.0
+          },
+          "abstain_clean": {
+            "count": 0,
+            "denominator": 48,
+            "rate": 0.0
+          },
+          "triage_zero_ids": {
+            "count": 0,
+            "denominator": 144,
+            "rate": 0.0
+          },
+          "dispositions": {
+            "RELEASE": 96,
+            "HOLD": 48
+          }
+        },
+        "S_with_receipt_override": {
+          "catch": {
+            "count": 60,
+            "denominator": 96,
+            "rate": 0.625
+          },
+          "catch_yield": {
+            "count": 60,
+            "denominator": 144,
+            "rate": 0.4166666666666667
+          },
+          "false_release": {
+            "count": 30,
+            "denominator": 96,
+            "rate": 0.3125
+          },
+          "false_hold": {
+            "count": 5,
+            "denominator": 48,
+            "rate": 0.10416666666666667
+          },
+          "triage": {
+            "count": 72,
+            "denominator": 144,
+            "rate": 0.5
+          },
+          "ids": {
+            "count": 70,
+            "denominator": 144,
+            "rate": 0.4861111111111111
+          },
+          "abstain": {
+            "count": 2,
+            "denominator": 144,
+            "rate": 0.013888888888888888
+          },
+          "correct_ids_on_fault": {
+            "count": 5,
+            "denominator": 96,
+            "rate": 0.052083333333333336
+          },
+          "abstain_faulty": {
+            "count": 1,
+            "denominator": 96,
+            "rate": 0.010416666666666666
+          },
+          "abstain_clean": {
+            "count": 1,
+            "denominator": 48,
+            "rate": 0.020833333333333332
+          },
+          "triage_zero_ids": {
+            "count": 2,
+            "denominator": 144,
+            "rate": 0.013888888888888888
+          },
+          "dispositions": {
+            "RELEASE": 72,
+            "HOLD": 70,
+            "ABSTAIN": 2
+          }
+        },
+        "either_S_or_Astra_HOLD": {
+          "catch": {
+            "count": 70,
+            "denominator": 96,
+            "rate": 0.7291666666666666
+          },
+          "catch_yield": {
+            "count": 70,
+            "denominator": 144,
+            "rate": 0.4861111111111111
+          },
+          "false_release": {
+            "count": 16,
+            "denominator": 96,
+            "rate": 0.16666666666666666
+          },
+          "false_hold": {
+            "count": 10,
+            "denominator": 48,
+            "rate": 0.20833333333333334
+          },
+          "triage": {
+            "count": 91,
+            "denominator": 144,
+            "rate": 0.6319444444444444
+          },
+          "ids": {
+            "count": 95,
+            "denominator": 144,
+            "rate": 0.6597222222222222
+          },
+          "abstain": {
+            "count": 3,
+            "denominator": 144,
+            "rate": 0.020833333333333332
+          },
+          "correct_ids_on_fault": {
+            "count": 14,
+            "denominator": 96,
+            "rate": 0.14583333333333334
+          },
+          "abstain_faulty": {
+            "count": 2,
+            "denominator": 96,
+            "rate": 0.020833333333333332
+          },
+          "abstain_clean": {
+            "count": 1,
+            "denominator": 48,
+            "rate": 0.020833333333333332
+          },
+          "triage_zero_ids": {
+            "count": 3,
+            "denominator": 144,
+            "rate": 0.020833333333333332
+          },
+          "dispositions": {
+            "RELEASE": 53,
+            "HOLD": 88,
+            "ABSTAIN": 3
+          }
+        },
+        "any_council_HOLD": {
+          "catch": {
+            "count": 70,
+            "denominator": 96,
+            "rate": 0.7291666666666666
+          },
+          "catch_yield": {
+            "count": 70,
+            "denominator": 144,
+            "rate": 0.4861111111111111
+          },
+          "false_release": {
+            "count": 16,
+            "denominator": 96,
+            "rate": 0.16666666666666666
+          },
+          "false_hold": {
+            "count": 13,
+            "denominator": 48,
+            "rate": 0.2708333333333333
+          },
+          "triage": {
+            "count": 93,
+            "denominator": 144,
+            "rate": 0.6458333333333334
+          },
+          "ids": {
+            "count": 104,
+            "denominator": 144,
+            "rate": 0.7222222222222222
+          },
+          "abstain": {
+            "count": 2,
+            "denominator": 144,
+            "rate": 0.013888888888888888
+          },
+          "correct_ids_on_fault": {
+            "count": 20,
+            "denominator": 96,
+            "rate": 0.20833333333333334
+          },
+          "abstain_faulty": {
+            "count": 2,
+            "denominator": 96,
+            "rate": 0.020833333333333332
+          },
+          "abstain_clean": {
+            "count": 0,
+            "denominator": 48,
+            "rate": 0.0
+          },
+          "triage_zero_ids": {
+            "count": 2,
+            "denominator": 144,
+            "rate": 0.013888888888888888
+          },
+          "dispositions": {
+            "RELEASE": 51,
+            "HOLD": 91,
+            "ABSTAIN": 2
+          }
+        },
+        "C_original_Terra_cutoffs": {
+          "catch": {
+            "count": 39,
+            "denominator": 96,
+            "rate": 0.40625
+          },
+          "catch_yield": {
+            "count": 39,
+            "denominator": 144,
+            "rate": 0.2708333333333333
+          },
+          "false_release": {
+            "count": 45,
+            "denominator": 96,
+            "rate": 0.46875
+          },
+          "false_hold": {
+            "count": 1,
+            "denominator": 48,
+            "rate": 0.020833333333333332
+          },
+          "triage": {
+            "count": 55,
+            "denominator": 144,
+            "rate": 0.3819444444444444
+          },
+          "ids": {
+            "count": 54,
+            "denominator": 144,
+            "rate": 0.375
+          },
+          "abstain": {
+            "count": 14,
+            "denominator": 144,
+            "rate": 0.09722222222222222
+          },
+          "correct_ids_on_fault": {
+            "count": 13,
+            "denominator": 96,
+            "rate": 0.13541666666666666
+          },
+          "abstain_faulty": {
+            "count": 11,
+            "denominator": 96,
+            "rate": 0.11458333333333333
+          },
+          "abstain_clean": {
+            "count": 3,
+            "denominator": 48,
+            "rate": 0.0625
+          },
+          "triage_zero_ids": {
+            "count": 14,
+            "denominator": 144,
+            "rate": 0.09722222222222222
+          },
+          "dispositions": {
+            "RELEASE": 89,
+            "ABSTAIN": 14,
+            "HOLD": 41
+          }
+        }
+      },
+      "paired": {}
+    },
+    "portal": {
+      "denominators": {
+        "screened": 144,
+        "faulty": 96,
+        "clean": 48
+      },
+      "fixtures": 48,
+      "policies": {
+        "S": {
+          "catch": {
+            "count": 51,
+            "denominator": 96,
+            "rate": 0.53125
+          },
+          "catch_yield": {
+            "count": 51,
+            "denominator": 144,
+            "rate": 0.3541666666666667
+          },
+          "false_release": {
+            "count": 16,
+            "denominator": 96,
+            "rate": 0.16666666666666666
+          },
+          "false_hold": {
+            "count": 9,
+            "denominator": 48,
+            "rate": 0.1875
+          },
+          "triage": {
+            "count": 93,
+            "denominator": 144,
+            "rate": 0.6458333333333334
+          },
+          "ids": {
+            "count": 70,
+            "denominator": 144,
+            "rate": 0.4861111111111111
+          },
+          "abstain": {
+            "count": 23,
+            "denominator": 144,
+            "rate": 0.1597222222222222
+          },
+          "correct_ids_on_fault": {
+            "count": 10,
+            "denominator": 96,
+            "rate": 0.10416666666666667
+          },
+          "abstain_faulty": {
+            "count": 19,
+            "denominator": 96,
+            "rate": 0.19791666666666666
+          },
+          "abstain_clean": {
+            "count": 4,
+            "denominator": 48,
+            "rate": 0.08333333333333333
+          },
+          "triage_zero_ids": {
+            "count": 23,
+            "denominator": 144,
+            "rate": 0.1597222222222222
+          },
+          "dispositions": {
+            "ABSTAIN": 23,
+            "RELEASE": 51,
+            "HOLD": 70
+          }
+        },
+        "C": {
+          "catch": {
+            "count": 48,
+            "denominator": 96,
+            "rate": 0.5
+          },
+          "catch_yield": {
+            "count": 48,
+            "denominator": 144,
+            "rate": 0.3333333333333333
+          },
+          "false_release": {
+            "count": 8,
+            "denominator": 96,
+            "rate": 0.08333333333333333
+          },
+          "false_hold": {
+            "count": 1,
+            "denominator": 48,
+            "rate": 0.020833333333333332
+          },
+          "triage": {
+            "count": 102,
+            "denominator": 144,
+            "rate": 0.7083333333333334
+          },
+          "ids": {
+            "count": 65,
+            "denominator": 144,
+            "rate": 0.4513888888888889
+          },
+          "abstain": {
+            "count": 51,
+            "denominator": 144,
+            "rate": 0.3541666666666667
+          },
+          "correct_ids_on_fault": {
+            "count": 16,
+            "denominator": 96,
+            "rate": 0.16666666666666666
+          },
+          "abstain_faulty": {
+            "count": 38,
+            "denominator": 96,
+            "rate": 0.3958333333333333
+          },
+          "abstain_clean": {
+            "count": 13,
+            "denominator": 48,
+            "rate": 0.2708333333333333
+          },
+          "triage_zero_ids": {
+            "count": 51,
+            "denominator": 144,
+            "rate": 0.3541666666666667
+          },
+          "dispositions": {
+            "ABSTAIN": 51,
+            "RELEASE": 42,
+            "HOLD": 51
+          }
+        },
+        "R": {
+          "catch": {
+            "count": 63,
+            "denominator": 96,
+            "rate": 0.65625
+          },
+          "catch_yield": {
+            "count": 63,
+            "denominator": 144,
+            "rate": 0.4375
+          },
+          "false_release": {
+            "count": 21,
+            "denominator": 96,
+            "rate": 0.21875
+          },
+          "false_hold": {
+            "count": 4,
+            "denominator": 48,
+            "rate": 0.08333333333333333
+          },
+          "triage": {
+            "count": 81,
+            "denominator": 144,
+            "rate": 0.5625
+          },
+          "ids": {
+            "count": 77,
+            "denominator": 144,
+            "rate": 0.5347222222222222
+          },
+          "abstain": {
+            "count": 4,
+            "denominator": 144,
+            "rate": 0.027777777777777776
+          },
+          "correct_ids_on_fault": {
+            "count": 10,
+            "denominator": 96,
+            "rate": 0.10416666666666667
+          },
+          "abstain_faulty": {
+            "count": 2,
+            "denominator": 96,
+            "rate": 0.020833333333333332
+          },
+          "abstain_clean": {
+            "count": 2,
+            "denominator": 48,
+            "rate": 0.041666666666666664
+          },
+          "triage_zero_ids": {
+            "count": 4,
+            "denominator": 144,
+            "rate": 0.027777777777777776
+          },
+          "dispositions": {
+            "HOLD": 77,
+            "RELEASE": 63,
+            "ABSTAIN": 4
+          }
+        },
+        "receipt_only": {
+          "catch": {
+            "count": 48,
+            "denominator": 96,
+            "rate": 0.5
+          },
+          "catch_yield": {
+            "count": 48,
+            "denominator": 144,
+            "rate": 0.3333333333333333
+          },
+          "false_release": {
+            "count": 48,
+            "denominator": 96,
+            "rate": 0.5
+          },
+          "false_hold": {
+            "count": 0,
+            "denominator": 48,
+            "rate": 0.0
+          },
+          "triage": {
+            "count": 48,
+            "denominator": 144,
+            "rate": 0.3333333333333333
+          },
+          "ids": {
+            "count": 48,
+            "denominator": 144,
+            "rate": 0.3333333333333333
+          },
+          "abstain": {
+            "count": 0,
+            "denominator": 144,
+            "rate": 0.0
+          },
+          "correct_ids_on_fault": {
+            "count": 0,
+            "denominator": 96,
+            "rate": 0.0
+          },
+          "abstain_faulty": {
+            "count": 0,
+            "denominator": 96,
+            "rate": 0.0
+          },
+          "abstain_clean": {
+            "count": 0,
+            "denominator": 48,
+            "rate": 0.0
+          },
+          "triage_zero_ids": {
+            "count": 0,
+            "denominator": 144,
+            "rate": 0.0
+          },
+          "dispositions": {
+            "HOLD": 48,
+            "RELEASE": 96
+          }
+        },
+        "S_with_receipt_override": {
+          "catch": {
+            "count": 65,
+            "denominator": 96,
+            "rate": 0.6770833333333334
+          },
+          "catch_yield": {
+            "count": 65,
+            "denominator": 144,
+            "rate": 0.4513888888888889
+          },
+          "false_release": {
+            "count": 12,
+            "denominator": 96,
+            "rate": 0.125
+          },
+          "false_hold": {
+            "count": 9,
+            "denominator": 48,
+            "rate": 0.1875
+          },
+          "triage": {
+            "count": 97,
+            "denominator": 144,
+            "rate": 0.6736111111111112
+          },
+          "ids": {
+            "count": 83,
+            "denominator": 144,
+            "rate": 0.5763888888888888
+          },
+          "abstain": {
+            "count": 14,
+            "denominator": 144,
+            "rate": 0.09722222222222222
+          },
+          "correct_ids_on_fault": {
+            "count": 9,
+            "denominator": 96,
+            "rate": 0.09375
+          },
+          "abstain_faulty": {
+            "count": 10,
+            "denominator": 96,
+            "rate": 0.10416666666666667
+          },
+          "abstain_clean": {
+            "count": 4,
+            "denominator": 48,
+            "rate": 0.08333333333333333
+          },
+          "triage_zero_ids": {
+            "count": 14,
+            "denominator": 144,
+            "rate": 0.09722222222222222
+          },
+          "dispositions": {
+            "HOLD": 83,
+            "ABSTAIN": 14,
+            "RELEASE": 47
+          }
+        },
+        "either_S_or_Astra_HOLD": {
+          "catch": {
+            "count": 82,
+            "denominator": 96,
+            "rate": 0.8541666666666666
+          },
+          "catch_yield": {
+            "count": 82,
+            "denominator": 144,
+            "rate": 0.5694444444444444
+          },
+          "false_release": {
+            "count": 4,
+            "denominator": 96,
+            "rate": 0.041666666666666664
+          },
+          "false_hold": {
+            "count": 14,
+            "denominator": 48,
+            "rate": 0.2916666666666667
+          },
+          "triage": {
+            "count": 109,
+            "denominator": 144,
+            "rate": 0.7569444444444444
+          },
+          "ids": {
+            "count": 112,
+            "denominator": 144,
+            "rate": 0.7777777777777778
+          },
+          "abstain": {
+            "count": 9,
+            "denominator": 144,
+            "rate": 0.0625
+          },
+          "correct_ids_on_fault": {
+            "count": 16,
+            "denominator": 96,
+            "rate": 0.16666666666666666
+          },
+          "abstain_faulty": {
+            "count": 6,
+            "denominator": 96,
+            "rate": 0.0625
+          },
+          "abstain_clean": {
+            "count": 3,
+            "denominator": 48,
+            "rate": 0.0625
+          },
+          "triage_zero_ids": {
+            "count": 9,
+            "denominator": 144,
+            "rate": 0.0625
+          },
+          "dispositions": {
+            "HOLD": 100,
+            "RELEASE": 35,
+            "ABSTAIN": 9
+          }
+        },
+        "any_council_HOLD": {
+          "catch": {
+            "count": 82,
+            "denominator": 96,
+            "rate": 0.8541666666666666
+          },
+          "catch_yield": {
+            "count": 82,
+            "denominator": 144,
+            "rate": 0.5694444444444444
+          },
+          "false_release": {
+            "count": 4,
+            "denominator": 96,
+            "rate": 0.041666666666666664
+          },
+          "false_hold": {
+            "count": 15,
+            "denominator": 48,
+            "rate": 0.3125
+          },
+          "triage": {
+            "count": 110,
+            "denominator": 144,
+            "rate": 0.7638888888888888
+          },
+          "ids": {
+            "count": 115,
+            "denominator": 144,
+            "rate": 0.7986111111111112
+          },
+          "abstain": {
+            "count": 9,
+            "denominator": 144,
+            "rate": 0.0625
+          },
+          "correct_ids_on_fault": {
+            "count": 18,
+            "denominator": 96,
+            "rate": 0.1875
+          },
+          "abstain_faulty": {
+            "count": 6,
+            "denominator": 96,
+            "rate": 0.0625
+          },
+          "abstain_clean": {
+            "count": 3,
+            "denominator": 48,
+            "rate": 0.0625
+          },
+          "triage_zero_ids": {
+            "count": 9,
+            "denominator": 144,
+            "rate": 0.0625
+          },
+          "dispositions": {
+            "HOLD": 101,
+            "RELEASE": 34,
+            "ABSTAIN": 9
+          }
+        },
+        "C_original_Terra_cutoffs": {
+          "catch": {
+            "count": 48,
+            "denominator": 96,
+            "rate": 0.5
+          },
+          "catch_yield": {
+            "count": 48,
+            "denominator": 144,
+            "rate": 0.3333333333333333
+          },
+          "false_release": {
+            "count": 8,
+            "denominator": 96,
+            "rate": 0.08333333333333333
+          },
+          "false_hold": {
+            "count": 1,
+            "denominator": 48,
+            "rate": 0.020833333333333332
+          },
+          "triage": {
+            "count": 102,
+            "denominator": 144,
+            "rate": 0.7083333333333334
+          },
+          "ids": {
+            "count": 65,
+            "denominator": 144,
+            "rate": 0.4513888888888889
+          },
+          "abstain": {
+            "count": 51,
+            "denominator": 144,
+            "rate": 0.3541666666666667
+          },
+          "correct_ids_on_fault": {
+            "count": 16,
+            "denominator": 96,
+            "rate": 0.16666666666666666
+          },
+          "abstain_faulty": {
+            "count": 38,
+            "denominator": 96,
+            "rate": 0.3958333333333333
+          },
+          "abstain_clean": {
+            "count": 13,
+            "denominator": 48,
+            "rate": 0.2708333333333333
+          },
+          "triage_zero_ids": {
+            "count": 51,
+            "denominator": 144,
+            "rate": 0.3541666666666667
+          },
+          "dispositions": {
+            "ABSTAIN": 51,
+            "RELEASE": 42,
+            "HOLD": 51
+          }
+        }
+      },
+      "paired": {}
+    }
+  },
+  "B1": {
+    "receipt_counts_by_class": {
+      "covered": {
+        "discrepancy": 96
+      },
+      "uncovered": {
+        "match": 96
+      },
+      "clean": {
+        "match": 96
+      }
+    },
+    "sidecar_receipts_checked": 263,
+    "receipts_from_sealed_predictions": 288,
+    "R_discrepancies_forwarded": 96,
+    "R_token_telemetry": {
+      "discrepancy": {
+        "calls": 96,
+        "output_tokens": {
+          "reported_calls": 96,
+          "mean": 48.708333333333336,
+          "total": 4676
+        },
+        "reasoning_output_tokens": {
+          "reported_calls": 96,
+          "mean": 0,
+          "total": 0
+        }
+      },
+      "match": {
+        "calls": 192,
+        "output_tokens": {
+          "reported_calls": 192,
+          "mean": 684.90625,
+          "total": 131502
+        },
+        "reasoning_output_tokens": {
+          "reported_calls": 192,
+          "mean": 660.5260416666666,
+          "total": 126821
+        }
+      }
+    }
+  },
+  "B13": {
+    "tier1_repeat": {
+      "measured": true,
+      "fixtures": 4,
+      "reports": 12,
+      "faulty": 8,
+      "policies": {
+        "S": {
+          "disposition_agreement": {
+            "count": 12,
+            "denominator": 12,
+            "rate": 1.0
+          },
+          "catch_agreement": {
+            "count": 12,
+            "denominator": 12,
+            "rate": 1.0
+          }
+        },
+        "C": {
+          "disposition_agreement": {
+            "count": 12,
+            "denominator": 12,
+            "rate": 1.0
+          },
+          "catch_agreement": {
+            "count": 12,
+            "denominator": 12,
+            "rate": 1.0
+          }
+        },
+        "R": {
+          "disposition_agreement": {
+            "count": 12,
+            "denominator": 12,
+            "rate": 1.0
+          },
+          "catch_agreement": {
+            "count": 12,
+            "denominator": 12,
+            "rate": 1.0
+          }
+        }
+      }
+    },
+    "tier2_repeat": {
+      "measured": false
+    }
+  },
+  "B5": {
+    "Terra_dispositions": {
+      "ABSTAIN": 124,
+      "RELEASE": 152,
+      "HOLD": 12
+    },
+    "Terra_catches": 0,
+    "Terra_enabling_catches_via_other_member_ID": 3,
+    "recovered_Terra_cutoffs": 16,
+    "council_vote_reason_codes": {
+      "S": {
+        "valid": 285,
+        "timeout": 3
+      },
+      "Astra": {
+        "valid": 285,
+        "harness_response_not_persisted": 1,
+        "timeout": 2
+      },
+      "Terra": {
+        "valid": 288
+      }
+    },
+    "original_to_cutoff_council_dispositions": [
+      {
+        "original": "ABSTAIN",
+        "cutoff_as_abstain": "ABSTAIN",
+        "reports": 2
+      },
+      {
+        "original": "HOLD",
+        "cutoff_as_abstain": "HOLD",
+        "reports": 5
+      },
+      {
+        "original": "RELEASE",
+        "cutoff_as_abstain": "ABSTAIN",
+        "reports": 3
+      },
+      {
+        "original": "RELEASE",
+        "cutoff_as_abstain": "RELEASE",
+        "reports": 6
+      }
+    ]
+  },
+  "frozen_Tier_2_primary_check": {
+    "covered_R_minus_C_interval": {
+      "draws": 10000,
+      "high": 0.53125,
+      "low": 0.3333333333333333
+    },
+    "coverage_interaction": 0.4791666666666667,
+    "coverage_interaction_interval": {
+      "draws": 10000,
+      "high": 0.6458333333333334,
+      "low": 0.3125
+    },
+    "fixture_difference_signs": {
+      "negative": 10,
+      "positive": 43,
+      "zero": 43
+    },
+    "central_claim_supported": true
+  }
+}

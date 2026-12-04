@@ -1,0 +1,7 @@
+{"cap_s":0.06813720000354806,"clock":"wall_s","event":4804,"excess_s":0.0072713999907136895,"level":"stage","measured_s":0.07540859999426175,"scope":"mandatory","stage":"sealing","unit":"seal_block"}
+{"cap_s":0.0234375,"clock":"cpu_s","event":4804,"excess_s":0.0234375,"level":"stage","measured_s":0.046875,"scope":"mandatory","stage":"sealing","unit":"seal_block"}
+{"cap_s":0.036778649999178015,"clock":"wall_s","event":4805,"excess_s":0.5657168500038097,"level":"stage","measured_s":0.6024955000029877,"scope":"mandatory","stage":"assembly","unit":"assemble_block"}
+{"cap_s":0.0234375,"clock":"cpu_s","event":4805,"excess_s":0.4453125,"level":"stage","measured_s":0.46875,"scope":"mandatory","stage":"assembly","unit":"assemble_block"}
+{"cap_s":46.31730780000362,"clock":"wall_s","event":4806,"excess_s":6.238897700000962,"level":"stage","measured_s":52.55620550000458,"scope":"mandatory","stage":"scoring","unit":"scoring_overhead"}
+{"cap_s":45.8203125,"clock":"cpu_s","event":4806,"excess_s":1.1953125,"level":"stage","measured_s":47.015625,"scope":"mandatory","stage":"scoring","unit":"scoring_overhead"}
+{"cap_s":0.0703125,"clock":"cpu_s","event":4807,"excess_s":0.0078125,"level":"stage","measured_s":0.078125,"scope":"mandatory","stage":"release","unit":"release_overhead"}

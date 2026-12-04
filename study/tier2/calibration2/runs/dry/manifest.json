@@ -1,0 +1,24 @@
+{
+  "version": 3,
+  "split": "full",
+  "stub": true,
+  "sealed_at": "2026-11-19T18:11:40.255515+00:00",
+  "freeze_sha256": null,
+  "trials": 288,
+  "artifacts": 288,
+  "repeat": false,
+  "unedited": false,
+  "blocks": {
+    "mandatory": "639e8dbc4f440ce582e5d1dfb75f1a794d5e60b6c78fdb88f3b7ab505ad23255"
+  },
+  "collection_ledger_sha256": "4f2c5d51b48958cdba9b02f4aae75329f79a42ff435b0794aedc3e374b3ec592",
+  "hashes": {
+    "predictions.jsonl": "52c9d37f20a3923f99d4f4f93e0e2ed6ce30fb483ebfed432d2898de35f3b506",
+    "reference.jsonl": "20604a8059efc42597b377b918cf95e74cc190b453d3b7a4bdd879ddeef7b448",
+    "sources.jsonl": "9e111ef513b2dc83e049581568b7a346150d39cbb7cd5600352fe449acd6b43f",
+    "packets.jsonl": "b641717fb292958a22257cdcdd34a9a6190fd364ccf96ca36e9d4193a51a5d88",
+    "calls.jsonl": "eefa8fb44829c8c24c73322b6fa0ea424e1482d4435f422e31d8d7802b2453a7"
+  },
+  "tier": 2,
+  "fixtures": 96
+}

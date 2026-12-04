@@ -1,0 +1,6 @@
+{
+  "subset_command": "python ../../operator_experiment.py subset --tier 2",
+  "full_command": "python ../../operator_experiment.py full --tier 2",
+  "subset_results": "results/subset.json",
+  "full_results": "results/full.json"
+}

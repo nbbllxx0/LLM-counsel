@@ -1,0 +1,76 @@
+{
+  "common": {
+    "bytes": 35326,
+    "start_events": [
+      131,
+      132
+    ],
+    "startup": {
+      "wall_s": 0.0027847000019392,
+      "cpu_s": 0.0
+    }
+  },
+  "S": {
+    "bytes": 265,
+    "start_events": [
+      133,
+      134
+    ],
+    "startup": {
+      "wall_s": 0.0008700999969732948,
+      "cpu_s": 0.015625
+    },
+    "maintenance": {
+      "wall_s": 0.0018783999985316768,
+      "cpu_s": 0.0
+    },
+    "maintenance_event": 139,
+    "total_setup_bytes_including_common": 35591,
+    "total_startup_including_common": {
+      "wall_s": 0.0036547999989124946,
+      "cpu_s": 0.015625
+    }
+  },
+  "C": {
+    "bytes": 498,
+    "start_events": [
+      135,
+      136
+    ],
+    "startup": {
+      "wall_s": 0.0009118000089074485,
+      "cpu_s": 0.0
+    },
+    "maintenance": {
+      "wall_s": 0.001797700002498459,
+      "cpu_s": 0.0
+    },
+    "maintenance_event": 140,
+    "total_setup_bytes_including_common": 35824,
+    "total_startup_including_common": {
+      "wall_s": 0.0036965000108466484,
+      "cpu_s": 0.0
+    }
+  },
+  "R": {
+    "bytes": 3054,
+    "start_events": [
+      137,
+      138
+    ],
+    "startup": {
+      "wall_s": 0.001152400000137277,
+      "cpu_s": 0.0
+    },
+    "maintenance": {
+      "wall_s": 0.0017756000015651807,
+      "cpu_s": 0.0
+    },
+    "maintenance_event": 141,
+    "total_setup_bytes_including_common": 38380,
+    "total_startup_including_common": {
+      "wall_s": 0.003937100002076477,
+      "cpu_s": 0.0
+    }
+  }
+}

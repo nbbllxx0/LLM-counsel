@@ -1,0 +1,6 @@
+{
+  "published_beam_closed_form": "PASS",
+  "published_portal_and_equilibrium": "PASS",
+  "analytical_cantilever": "PASS",
+  "validation_solves": 6
+}

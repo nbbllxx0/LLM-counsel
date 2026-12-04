@@ -1,0 +1,24 @@
+{
+  "question": "Which stopped tiers should receive budget-only development timing before a replacement held-out approval request?",
+  "options": [
+    {
+      "id": "A",
+      "text": "Recalibrate both tiers. Authorize five added development timing calls per tier, ten total, with zero added combination solves and zero added partial replays."
+    },
+    {
+      "id": "B",
+      "text": "Recalibrate Tier 1 only, with five development timing calls and zero added solves or replays. Close Tier 2 as incomplete."
+    },
+    {
+      "id": "C",
+      "text": "Recalibrate Tier 2 only, with five development timing calls and zero added solves or replays. Close Tier 1 as incomplete."
+    },
+    {
+      "id": "D",
+      "text": "Close both held-out collections as incomplete and retain the development evidence and both stopped-run ledgers."
+    }
+  ],
+  "recommendation": "A",
+  "why": "Tier 1 stopped with one producer attempt after that call used 16.09375 local CPU seconds against a 0.796875-second cap; Tier 2 stopped with 193 attempted calls after an Astra call used 0.609375 local CPU seconds against a 0.5859375-second cap. The stopped runs consumed 36.627692 wall seconds and 16.203125 local CPU seconds in Tier 1 and 4,156.167685 wall seconds and 90.125 local CPU seconds in Tier 2, with neither tier sealed.",
+  "continue_meanwhile": "Both results status files were generated from the applicable live ledgers. The stops, current approvals, dry runs, development evidence and unsealed predictions are preserved. Each authorized timing set would use one fresh call per existing role on saved development cases and a saved replay receipt; reproduce cold launch and ordinary role startup conditions. The recorded delays and caps are measured separately from the proposed timing work. Tier 1 first cold verification, a configuration-only call, measured 18.417649 wall seconds and 15.1875 local CPU seconds. The five existing Tier 2 development role measurements totaled 164.732401 wall seconds and 32.328125 local CPU seconds; these are reference observations for planning. Keep the three subject identifiers, prompts, engineering instruments, seeds, cases, mechanism selection and analysis fixed. Apply the existing 1.5 multiplier to measured development inputs and submit exact replacement live plan totals and per-call caps for fresh approval before launching any replacement collection."
+}

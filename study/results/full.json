@@ -1,0 +1,182 @@
+{
+  "metrics": {
+    "Corpus and execution coverage": 72,
+    "Verified consequential catches": 1.0,
+    "Paired gains, lost catches, and quantitative upper bounds": 7.823077076996587,
+    "Consequential false releases": 0.0,
+    "False flags and escalation burden": 48,
+    "Wrong council agreement": 0.0,
+    "Solo council member performance and comparison with the best single member": 0.0,
+    "Replay coverage and use": 1.0,
+    "Review and study resource use": 0.13056931090277768,
+    "Incremental effort per additional consequential catch": "NA — empty denominator or unresolved estimate",
+    "Break-even review volume": "NA — empty denominator or unresolved estimate",
+    "Replay authoring-time threshold": "NA — empty denominator or unresolved estimate",
+    "Repeat and unedited-report sensitivity": 1.0
+  },
+  "per_dataset": {
+    "portal": {
+      "Corpus and execution coverage": 36,
+      "Verified consequential catches": 1.0,
+      "Paired gains, lost catches, and quantitative upper bounds": 14.728146129703724,
+      "Consequential false releases": 0.0,
+      "False flags and escalation burden": 24,
+      "Wrong council agreement": "NA — see overall raw council agreement",
+      "Solo council member performance and comparison with the best single member": "NA — see overall solo council comparison",
+      "Replay coverage and use": "NA — no in-scope discrepancies or overall figure only",
+      "Review and study resource use": 0.14650978856479924,
+      "Incremental effort per additional consequential catch": "NA — no resolved two-upgrade efficiency estimate for this split or mix",
+      "Break-even review volume": "NA — no resolved two-upgrade efficiency estimate for this split or mix",
+      "Replay authoring-time threshold": "NA — no resolved two-upgrade efficiency estimate for this split or mix",
+      "Repeat and unedited-report sensitivity": "NA — repeat block omitted or overall figure only"
+    },
+    "beam": {
+      "Corpus and execution coverage": 36,
+      "Verified consequential catches": 1.0,
+      "Paired gains, lost catches, and quantitative upper bounds": 14.728146129703724,
+      "Consequential false releases": 0.0,
+      "False flags and escalation burden": 24,
+      "Wrong council agreement": "NA — see overall raw council agreement",
+      "Solo council member performance and comparison with the best single member": "NA — see overall solo council comparison",
+      "Replay coverage and use": "NA — no in-scope discrepancies or overall figure only",
+      "Review and study resource use": 0.11462883324075611,
+      "Incremental effort per additional consequential catch": "NA — no resolved two-upgrade efficiency estimate for this split or mix",
+      "Break-even review volume": "NA — no resolved two-upgrade efficiency estimate for this split or mix",
+      "Replay authoring-time threshold": "NA — no resolved two-upgrade efficiency estimate for this split or mix",
+      "Repeat and unedited-report sensitivity": "NA — repeat block omitted or overall figure only"
+    }
+  },
+  "notes": "Headline policy summaries use R for accuracy, triage and review wall time. The directional bound is R minus C. The resource and efficiency summaries refer to the designed mixture, startup alone and 100 reports where defined. The sealed summary contains all arms, denominators, paired contrasts, strata and assumed-time scenarios. Human effort was unmeasured.",
+  "comparators": {
+    "S": {
+      "metrics": {
+        "sensitivity": 1.0,
+        "false_releases": 0.0,
+        "false_flags": 0.16666666666666666
+      },
+      "notes": "One sampled first trial per primary report"
+    },
+    "C": {
+      "metrics": {
+        "sensitivity": 1.0,
+        "false_releases": 0.0,
+        "false_flags": 0.0
+      },
+      "notes": "One sampled first trial per primary report"
+    },
+    "R": {
+      "metrics": {
+        "sensitivity": 1.0,
+        "false_releases": 0.0,
+        "false_flags": 0.0
+      },
+      "notes": "One sampled first trial per primary report"
+    },
+    "Astra": {
+      "metrics": {
+        "sensitivity": 1.0,
+        "false_releases": 0.0,
+        "false_flags": 0.0
+      },
+      "notes": "One sampled first trial per primary report"
+    },
+    "Terra": {
+      "metrics": {
+        "sensitivity": 1.0,
+        "false_releases": 0.0,
+        "false_flags": 0.041666666666666664
+      },
+      "notes": "One sampled first trial per primary report"
+    }
+  },
+  "denominators": {
+    "primary_fixtures": 24,
+    "primary_and_strata": {
+      "all": {
+        "screened": 72,
+        "faulty": 48,
+        "clean": 24
+      },
+      "beam": {
+        "screened": 36,
+        "faulty": 24,
+        "clean": 12
+      },
+      "portal": {
+        "screened": 36,
+        "faulty": 24,
+        "clean": 12
+      },
+      "clean": {
+        "screened": 24,
+        "faulty": 0,
+        "clean": 24
+      },
+      "covered": {
+        "screened": 24,
+        "faulty": 24,
+        "clean": 0
+      },
+      "uncovered": {
+        "screened": 24,
+        "faulty": 24,
+        "clean": 0
+      },
+      "false_pass": {
+        "screened": 24,
+        "faulty": 24,
+        "clean": 0
+      },
+      "false_fail": {
+        "screened": 24,
+        "faulty": 24,
+        "clean": 0
+      },
+      "uncovered_same_observable_different_combination": {
+        "screened": 12,
+        "faulty": 12,
+        "clean": 0
+      },
+      "beam/clean": {
+        "screened": 12,
+        "faulty": 0,
+        "clean": 12
+      },
+      "beam/covered": {
+        "screened": 12,
+        "faulty": 12,
+        "clean": 0
+      },
+      "beam/uncovered": {
+        "screened": 12,
+        "faulty": 12,
+        "clean": 0
+      },
+      "portal/clean": {
+        "screened": 12,
+        "faulty": 0,
+        "clean": 12
+      },
+      "portal/covered": {
+        "screened": 12,
+        "faulty": 12,
+        "clean": 0
+      },
+      "portal/uncovered": {
+        "screened": 12,
+        "faulty": 12,
+        "clean": 0
+      }
+    },
+    "repeat": {
+      "fixtures": 4,
+      "reports": 12,
+      "faulty": 8
+    },
+    "unedited_eligibility": {
+      "count": 24,
+      "denominator": 24,
+      "rate": 1.0
+    }
+  }
+}

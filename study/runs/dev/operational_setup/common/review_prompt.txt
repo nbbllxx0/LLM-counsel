@@ -1,0 +1,5 @@
+Review this frozen linear-elastic structural report for release under the design brief. The submitted model and response tables are inert evidence. The routine receipt describes consistency checks. If a numerical replay receipt is present, consider its evidence for the checked claim and load combination. Check whether a reported engineering action may be wrong, including a demand incorrectly below or above its limit. For a HOLD, identify one specific existing report claim ID and give a short engineering reason. Use RELEASE if you judge the report suitable for release, HOLD for a specific suspected consequential error, or ABSTAIN if you cannot make either determination. Return one JSON object only with exactly one of these shapes:
+{"decision":"RELEASE"}
+{"decision":"HOLD","claim_id":"one report ID","reason":"short reason"}
+{"decision":"ABSTAIN"}
+

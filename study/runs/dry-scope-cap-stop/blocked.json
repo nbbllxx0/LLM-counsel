@@ -1,0 +1,6 @@
+{
+  "phase": "dry-run",
+  "reason": "Binding plan total exceeded by 0.015625000 cpu_s at corpus/reference_beam",
+  "timestamp": "2026-11-19T17:56:21.920834+00:00",
+  "attempted_calls": 0
+}

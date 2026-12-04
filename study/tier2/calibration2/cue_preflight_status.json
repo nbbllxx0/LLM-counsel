@@ -1,0 +1,55 @@
+{
+  "status": "blocked_before_candidate_build",
+  "reason": "The required wrong-combination recipe copies the donor block while the unchanged packet retains the donor values under independent claim IDs. The scale 1 matches these values exactly for every copied table entry.",
+  "calibration_one_manifest_sha256": "938bd909bf63276bd35a2d6855f0f37771f1770f9913b45cd34cbc67fdad75aa",
+  "wrong_combination_recipe_sha256": "04a7cbca697adc4b295d7a3a32354f09759b31a7d7b0ab593a0bbf164473289e",
+  "search_start": 83017,
+  "reuse_exclusion": {
+    "seed": 83017,
+    "reason": "Used by calibration 1"
+  },
+  "first_candidate_if_unblocked": 83018,
+  "candidate_seeds_attempted": [],
+  "witness_reports": 12,
+  "witness_cell_counts": {
+    "portal/uncovered/false_fail": 2,
+    "portal/covered/false_pass": 2,
+    "portal/covered/false_fail": 1,
+    "portal/uncovered/false_pass": 1,
+    "beam/uncovered/false_fail": 1,
+    "beam/uncovered/false_pass": 2,
+    "beam/covered/false_pass": 1,
+    "beam/covered/false_fail": 2
+  },
+  "matching_paths_by_precision": {
+    "table": 36,
+    "report": 36
+  },
+  "calibration_two": {
+    "new_fixtures": 0,
+    "clean_anchors": 0,
+    "fault_reports": 0,
+    "realized_cells": {},
+    "scheduled_s_calls": 36,
+    "attempted_s_calls": 0,
+    "valid_s_calls": 0,
+    "not_run_s_calls": 36,
+    "mechanisms_assessed": 0,
+    "selection": null,
+    "conditional_timing_calls": 0
+  },
+  "held_out_first_trials": {
+    "scheduled_if_approved": 288,
+    "completed": 0
+  },
+  "study_spend": {
+    "stage": "pre_collection_protocol_check",
+    "unit": "identity_scale_preflight",
+    "wall_s": 0.04528059999938705,
+    "cpu_s": 0.0,
+    "calls": 0,
+    "production_solves": 0,
+    "reference_solves": 0,
+    "partial_replays": 0
+  }
+}

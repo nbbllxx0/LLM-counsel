@@ -1,0 +1,241 @@
+{
+  "version": 1,
+  "tier": 2,
+  "original_freeze_sha256": "4e9eee2de43356b9f355a2f818c292d62b08687b7f18e9bccbbba74b9cc63d11",
+  "original_plan_sha256": "56f4f45a566e6be3c2205ff039c9ef6d9d95f65cec17e2061b93aeb8b9a63556",
+  "original_approval": {
+    "approved": true,
+    "freeze_sha256": "4e9eee2de43356b9f355a2f818c292d62b08687b7f18e9bccbbba74b9cc63d11",
+    "plan_sha256": "56f4f45a566e6be3c2205ff039c9ef6d9d95f65cec17e2061b93aeb8b9a63556",
+    "calls": 1248,
+    "wall_s": 60823.06354244594,
+    "cpu_s": 9462.2578125
+  },
+  "operator_sources": {
+    "operator_runtime.py": "49cbe859e4b770f407d7348423dd72c10beb0c66b81c7da80bb189de0980426a",
+    "operator_collection.py": "d9b8a22131dc6f5047f7136ab3202e1a46d7b006b06443ce92d135522c5c68a8",
+    "operator_preflight.py": "5e5fe45c5f1d0f909334cbfe6d0d86e2a541abf90aa9ad0e848acaa285216348"
+  },
+  "live_plan": {
+    "units": {
+      "arm_overhead_C": {
+        "wall_s": 1.0,
+        "cpu_s": 1.0
+      },
+      "arm_overhead_R": {
+        "wall_s": 1.0,
+        "cpu_s": 1.0
+      },
+      "arm_overhead_S": {
+        "wall_s": 1.0,
+        "cpu_s": 1.0
+      },
+      "assemble_block": {
+        "wall_s": 1.0,
+        "cpu_s": 1.0
+      },
+      "call_Astra": {
+        "wall_s": 300.0,
+        "cpu_s": 120.0
+      },
+      "call_R": {
+        "wall_s": 300.0,
+        "cpu_s": 120.0
+      },
+      "call_S": {
+        "wall_s": 300.0,
+        "cpu_s": 120.0
+      },
+      "call_Terra": {
+        "wall_s": 300.0,
+        "cpu_s": 120.0
+      },
+      "call_producer": {
+        "wall_s": 300.0,
+        "cpu_s": 120.0
+      },
+      "codex_tool_catalog": {
+        "wall_s": 1.0,
+        "cpu_s": 1.0
+      },
+      "corpus_gate": {
+        "wall_s": 1.0,
+        "cpu_s": 1.0
+      },
+      "cue_fixture": {
+        "wall_s": 1.0,
+        "cpu_s": 1.0
+      },
+      "cue_packet": {
+        "wall_s": 1.0,
+        "cpu_s": 1.0
+      },
+      "cue_target": {
+        "wall_s": 1.0,
+        "cpu_s": 1.0
+      },
+      "design_fixture": {
+        "wall_s": 1.0,
+        "cpu_s": 1.0
+      },
+      "environment": {
+        "wall_s": 1.0,
+        "cpu_s": 1.0
+      },
+      "fixture": {
+        "wall_s": 1.0,
+        "cpu_s": 1.0
+      },
+      "packet_R": {
+        "wall_s": 1.0,
+        "cpu_s": 1.0
+      },
+      "packet_overhead": {
+        "wall_s": 1.0,
+        "cpu_s": 1.0
+      },
+      "producer_finalize": {
+        "wall_s": 1.0,
+        "cpu_s": 1.0
+      },
+      "producer_overhead": {
+        "wall_s": 1.0,
+        "cpu_s": 1.0
+      },
+      "production_beam": {
+        "wall_s": 1.0,
+        "cpu_s": 1.0
+      },
+      "production_portal": {
+        "wall_s": 1.0,
+        "cpu_s": 1.0
+      },
+      "reference_beam": {
+        "wall_s": 1.0,
+        "cpu_s": 1.0
+      },
+      "reference_portal": {
+        "wall_s": 1.0,
+        "cpu_s": 1.0
+      },
+      "release_overhead": {
+        "wall_s": 1.0,
+        "cpu_s": 1.0
+      },
+      "replay_beam": {
+        "wall_s": 1.0,
+        "cpu_s": 1.0
+      },
+      "replay_portal": {
+        "wall_s": 1.0,
+        "cpu_s": 1.0
+      },
+      "review_overhead": {
+        "wall_s": 1.0,
+        "cpu_s": 1.0
+      },
+      "scoring_overhead": {
+        "wall_s": 1.0,
+        "cpu_s": 1.0
+      },
+      "seal_block": {
+        "wall_s": 1.0,
+        "cpu_s": 1.0
+      }
+    },
+    "stages": {
+      "corpus": {
+        "counts": {
+          "producer_overhead": 96,
+          "call_producer": 96,
+          "producer_finalize": 96,
+          "production_beam": 144,
+          "reference_beam": 144,
+          "production_portal": 144,
+          "reference_portal": 144,
+          "design_fixture": 96,
+          "fixture": 96,
+          "cue_fixture": 96,
+          "cue_packet": 288,
+          "cue_target": 192,
+          "corpus_gate": 288,
+          "environment": 1,
+          "codex_tool_catalog": 1
+        },
+        "wall_s": 5211.246029244576,
+        "cpu_s": 2288.3203125
+      },
+      "review": {
+        "counts": {
+          "packet_overhead": 288,
+          "review_overhead": 288,
+          "arm_overhead_S": 288,
+          "arm_overhead_C": 288,
+          "arm_overhead_R": 288,
+          "packet_R": 288,
+          "call_S": 288,
+          "call_Astra": 288,
+          "call_Terra": 288,
+          "call_R": 288,
+          "replay_portal": 144,
+          "replay_beam": 144
+        },
+        "wall_s": 55565.29884240136,
+        "cpu_s": 7128.0
+      },
+      "sealing": {
+        "counts": {
+          "seal_block": 288
+        },
+        "wall_s": 0.06813720000354806,
+        "cpu_s": 0.0234375
+      },
+      "assembly": {
+        "counts": {
+          "assemble_block": 288
+        },
+        "wall_s": 0.036778649999178015,
+        "cpu_s": 0.0234375
+      },
+      "scoring": {
+        "counts": {
+          "scoring_overhead": 288
+        },
+        "wall_s": 46.31730780000362,
+        "cpu_s": 45.8203125
+      },
+      "release": {
+        "counts": {
+          "release_overhead": 288
+        },
+        "wall_s": 0.09644714999740245,
+        "cpu_s": 0.0703125
+      }
+    },
+    "total": {
+      "wall_s": 60823.06354244594,
+      "cpu_s": 9462.2578125
+    },
+    "slots": 1248,
+    "calls": 1248,
+    "solves": 864
+  },
+  "binding_total": {
+    "wall_s": 60823.06354244594,
+    "cpu_s": 9462.2578125
+  },
+  "wall_cap_floor_s": 300.0,
+  "child_cpu_cap_floor_s": 120.0,
+  "maximum_retry_per_slot": 1,
+  "previously_cut_off_terra_redispatches": 16,
+  "maximum_physical_live_attempts": 1264,
+  "dry_run": "runs\\dry",
+  "dry_hashes": {
+    "budget.json": "0527fc00bdef3eebf20f1b1c2d1dc425e695b7c626437a2ce01834b486919f71",
+    "ledger.jsonl": "8b461ff10e7e1b84af6f2104f3b745c28d171a359ba186f54aa5285c484616f4",
+    "manifest.json": "adbd89a2fc1f3763af17594e5437b2284a92fcd90b23085d3661bff39ff6d10d",
+    "scored.json": "6be304f7b895f199dc76e585621c45941641ef5301117ea1df96e0fe2350e48c",
+    "seed_search.jsonl": "b44986ad138fbcb043fae7606f3f7ea85831b552665631ea33f04f1a4cf315aa",
+    "mandatory/manifest.json": "639e8dbc4f440ce582e5d1dfb75f1a794d5e60b6c78fdb88f3b7ab505ad23255"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "slots": [
+    "S",
+    "Astra",
+    "Terra"
+  ],
+  "threshold": 2,
+  "hold_forward": "union",
+  "table_field": "submitted_response_table",
+  "models": {
+    "S": [
+      "codex",
+      "gpt-6.1-sol",
+      "low",
+      1000
+    ],
+    "Astra": [
+      "codex",
+      "gpt-6-astra",
+      "low",
+      1000
+    ],
+    "Terra": [
+      "codex",
+      "gpt-6.1-terra",
+      "low",
+      1000
+    ]
+  },
+  "cli_versions": {
+    "codex": "codex-cli 0.170.0"
+  }
+}

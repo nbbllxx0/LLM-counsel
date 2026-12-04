@@ -1,0 +1,9 @@
+{
+  "stdout": "",
+  "stderr": "",
+  "code": 0,
+  "failure": null,
+  "child_cpu_s": 0.0,
+  "adapter_cpu_s": 0.0,
+  "cpu_accounted_in_child_ledger": true
+}

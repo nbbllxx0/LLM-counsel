@@ -1,0 +1,25 @@
+{
+  "version": 2,
+  "split": "full",
+  "stub": false,
+  "sealed_at": "2026-11-19T23:15:38.454396+00:00",
+  "freeze_sha256": "d63c27fbdcaa86cbdaef5731922ff5fbd9ae0534aca66c858d8fe99a2583a57d",
+  "trials": 108,
+  "artifacts": 96,
+  "repeat": true,
+  "unedited": true,
+  "blocks": {
+    "mandatory": "ec2378bc31332b3ed9465edb01c817a7c54566b931e2a048ee30ad4834e39bb0",
+    "repeat": "1743c57d2a5bdcef115b4ee0b02985e7e6d6a0ef6c53b6a5b86fcb1e34bcffaf",
+    "unedited": "dd0ebf94f25de0011585dfe425445a70a578e54ed2c996b20bb04237cdacaa52"
+  },
+  "collection_ledger_sha256": "633b8f4a4f18ad1411cb296f82c4beb9abbdd8facdf64f8cce15aa7396e79d95",
+  "hashes": {
+    "predictions.jsonl": "5cb174d0b4f90010c154eb21ec6d1f43b12ea346ddf3eb029fb3d17311d404c6",
+    "reference.jsonl": "6f95f4fe2f20d904a9493a97e7a410ed45a05d2652f2efb12461045ad186a029",
+    "sources.jsonl": "21b7eccc89849ad1b8ef5c4c22b8eb4fce6ee397cc9cc27c70970927730de60b",
+    "packets.jsonl": "126812568e7e284a2efe2bf52b656059b3a42ef7d521cfc7430a472fceb9a713",
+    "calls.jsonl": "3d391a7176f0f3a9a1451fb4bc46945fbc86f56a8a96f62327e8952eab272710"
+  },
+  "hosted_attempts_sha256": "22b66771616043fdf45c5627e393cde2a7b287f4e160ae7e278fdeee940101c5"
+}

@@ -1,0 +1,76 @@
+{
+  "units_seconds_first_observation": {
+    "call_S": {
+      "wall_s": 54.75566769999568,
+      "cpu_s": 15.125
+    },
+    "call_Astra": {
+      "wall_s": 35.796978699996544,
+      "cpu_s": 0.390625
+    },
+    "call_Terra": {
+      "wall_s": 3.4031356000050437,
+      "cpu_s": 0.515625
+    },
+    "call_R": {
+      "wall_s": 34.60607049999817,
+      "cpu_s": 0.421875
+    },
+    "call_producer": {
+      "wall_s": 36.17054819999612,
+      "cpu_s": 15.875
+    },
+    "production_portal": {
+      "wall_s": 0.008299699999042787,
+      "cpu_s": 0.0
+    },
+    "reference_portal": {
+      "wall_s": 0.0002739999981713481,
+      "cpu_s": 0.0
+    },
+    "replay_portal": {
+      "wall_s": 0.05881460000091465,
+      "cpu_s": 0.0
+    },
+    "production_beam": {
+      "wall_s": 0.00024509999639121816,
+      "cpu_s": 0.0
+    },
+    "reference_beam": {
+      "wall_s": 0.00020619999850168824,
+      "cpu_s": 0.0
+    },
+    "replay_beam": {
+      "wall_s": 0.061824099997465964,
+      "cpu_s": 0.0
+    },
+    "cue_fixture": {
+      "wall_s": 0.00012489999789977446,
+      "cpu_s": 0.0
+    },
+    "cue_packet": {
+      "wall_s": 0.000923999999940861,
+      "cpu_s": 0.0
+    },
+    "cue_target": {
+      "wall_s": 3.7800004065502435e-05,
+      "cpu_s": 0.0
+    },
+    "packet_overhead": {
+      "wall_s": 0.0001629999969736673,
+      "cpu_s": 0.0
+    },
+    "arm_overhead_S": {
+      "wall_s": 1.870000414783135e-05,
+      "cpu_s": 0.0
+    },
+    "review_overhead": {
+      "wall_s": 0.00021530000230995938,
+      "cpu_s": 0.0
+    }
+  },
+  "simultaneous_human_time_measured": false,
+  "budget_multiplier": 1.5,
+  "local_unit_floor_s": 1.0,
+  "timing_plan": "runs/dev/timing/budget.json"
+}

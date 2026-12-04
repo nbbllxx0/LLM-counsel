@@ -1,0 +1,95 @@
+{
+  "original_attempted_calls": 193,
+  "retried_terra_slots": [
+    [
+      "5aa4783f1e9c06b467815c86",
+      1,
+      "Terra"
+    ],
+    [
+      "d9f3a36592c48d75e458261c",
+      1,
+      "Terra"
+    ],
+    [
+      "790ac10833d1e0692fe5c0f0",
+      1,
+      "Terra"
+    ],
+    [
+      "521255e4953352a7b38886fa",
+      1,
+      "Terra"
+    ],
+    [
+      "8b60895d4d0da7f328de887c",
+      1,
+      "Terra"
+    ],
+    [
+      "c37c29b3a18be9f0391ee1cb",
+      1,
+      "Terra"
+    ],
+    [
+      "927fcdf6c14d3c67f05e56a6",
+      1,
+      "Terra"
+    ],
+    [
+      "3abea49aad24fe795a0259c2",
+      1,
+      "Terra"
+    ],
+    [
+      "17a490a21861c460e082fafe",
+      1,
+      "Terra"
+    ],
+    [
+      "80c20bcc4ab86388a23efe99",
+      1,
+      "Terra"
+    ],
+    [
+      "c7ced275e41cffae648e7d79",
+      1,
+      "Terra"
+    ],
+    [
+      "e232dca50912077a3069cea9",
+      1,
+      "Terra"
+    ],
+    [
+      "1f62e9640c1df091b8a233c2",
+      1,
+      "Terra"
+    ],
+    [
+      "0affd36405b299e67d25cad2",
+      1,
+      "Terra"
+    ],
+    [
+      "3970c89319e1fdc3c3d7d236",
+      1,
+      "Terra"
+    ],
+    [
+      "6bd40213aea10d67fa23867e",
+      1,
+      "Terra"
+    ]
+  ],
+  "preserved_unavailable_astra": [
+    [
+      "4bb0c8edae10eee8d29f10fa",
+      1,
+      "Astra"
+    ]
+  ],
+  "interrupted_receipt_recovery": "Recorded, identical-input dry replay after the successful live replay output was lost",
+  "original_ledger_sha256": "88d2b82c61fc8c310cbb634d263c2e2674c781005b25e957fd4caf1b235ac74b",
+  "original_calls_sha256": "c826c6b110bf19a5a02c7b07b857bae1e7441eb7d91cd33e756237f1ec576d29"
+}

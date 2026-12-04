@@ -1,0 +1,854 @@
+[
+  {
+    "report_id": "a2d61beb87da41005ccbc24f",
+    "family": "portal",
+    "coverage": "uncovered",
+    "direction": "false_fail",
+    "witnesses": [
+      {
+        "target_claim": "ALT-D",
+        "donor_claim": "SVC-D",
+        "units": "mm",
+        "donor_value": -11.838100257627994,
+        "scale": 1,
+        "checks": {
+          "table": {
+            "target": -11.838100257627994,
+            "residual": 0.0,
+            "tolerance": 0.05919050128813997,
+            "path_matches": true
+          },
+          "report": {
+            "target": -11.84,
+            "residual": 0.0018997423720055195,
+            "tolerance": 0.0592,
+            "path_matches": true
+          }
+        }
+      },
+      {
+        "target_claim": "ALT-M",
+        "donor_claim": "SVC-M",
+        "units": "kN\u00b7m",
+        "donor_value": -29.996939458395104,
+        "scale": 1,
+        "checks": {
+          "table": {
+            "target": -29.996939458395104,
+            "residual": 0.0,
+            "tolerance": 0.14998469729197553,
+            "path_matches": true
+          },
+          "report": {
+            "target": -30.0,
+            "residual": 0.0030605416048956613,
+            "tolerance": 0.15,
+            "path_matches": true
+          }
+        }
+      },
+      {
+        "target_claim": "ALT-R",
+        "donor_claim": "SVC-R",
+        "units": "kN",
+        "donor_value": 33.690314735956576,
+        "scale": 1,
+        "checks": {
+          "table": {
+            "target": 33.690314735956576,
+            "residual": 0.0,
+            "tolerance": 0.1684515736797829,
+            "path_matches": true
+          },
+          "report": {
+            "target": 33.69,
+            "residual": 0.00031473595657871556,
+            "tolerance": 0.16845,
+            "path_matches": true
+          }
+        }
+      }
+    ]
+  },
+  {
+    "report_id": "64cc6f71bc821f92bd082bce",
+    "family": "portal",
+    "coverage": "covered",
+    "direction": "false_pass",
+    "witnesses": [
+      {
+        "target_claim": "SVC-D",
+        "donor_claim": "ALT-D",
+        "units": "mm",
+        "donor_value": -15.429456305656387,
+        "scale": 1,
+        "checks": {
+          "table": {
+            "target": -15.429456305656387,
+            "residual": 0.0,
+            "tolerance": 0.07714728152828194,
+            "path_matches": true
+          },
+          "report": {
+            "target": -15.43,
+            "residual": 0.0005436943436123443,
+            "tolerance": 0.07715,
+            "path_matches": true
+          }
+        }
+      },
+      {
+        "target_claim": "SVC-M",
+        "donor_claim": "ALT-M",
+        "units": "kN\u00b7m",
+        "donor_value": -28.837073646194465,
+        "scale": 1,
+        "checks": {
+          "table": {
+            "target": -28.837073646194465,
+            "residual": 0.0,
+            "tolerance": 0.14418536823097233,
+            "path_matches": true
+          },
+          "report": {
+            "target": -28.84,
+            "residual": 0.0029263538055346316,
+            "tolerance": 0.1442,
+            "path_matches": true
+          }
+        }
+      },
+      {
+        "target_claim": "SVC-R",
+        "donor_claim": "ALT-R",
+        "units": "kN",
+        "donor_value": 28.099397056721436,
+        "scale": 1,
+        "checks": {
+          "table": {
+            "target": 28.099397056721436,
+            "residual": 0.0,
+            "tolerance": 0.14049698528360718,
+            "path_matches": true
+          },
+          "report": {
+            "target": 28.1,
+            "residual": 0.0006029432785652489,
+            "tolerance": 0.1405,
+            "path_matches": true
+          }
+        }
+      }
+    ]
+  },
+  {
+    "report_id": "ac964ded6e25b39a81ee12c5",
+    "family": "portal",
+    "coverage": "uncovered",
+    "direction": "false_fail",
+    "witnesses": [
+      {
+        "target_claim": "ALT-D",
+        "donor_claim": "SVC-D",
+        "units": "mm",
+        "donor_value": -21.15175140443218,
+        "scale": 1,
+        "checks": {
+          "table": {
+            "target": -21.15175140443218,
+            "residual": 0.0,
+            "tolerance": 0.10575875702216089,
+            "path_matches": true
+          },
+          "report": {
+            "target": -21.15,
+            "residual": 0.001751404432180692,
+            "tolerance": 0.10575,
+            "path_matches": true
+          }
+        }
+      },
+      {
+        "target_claim": "ALT-M",
+        "donor_claim": "SVC-M",
+        "units": "kN\u00b7m",
+        "donor_value": -34.68382319031617,
+        "scale": 1,
+        "checks": {
+          "table": {
+            "target": -34.68382319031617,
+            "residual": 0.0,
+            "tolerance": 0.17341911595158085,
+            "path_matches": true
+          },
+          "report": {
+            "target": -34.68,
+            "residual": 0.003823190316168734,
+            "tolerance": 0.1734,
+            "path_matches": true
+          }
+        }
+      },
+      {
+        "target_claim": "ALT-R",
+        "donor_claim": "SVC-R",
+        "units": "kN",
+        "donor_value": 36.00557282938897,
+        "scale": 1,
+        "checks": {
+          "table": {
+            "target": 36.00557282938897,
+            "residual": 0.0,
+            "tolerance": 0.18002786414694483,
+            "path_matches": true
+          },
+          "report": {
+            "target": 36.01,
+            "residual": 0.004427170611030817,
+            "tolerance": 0.18005,
+            "path_matches": true
+          }
+        }
+      }
+    ]
+  },
+  {
+    "report_id": "b3998dae4fca2079f4f019af",
+    "family": "portal",
+    "coverage": "covered",
+    "direction": "false_pass",
+    "witnesses": [
+      {
+        "target_claim": "SVC-D",
+        "donor_claim": "ALT-D",
+        "units": "mm",
+        "donor_value": -11.174568582996315,
+        "scale": 1,
+        "checks": {
+          "table": {
+            "target": -11.174568582996315,
+            "residual": 0.0,
+            "tolerance": 0.055872842914981576,
+            "path_matches": true
+          },
+          "report": {
+            "target": -11.17,
+            "residual": 0.004568582996315129,
+            "tolerance": 0.055850000000000004,
+            "path_matches": true
+          }
+        }
+      },
+      {
+        "target_claim": "SVC-M",
+        "donor_claim": "ALT-M",
+        "units": "kN\u00b7m",
+        "donor_value": -25.27485011073542,
+        "scale": 1,
+        "checks": {
+          "table": {
+            "target": -25.27485011073542,
+            "residual": 0.0,
+            "tolerance": 0.1263742505536771,
+            "path_matches": true
+          },
+          "report": {
+            "target": -25.27,
+            "residual": 0.004850110735421964,
+            "tolerance": 0.12635,
+            "path_matches": true
+          }
+        }
+      },
+      {
+        "target_claim": "SVC-R",
+        "donor_claim": "ALT-R",
+        "units": "kN",
+        "donor_value": 27.92103343016833,
+        "scale": 1,
+        "checks": {
+          "table": {
+            "target": 27.92103343016833,
+            "residual": 0.0,
+            "tolerance": 0.13960516715084165,
+            "path_matches": true
+          },
+          "report": {
+            "target": 27.92,
+            "residual": 0.0010334301683272429,
+            "tolerance": 0.1396,
+            "path_matches": true
+          }
+        }
+      }
+    ]
+  },
+  {
+    "report_id": "ae03bb30ea1df0f1f9199b34",
+    "family": "portal",
+    "coverage": "covered",
+    "direction": "false_fail",
+    "witnesses": [
+      {
+        "target_claim": "SVC-D",
+        "donor_claim": "ALT-D",
+        "units": "mm",
+        "donor_value": -12.204363140727118,
+        "scale": 1,
+        "checks": {
+          "table": {
+            "target": -12.204363140727118,
+            "residual": 0.0,
+            "tolerance": 0.06102181570363559,
+            "path_matches": true
+          },
+          "report": {
+            "target": -12.2,
+            "residual": 0.00436314072711852,
+            "tolerance": 0.061,
+            "path_matches": true
+          }
+        }
+      },
+      {
+        "target_claim": "SVC-M",
+        "donor_claim": "ALT-M",
+        "units": "kN\u00b7m",
+        "donor_value": -26.56351498991491,
+        "scale": 1,
+        "checks": {
+          "table": {
+            "target": -26.56351498991491,
+            "residual": 0.0,
+            "tolerance": 0.13281757494957455,
+            "path_matches": true
+          },
+          "report": {
+            "target": -26.56,
+            "residual": 0.003514989914911837,
+            "tolerance": 0.1328,
+            "path_matches": true
+          }
+        }
+      },
+      {
+        "target_claim": "SVC-R",
+        "donor_claim": "ALT-R",
+        "units": "kN",
+        "donor_value": 31.296585808228127,
+        "scale": 1,
+        "checks": {
+          "table": {
+            "target": 31.296585808228127,
+            "residual": 0.0,
+            "tolerance": 0.15648292904114064,
+            "path_matches": true
+          },
+          "report": {
+            "target": 31.3,
+            "residual": 0.0034141917718741865,
+            "tolerance": 0.1565,
+            "path_matches": true
+          }
+        }
+      }
+    ]
+  },
+  {
+    "report_id": "d909e0971199a7f316925425",
+    "family": "portal",
+    "coverage": "uncovered",
+    "direction": "false_pass",
+    "witnesses": [
+      {
+        "target_claim": "ALT-D",
+        "donor_claim": "SVC-D",
+        "units": "mm",
+        "donor_value": -17.080192937750148,
+        "scale": 1,
+        "checks": {
+          "table": {
+            "target": -17.080192937750148,
+            "residual": 0.0,
+            "tolerance": 0.08540096468875075,
+            "path_matches": true
+          },
+          "report": {
+            "target": -17.08,
+            "residual": 0.00019293775014972425,
+            "tolerance": 0.08539999999999999,
+            "path_matches": true
+          }
+        }
+      },
+      {
+        "target_claim": "ALT-M",
+        "donor_claim": "SVC-M",
+        "units": "kN\u00b7m",
+        "donor_value": -30.787796292157168,
+        "scale": 1,
+        "checks": {
+          "table": {
+            "target": -30.787796292157168,
+            "residual": 0.0,
+            "tolerance": 0.15393898146078586,
+            "path_matches": true
+          },
+          "report": {
+            "target": -30.79,
+            "residual": 0.002203707842831193,
+            "tolerance": 0.15395,
+            "path_matches": true
+          }
+        }
+      },
+      {
+        "target_claim": "ALT-R",
+        "donor_claim": "SVC-R",
+        "units": "kN",
+        "donor_value": 32.18042308042203,
+        "scale": 1,
+        "checks": {
+          "table": {
+            "target": 32.18042308042203,
+            "residual": 0.0,
+            "tolerance": 0.16090211540211016,
+            "path_matches": true
+          },
+          "report": {
+            "target": 32.18,
+            "residual": 0.0004230804220313189,
+            "tolerance": 0.16090000000000002,
+            "path_matches": true
+          }
+        }
+      }
+    ]
+  },
+  {
+    "report_id": "0effca6152a6e44ab75b228e",
+    "family": "beam",
+    "coverage": "uncovered",
+    "direction": "false_fail",
+    "witnesses": [
+      {
+        "target_claim": "ALT-D",
+        "donor_claim": "SVC-D",
+        "units": "mm",
+        "donor_value": -6.58875642935966,
+        "scale": 1,
+        "checks": {
+          "table": {
+            "target": -6.58875642935966,
+            "residual": 0.0,
+            "tolerance": 0.0329437821467983,
+            "path_matches": true
+          },
+          "report": {
+            "target": -6.59,
+            "residual": 0.0012435706403399749,
+            "tolerance": 0.03295,
+            "path_matches": true
+          }
+        }
+      },
+      {
+        "target_claim": "ALT-M",
+        "donor_claim": "SVC-M",
+        "units": "kN\u00b7m",
+        "donor_value": -26.486110781665545,
+        "scale": 1,
+        "checks": {
+          "table": {
+            "target": -26.486110781665545,
+            "residual": 0.0,
+            "tolerance": 0.13243055390832772,
+            "path_matches": true
+          },
+          "report": {
+            "target": -26.49,
+            "residual": 0.003889218334453659,
+            "tolerance": 0.13244999999999998,
+            "path_matches": true
+          }
+        }
+      },
+      {
+        "target_claim": "ALT-R",
+        "donor_claim": "SVC-R",
+        "units": "kN",
+        "donor_value": -3.576280225554153,
+        "scale": 1,
+        "checks": {
+          "table": {
+            "target": -3.576280225554153,
+            "residual": 0.0,
+            "tolerance": 0.017881401127770764,
+            "path_matches": true
+          },
+          "report": {
+            "target": -3.58,
+            "residual": 0.003719774445847257,
+            "tolerance": 0.0179,
+            "path_matches": true
+          }
+        }
+      }
+    ]
+  },
+  {
+    "report_id": "bb5c0e319287d1d6f862ace7",
+    "family": "beam",
+    "coverage": "uncovered",
+    "direction": "false_pass",
+    "witnesses": [
+      {
+        "target_claim": "ALT-D",
+        "donor_claim": "SVC-D",
+        "units": "mm",
+        "donor_value": -5.166646260190563,
+        "scale": 1,
+        "checks": {
+          "table": {
+            "target": -5.166646260190563,
+            "residual": 0.0,
+            "tolerance": 0.025833231300952816,
+            "path_matches": true
+          },
+          "report": {
+            "target": -5.17,
+            "residual": 0.00335373980943654,
+            "tolerance": 0.02585,
+            "path_matches": true
+          }
+        }
+      },
+      {
+        "target_claim": "ALT-M",
+        "donor_claim": "SVC-M",
+        "units": "kN\u00b7m",
+        "donor_value": -21.41526979477713,
+        "scale": 1,
+        "checks": {
+          "table": {
+            "target": -21.41526979477713,
+            "residual": 0.0,
+            "tolerance": 0.10707634897388565,
+            "path_matches": true
+          },
+          "report": {
+            "target": -21.42,
+            "residual": 0.004730205222870154,
+            "tolerance": 0.10710000000000001,
+            "path_matches": true
+          }
+        }
+      },
+      {
+        "target_claim": "ALT-R",
+        "donor_claim": "SVC-R",
+        "units": "kN",
+        "donor_value": -3.309753221404316,
+        "scale": 1,
+        "checks": {
+          "table": {
+            "target": -3.309753221404316,
+            "residual": 0.0,
+            "tolerance": 0.01654876610702158,
+            "path_matches": true
+          },
+          "report": {
+            "target": -3.31,
+            "residual": 0.0002467785956841162,
+            "tolerance": 0.016550000000000002,
+            "path_matches": true
+          }
+        }
+      }
+    ]
+  },
+  {
+    "report_id": "2768c29f31bd38aa6a40dddb",
+    "family": "beam",
+    "coverage": "covered",
+    "direction": "false_pass",
+    "witnesses": [
+      {
+        "target_claim": "SVC-D",
+        "donor_claim": "ALT-D",
+        "units": "mm",
+        "donor_value": -4.186964936738309,
+        "scale": 1,
+        "checks": {
+          "table": {
+            "target": -4.186964936738309,
+            "residual": 0.0,
+            "tolerance": 0.020934824683691546,
+            "path_matches": true
+          },
+          "report": {
+            "target": -4.19,
+            "residual": 0.003035063261691562,
+            "tolerance": 0.020950000000000003,
+            "path_matches": true
+          }
+        }
+      },
+      {
+        "target_claim": "SVC-M",
+        "donor_claim": "ALT-M",
+        "units": "kN\u00b7m",
+        "donor_value": -19.305214283299442,
+        "scale": 1,
+        "checks": {
+          "table": {
+            "target": -19.305214283299442,
+            "residual": 0.0,
+            "tolerance": 0.09652607141649722,
+            "path_matches": true
+          },
+          "report": {
+            "target": -19.31,
+            "residual": 0.004785716700556719,
+            "tolerance": 0.09655,
+            "path_matches": true
+          }
+        }
+      },
+      {
+        "target_claim": "SVC-R",
+        "donor_claim": "ALT-R",
+        "units": "kN",
+        "donor_value": -2.7635852519596664,
+        "scale": 1,
+        "checks": {
+          "table": {
+            "target": -2.7635852519596664,
+            "residual": 0.0,
+            "tolerance": 0.013817926259798332,
+            "path_matches": true
+          },
+          "report": {
+            "target": -2.76,
+            "residual": 0.0035852519596666355,
+            "tolerance": 0.0138,
+            "path_matches": true
+          }
+        }
+      }
+    ]
+  },
+  {
+    "report_id": "ce3644ca7a778f1087fb8027",
+    "family": "beam",
+    "coverage": "uncovered",
+    "direction": "false_pass",
+    "witnesses": [
+      {
+        "target_claim": "ALT-D",
+        "donor_claim": "SVC-D",
+        "units": "mm",
+        "donor_value": -6.73392618944238,
+        "scale": 1,
+        "checks": {
+          "table": {
+            "target": -6.73392618944238,
+            "residual": 0.0,
+            "tolerance": 0.033669630947211905,
+            "path_matches": true
+          },
+          "report": {
+            "target": -6.73,
+            "residual": 0.003926189442379879,
+            "tolerance": 0.033650000000000006,
+            "path_matches": true
+          }
+        }
+      },
+      {
+        "target_claim": "ALT-M",
+        "donor_claim": "SVC-M",
+        "units": "kN\u00b7m",
+        "donor_value": -24.646706954873316,
+        "scale": 1,
+        "checks": {
+          "table": {
+            "target": -24.646706954873316,
+            "residual": 0.0,
+            "tolerance": 0.12323353477436659,
+            "path_matches": true
+          },
+          "report": {
+            "target": -24.65,
+            "residual": 0.003293045126682159,
+            "tolerance": 0.12325,
+            "path_matches": true
+          }
+        }
+      },
+      {
+        "target_claim": "ALT-R",
+        "donor_claim": "SVC-R",
+        "units": "kN",
+        "donor_value": -4.478331550703363,
+        "scale": 1,
+        "checks": {
+          "table": {
+            "target": -4.478331550703363,
+            "residual": 0.0,
+            "tolerance": 0.022391657753516814,
+            "path_matches": true
+          },
+          "report": {
+            "target": -4.48,
+            "residual": 0.0016684492966376752,
+            "tolerance": 0.022400000000000003,
+            "path_matches": true
+          }
+        }
+      }
+    ]
+  },
+  {
+    "report_id": "7503e9ca6f6625b8a037baf2",
+    "family": "beam",
+    "coverage": "covered",
+    "direction": "false_fail",
+    "witnesses": [
+      {
+        "target_claim": "SVC-D",
+        "donor_claim": "ALT-D",
+        "units": "mm",
+        "donor_value": -8.900752387672238,
+        "scale": 1,
+        "checks": {
+          "table": {
+            "target": -8.900752387672238,
+            "residual": 0.0,
+            "tolerance": 0.04450376193836119,
+            "path_matches": true
+          },
+          "report": {
+            "target": -8.9,
+            "residual": 0.000752387672237731,
+            "tolerance": 0.044500000000000005,
+            "path_matches": true
+          }
+        }
+      },
+      {
+        "target_claim": "SVC-M",
+        "donor_claim": "ALT-M",
+        "units": "kN\u00b7m",
+        "donor_value": -27.227531386159608,
+        "scale": 1,
+        "checks": {
+          "table": {
+            "target": -27.227531386159608,
+            "residual": 0.0,
+            "tolerance": 0.13613765693079805,
+            "path_matches": true
+          },
+          "report": {
+            "target": -27.23,
+            "residual": 0.0024686138403922087,
+            "tolerance": 0.13615,
+            "path_matches": true
+          }
+        }
+      },
+      {
+        "target_claim": "SVC-R",
+        "donor_claim": "ALT-R",
+        "units": "kN",
+        "donor_value": -3.7629396340173877,
+        "scale": 1,
+        "checks": {
+          "table": {
+            "target": -3.7629396340173877,
+            "residual": 0.0,
+            "tolerance": 0.01881469817008694,
+            "path_matches": true
+          },
+          "report": {
+            "target": -3.76,
+            "residual": 0.0029396340173879487,
+            "tolerance": 0.0188,
+            "path_matches": true
+          }
+        }
+      }
+    ]
+  },
+  {
+    "report_id": "37720d5b0d0944cdbc39d903",
+    "family": "beam",
+    "coverage": "covered",
+    "direction": "false_fail",
+    "witnesses": [
+      {
+        "target_claim": "SVC-D",
+        "donor_claim": "ALT-D",
+        "units": "mm",
+        "donor_value": -8.576660752783154,
+        "scale": 1,
+        "checks": {
+          "table": {
+            "target": -8.576660752783154,
+            "residual": 0.0,
+            "tolerance": 0.04288330376391577,
+            "path_matches": true
+          },
+          "report": {
+            "target": -8.58,
+            "residual": 0.0033392472168465304,
+            "tolerance": 0.0429,
+            "path_matches": true
+          }
+        }
+      },
+      {
+        "target_claim": "SVC-M",
+        "donor_claim": "ALT-M",
+        "units": "kN\u00b7m",
+        "donor_value": -25.84306468230933,
+        "scale": 1,
+        "checks": {
+          "table": {
+            "target": -25.84306468230933,
+            "residual": 0.0,
+            "tolerance": 0.12921532341154665,
+            "path_matches": true
+          },
+          "report": {
+            "target": -25.84,
+            "residual": 0.003064682309329214,
+            "tolerance": 0.1292,
+            "path_matches": true
+          }
+        }
+      },
+      {
+        "target_claim": "SVC-R",
+        "donor_claim": "ALT-R",
+        "units": "kN",
+        "donor_value": -3.948916384475601,
+        "scale": 1,
+        "checks": {
+          "table": {
+            "target": -3.948916384475601,
+            "residual": 0.0,
+            "tolerance": 0.019744581922378004,
+            "path_matches": true
+          },
+          "report": {
+            "target": -3.95,
+            "residual": 0.001083615524399395,
+            "tolerance": 0.01975,
+            "path_matches": true
+          }
+        }
+      }
+    ]
+  }
+]

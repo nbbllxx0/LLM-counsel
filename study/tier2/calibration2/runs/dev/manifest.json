@@ -1,0 +1,20 @@
+{
+  "version": 2,
+  "tier": 2,
+  "split": "calibration2",
+  "hashes": {
+    "packets.jsonl": "bb4cf1277706f2652ea06cdcedeae53c7f493614d708b052b6d6a2d8568445db",
+    "reference.jsonl": "b351f389451a13f0808142a125bdb5b5ba4f10a2c15b6085ce101d6a40784df8",
+    "calls.jsonl": "8e52f3c7d926c870a452049370fb203213ca7196916cb392b4e6a91ec80ae4be",
+    "predictions.jsonl": "bd3b26f2b65f7bb06aa0a4e93569e88ad7fda44b2a0032b460fd1d418a40a356",
+    "sources.jsonl": "1ca9239c42152be5f901f15dc252fa0b3497ed7a8eddf31e4491545766140cd1",
+    "ledger.jsonl": "42651772078f7e8b986fe7cd535c3c90db2e7dad47670430721b29ca21d08adf",
+    "seed_search.jsonl": "cb4d20b9d680fdcdeac7d1a0e5d05533cd4cfb82caca0d0aae3442e220b88fea",
+    "cue_gate.jsonl": "4c59ac218cd17aac86ab454b05774979adae9f337906afe9192a0e5a24e0326d",
+    "gate.json": "7430032b70aa949e811cd146bfb68599940fa2be1ae63317f5403a5e91687945",
+    "timing_inputs.json": "34225f64c052a8f33b8439e54b2af49a5c16c8719e353b63e9d94ffc54dd706a",
+    "methods.json": "764d3474e92acef224664416cb84890b4b1ea3333e0fc5d812b0f4b8bbee0f37",
+    "methods-seal.json": "fdea71a5e4adecdfb25ccd49a7fed5ca5223318d6d9856b000125ecd280682eb"
+  },
+  "sealed_at": "2026-11-19T18:07:07.368872+00:00"
+}

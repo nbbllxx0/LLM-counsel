@@ -1,0 +1,29 @@
+{
+  "candidate_attempts": [
+    {
+      "reason": "Used by calibration 1",
+      "seed": 83017,
+      "status": "excluded"
+    },
+    {
+      "budget": {
+        "calls": 0,
+        "cap": {
+          "cpu_s": 0.28125,
+          "wall_s": 0.3160918496796512
+        },
+        "observed": {
+          "cpu_s": 0.015625,
+          "wall_s": 0.058632799904444255
+        },
+        "solves": 72
+      },
+      "scope": "seed-83018",
+      "seed": 83018,
+      "status": "selected"
+    }
+  ],
+  "scheduled_calibration_s_calls": 24,
+  "post_selection_timing_calls": 4,
+  "post_selection_partial_replays": 2
+}

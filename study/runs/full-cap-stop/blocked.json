@@ -1,0 +1,7 @@
+{
+  "phase": "full",
+  "reason": "Model call exceeded the cap at corpus/call_producer: 16.093750000 vs 0.796875000 cpu_s",
+  "timestamp": "2026-11-19T20:35:57.475748+00:00",
+  "attempted_calls": 1,
+  "sealed": false
+}

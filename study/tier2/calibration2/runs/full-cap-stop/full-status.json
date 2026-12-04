@@ -1,0 +1,25 @@
+{
+  "metrics": {
+    "Corpus and execution coverage": 0,
+    "Verified consequential catches": "NA: Tier 2 held-out live collection has not been completed",
+    "Paired gains, lost catches, and quantitative upper bounds": "NA: Tier 2 held-out live collection has not been completed",
+    "Consequential false releases": "NA: Tier 2 held-out live collection has not been completed",
+    "False flags and escalation burden": "NA: Tier 2 held-out live collection has not been completed",
+    "Wrong council agreement": "NA: Tier 2 held-out live collection has not been completed",
+    "Solo council member performance and comparison with the best single member": "NA: Tier 2 held-out live collection has not been completed",
+    "Replay coverage and use": "NA: Tier 2 held-out live collection has not been completed",
+    "Review and study resource use": "NA: Tier 2 held-out live collection has not been completed",
+    "Incremental effort per additional consequential catch": "NA: Tier 2 held-out live collection has not been completed",
+    "Break-even review volume": "NA: Tier 2 held-out live collection has not been completed",
+    "Replay authoring-time threshold": "NA: Tier 2 held-out live collection has not been completed",
+    "Repeat and unedited-report sensitivity": "NA: Tier 2 held-out live collection has not been completed"
+  },
+  "per_dataset": {},
+  "notes": "Tier 2 calibration uses only the single verifier. Live comparison requires a successful selection, dry run and approval.",
+  "calibration_stop": null,
+  "scheduled_primary": {
+    "fixtures": 96,
+    "first_trials": 288
+  },
+  "completed_primary": 0
+}

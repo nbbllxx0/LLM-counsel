@@ -1,0 +1,2 @@
+openseespy==3.7.0.1
+openseespywin==3.7.0.1; platform_system == "Windows"

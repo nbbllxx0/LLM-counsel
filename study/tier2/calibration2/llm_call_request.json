@@ -1,0 +1,42 @@
+{
+  "purpose": "Run the frozen Tier 2 hard-fault structural review comparison",
+  "estimated_calls": 1248,
+  "plan": "One mandatory batch with 96 fresh producers, 288 calls each for S, Astra, Terra and R, 288 production solves, 288 independent reference solves, 288 partial replays, isolated sealing and scoring.",
+  "solves": 864,
+  "totals_minutes": {
+    "wall_min": 1013.7177257074324,
+    "cpu_min": 157.704296875
+  },
+  "per_call_caps_seconds": {
+    "call_Astra": {
+      "wall_s": 53.695468049994815,
+      "cpu_s": 0.5859375
+    },
+    "call_R": {
+      "wall_s": 51.90910574999725,
+      "cpu_s": 0.6328125
+    },
+    "call_S": {
+      "wall_s": 82.13350154999353,
+      "cpu_s": 22.6875
+    },
+    "call_Terra": {
+      "wall_s": 5.1047034000075655,
+      "cpu_s": 0.7734375
+    },
+    "call_producer": {
+      "wall_s": 54.25582229999418,
+      "cpu_s": 23.8125
+    }
+  },
+  "approval_path": "approvals/full.json",
+  "approval_fields": {
+    "approved": true,
+    "freeze_sha256": "4e9eee2de43356b9f355a2f818c292d62b08687b7f18e9bccbbba74b9cc63d11",
+    "plan_sha256": "56f4f45a566e6be3c2205ff039c9ef6d9d95f65cec17e2061b93aeb8b9a63556",
+    "calls": 1248,
+    "wall_s": 60823.06354244594,
+    "cpu_s": 9462.2578125
+  },
+  "selected_seed": 83037
+}

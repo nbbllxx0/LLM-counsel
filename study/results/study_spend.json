@@ -1,0 +1,3152 @@
+{
+  "total": {
+    "overall": {
+      "wall_s": 32715.15884500083,
+      "cpu_s": 932.84375,
+      "calls": 1788,
+      "solves": 3126,
+      "token_telemetry_calls": 1769
+    },
+    "by_stage": {
+      "model_verification": {
+        "wall_s": 23.295116499997675,
+        "cpu_s": 15.9375,
+        "calls": 3,
+        "solves": 0,
+        "token_telemetry_calls": 3
+      },
+      "corpus": {
+        "wall_s": 2732.542826900055,
+        "cpu_s": 113.640625,
+        "calls": 126,
+        "solves": 2246,
+        "token_telemetry_calls": 125
+      },
+      "validation": {
+        "wall_s": 0.002387199994700495,
+        "cpu_s": 0.015625,
+        "calls": 0,
+        "solves": 6,
+        "token_telemetry_calls": 0
+      },
+      "review": {
+        "wall_s": 29799.463455100777,
+        "cpu_s": 650.546875,
+        "calls": 1659,
+        "solves": 874,
+        "token_telemetry_calls": 1641
+      },
+      "setup": {
+        "wall_s": 0.00571900000795722,
+        "cpu_s": 0.015625,
+        "calls": 0,
+        "solves": 0,
+        "token_telemetry_calls": 0
+      },
+      "maintenance": {
+        "wall_s": 0.005451700002595317,
+        "cpu_s": 0.0,
+        "calls": 0,
+        "solves": 0,
+        "token_telemetry_calls": 0
+      },
+      "scoring": {
+        "wall_s": 158.04450310001266,
+        "cpu_s": 151.65625,
+        "calls": 0,
+        "solves": 0,
+        "token_telemetry_calls": 0
+      },
+      "release": {
+        "wall_s": 0.41503069999453146,
+        "cpu_s": 0.234375,
+        "calls": 0,
+        "solves": 0,
+        "token_telemetry_calls": 0
+      },
+      "sealing": {
+        "wall_s": 0.4968182999873534,
+        "cpu_s": 0.15625,
+        "calls": 0,
+        "solves": 0,
+        "token_telemetry_calls": 0
+      },
+      "assembly": {
+        "wall_s": 0.8154869000063627,
+        "cpu_s": 0.640625,
+        "calls": 0,
+        "solves": 0,
+        "token_telemetry_calls": 0
+      },
+      "pre_collection_protocol_check": {
+        "wall_s": 0.04528059999938705,
+        "cpu_s": 0.0,
+        "calls": 0,
+        "solves": 0,
+        "token_telemetry_calls": 0
+      },
+      "setup_validation": {
+        "wall_s": 0.02676899999642046,
+        "cpu_s": 0.0,
+        "calls": 0,
+        "solves": 0,
+        "token_telemetry_calls": 0
+      }
+    },
+    "by_unit": {
+      "verify_S": {
+        "wall_s": 18.417648599999666,
+        "cpu_s": 15.1875,
+        "calls": 1,
+        "solves": 0,
+        "token_telemetry_calls": 1
+      },
+      "verify_Astra": {
+        "wall_s": 2.6593385000014678,
+        "cpu_s": 0.375,
+        "calls": 1,
+        "solves": 0,
+        "token_telemetry_calls": 1
+      },
+      "verify_Terra": {
+        "wall_s": 2.218129399996542,
+        "cpu_s": 0.375,
+        "calls": 1,
+        "solves": 0,
+        "token_telemetry_calls": 1
+      },
+      "codex_tool_catalog": {
+        "wall_s": 0.19067139999970095,
+        "cpu_s": 0.296875,
+        "calls": 0,
+        "solves": 0,
+        "token_telemetry_calls": 0
+      },
+      "anchors": {
+        "wall_s": 0.002387199994700495,
+        "cpu_s": 0.015625,
+        "calls": 0,
+        "solves": 6,
+        "token_telemetry_calls": 0
+      },
+      "production_portal": {
+        "wall_s": 0.17557800008216873,
+        "cpu_s": 0.125,
+        "calls": 0,
+        "solves": 564,
+        "token_telemetry_calls": 0
+      },
+      "reference_portal": {
+        "wall_s": 0.1240014999784762,
+        "cpu_s": 0.0625,
+        "calls": 0,
+        "solves": 564,
+        "token_telemetry_calls": 0
+      },
+      "production_beam": {
+        "wall_s": 0.14186470006097807,
+        "cpu_s": 0.140625,
+        "calls": 0,
+        "solves": 559,
+        "token_telemetry_calls": 0
+      },
+      "reference_beam": {
+        "wall_s": 0.12256199995317729,
+        "cpu_s": 0.109375,
+        "calls": 0,
+        "solves": 559,
+        "token_telemetry_calls": 0
+      },
+      "producer_overhead": {
+        "wall_s": 0.08483320001687389,
+        "cpu_s": 0.03125,
+        "calls": 0,
+        "solves": 0,
+        "token_telemetry_calls": 0
+      },
+      "call_producer": {
+        "wall_s": 2730.7470297000255,
+        "cpu_s": 112.0,
+        "calls": 126,
+        "solves": 0,
+        "token_telemetry_calls": 125
+      },
+      "fixture": {
+        "wall_s": 0.05787710004369728,
+        "cpu_s": 0.0625,
+        "calls": 0,
+        "solves": 0,
+        "token_telemetry_calls": 0
+      },
+      "corpus_gate": {
+        "wall_s": 0.17345170000044163,
+        "cpu_s": 0.15625,
+        "calls": 0,
+        "solves": 0,
+        "token_telemetry_calls": 0
+      },
+      "replay_portal": {
+        "wall_s": 27.42858000000706,
+        "cpu_s": 2.328125,
+        "calls": 0,
+        "solves": 437,
+        "token_telemetry_calls": 0
+      },
+      "packet_overhead": {
+        "wall_s": 0.2115400999391568,
+        "cpu_s": 0.0625,
+        "calls": 0,
+        "solves": 0,
+        "token_telemetry_calls": 0
+      },
+      "packet_R": {
+        "wall_s": 0.2037663000228349,
+        "cpu_s": 0.109375,
+        "calls": 0,
+        "solves": 0,
+        "token_telemetry_calls": 0
+      },
+      "call_Astra": {
+        "wall_s": 10094.99588940014,
+        "cpu_s": 167.25,
+        "calls": 405,
+        "solves": 0,
+        "token_telemetry_calls": 403
+      },
+      "call_R": {
+        "wall_s": 5953.126203300184,
+        "cpu_s": 144.078125,
+        "calls": 405,
+        "solves": 0,
+        "token_telemetry_calls": 405
+      },
+      "call_S": {
+        "wall_s": 11287.323980400113,
+        "cpu_s": 171.375,
+        "calls": 428,
+        "solves": 0,
+        "token_telemetry_calls": 425
+      },
+      "call_Terra": {
+        "wall_s": 2406.896481900345,
+        "cpu_s": 162.4375,
+        "calls": 421,
+        "solves": 0,
+        "token_telemetry_calls": 408
+      },
+      "arm_overhead_S": {
+        "wall_s": 0.026510600095207337,
+        "cpu_s": 0.03125,
+        "calls": 0,
+        "solves": 0,
+        "token_telemetry_calls": 0
+      },
+      "arm_overhead_C": {
+        "wall_s": 0.039897599977848586,
+        "cpu_s": 0.015625,
+        "calls": 0,
+        "solves": 0,
+        "token_telemetry_calls": 0
+      },
+      "arm_overhead_R": {
+        "wall_s": 0.017007199894578662,
+        "cpu_s": 0.015625,
+        "calls": 0,
+        "solves": 0,
+        "token_telemetry_calls": 0
+      },
+      "review_overhead": {
+        "wall_s": 0.2777676000841893,
+        "cpu_s": 0.25,
+        "calls": 0,
+        "solves": 0,
+        "token_telemetry_calls": 0
+      },
+      "replay_beam": {
+        "wall_s": 28.9157707999766,
+        "cpu_s": 2.59375,
+        "calls": 0,
+        "solves": 437,
+        "token_telemetry_calls": 0
+      },
+      "build_common": {
+        "wall_s": 0.002544200004194863,
+        "cpu_s": 0.0,
+        "calls": 0,
+        "solves": 0,
+        "token_telemetry_calls": 0
+      },
+      "validate_common": {
+        "wall_s": 0.007647699996596202,
+        "cpu_s": 0.0,
+        "calls": 0,
+        "solves": 0,
+        "token_telemetry_calls": 0
+      },
+      "build_S": {
+        "wall_s": 0.000585900001169648,
+        "cpu_s": 0.0,
+        "calls": 0,
+        "solves": 0,
+        "token_telemetry_calls": 0
+      },
+      "validate_S": {
+        "wall_s": 0.007959799993841443,
+        "cpu_s": 0.015625,
+        "calls": 0,
+        "solves": 0,
+        "token_telemetry_calls": 0
+      },
+      "build_C": {
+        "wall_s": 0.0006293000042205676,
+        "cpu_s": 0.0,
+        "calls": 0,
+        "solves": 0,
+        "token_telemetry_calls": 0
+      },
+      "validate_C": {
+        "wall_s": 0.0054612000021734275,
+        "cpu_s": 0.0,
+        "calls": 0,
+        "solves": 0,
+        "token_telemetry_calls": 0
+      },
+      "build_R": {
+        "wall_s": 0.0009180999986710958,
+        "cpu_s": 0.0,
+        "calls": 0,
+        "solves": 0,
+        "token_telemetry_calls": 0
+      },
+      "validate_R": {
+        "wall_s": 0.006741800003510434,
+        "cpu_s": 0.0,
+        "calls": 0,
+        "solves": 0,
+        "token_telemetry_calls": 0
+      },
+      "maintenance_S": {
+        "wall_s": 0.0018783999985316768,
+        "cpu_s": 0.0,
+        "calls": 0,
+        "solves": 0,
+        "token_telemetry_calls": 0
+      },
+      "maintenance_C": {
+        "wall_s": 0.001797700002498459,
+        "cpu_s": 0.0,
+        "calls": 0,
+        "solves": 0,
+        "token_telemetry_calls": 0
+      },
+      "maintenance_R": {
+        "wall_s": 0.0017756000015651807,
+        "cpu_s": 0.0,
+        "calls": 0,
+        "solves": 0,
+        "token_telemetry_calls": 0
+      },
+      "scoring_overhead": {
+        "wall_s": 158.04450310001266,
+        "cpu_s": 151.65625,
+        "calls": 0,
+        "solves": 0,
+        "token_telemetry_calls": 0
+      },
+      "release_overhead": {
+        "wall_s": 0.41503069999453146,
+        "cpu_s": 0.234375,
+        "calls": 0,
+        "solves": 0,
+        "token_telemetry_calls": 0
+      },
+      "seal_block": {
+        "wall_s": 0.4968182999873534,
+        "cpu_s": 0.15625,
+        "calls": 0,
+        "solves": 0,
+        "token_telemetry_calls": 0
+      },
+      "assemble_block": {
+        "wall_s": 0.8154869000063627,
+        "cpu_s": 0.640625,
+        "calls": 0,
+        "solves": 0,
+        "token_telemetry_calls": 0
+      },
+      "identity_scale_preflight": {
+        "wall_s": 0.04528059999938705,
+        "cpu_s": 0.0,
+        "calls": 0,
+        "solves": 0,
+        "token_telemetry_calls": 0
+      },
+      "design_fixture": {
+        "wall_s": 0.010903399932431057,
+        "cpu_s": 0.046875,
+        "calls": 0,
+        "solves": 0,
+        "token_telemetry_calls": 0
+      },
+      "cue_fixture": {
+        "wall_s": 0.022211799994693138,
+        "cpu_s": 0.0625,
+        "calls": 0,
+        "solves": 0,
+        "token_telemetry_calls": 0
+      },
+      "cue_packet": {
+        "wall_s": 0.5400765000085812,
+        "cpu_s": 0.46875,
+        "calls": 0,
+        "solves": 0,
+        "token_telemetry_calls": 0
+      },
+      "cue_target": {
+        "wall_s": 0.013425599943730049,
+        "cpu_s": 0.015625,
+        "calls": 0,
+        "solves": 0,
+        "token_telemetry_calls": 0
+      },
+      "environment": {
+        "wall_s": 0.05955969999922672,
+        "cpu_s": 0.015625,
+        "calls": 0,
+        "solves": 0,
+        "token_telemetry_calls": 0
+      },
+      "producer_finalize": {
+        "wall_s": 0.07628199998725904,
+        "cpu_s": 0.046875,
+        "calls": 0,
+        "solves": 0,
+        "token_telemetry_calls": 0
+      },
+      "timing_parse": {
+        "wall_s": 5.989999772282317e-05,
+        "cpu_s": 0.0,
+        "calls": 0,
+        "solves": 0,
+        "token_telemetry_calls": 0
+      },
+      "unedited_gate": {
+        "wall_s": 0.002498600028047804,
+        "cpu_s": 0.0,
+        "calls": 0,
+        "solves": 0,
+        "token_telemetry_calls": 0
+      }
+    },
+    "tokens": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 4698055,
+      "output_tokens": 935833,
+      "reasoning_output_tokens": 787614
+    },
+    "clock_scope": "Sequential unit wall time and local CPU for the Python runner plus directly launched CLI and replay processes"
+  },
+  "phase": {
+    "tier_1_identifier_verification": {
+      "overall": {
+        "wall_s": 23.295116499997675,
+        "cpu_s": 15.9375,
+        "calls": 3,
+        "solves": 0,
+        "token_telemetry_calls": 3
+      },
+      "by_stage": {
+        "model_verification": {
+          "wall_s": 23.295116499997675,
+          "cpu_s": 15.9375,
+          "calls": 3,
+          "solves": 0,
+          "token_telemetry_calls": 3
+        }
+      },
+      "by_unit": {
+        "verify_S": {
+          "wall_s": 18.417648599999666,
+          "cpu_s": 15.1875,
+          "calls": 1,
+          "solves": 0,
+          "token_telemetry_calls": 1
+        },
+        "verify_Astra": {
+          "wall_s": 2.6593385000014678,
+          "cpu_s": 0.375,
+          "calls": 1,
+          "solves": 0,
+          "token_telemetry_calls": 1
+        },
+        "verify_Terra": {
+          "wall_s": 2.218129399996542,
+          "cpu_s": 0.375,
+          "calls": 1,
+          "solves": 0,
+          "token_telemetry_calls": 1
+        }
+      },
+      "tokens": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 0,
+        "input_tokens": 2340,
+        "output_tokens": 33,
+        "reasoning_output_tokens": 0
+      },
+      "clock_scope": "Sequential unit wall time and local CPU for the Python runner plus directly launched CLI and replay processes"
+    },
+    "tier_1_pilot_validation_and_shared_setup": {
+      "overall": {
+        "wall_s": 403.3113739999826,
+        "cpu_s": 15.515625,
+        "calls": 36,
+        "solves": 38,
+        "token_telemetry_calls": 36
+      },
+      "by_stage": {
+        "corpus": {
+          "wall_s": 88.87877810001373,
+          "cpu_s": 1.625,
+          "calls": 4,
+          "solves": 24,
+          "token_telemetry_calls": 4
+        },
+        "validation": {
+          "wall_s": 0.002387199994700495,
+          "cpu_s": 0.015625,
+          "calls": 0,
+          "solves": 6,
+          "token_telemetry_calls": 0
+        },
+        "review": {
+          "wall_s": 311.9911048999711,
+          "cpu_s": 11.46875,
+          "calls": 32,
+          "solves": 8,
+          "token_telemetry_calls": 32
+        },
+        "setup": {
+          "wall_s": 0.00571900000795722,
+          "cpu_s": 0.015625,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "maintenance": {
+          "wall_s": 0.005451700002595317,
+          "cpu_s": 0.0,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "scoring": {
+          "wall_s": 2.4019377999939024,
+          "cpu_s": 2.390625,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "release": {
+          "wall_s": 0.02599529999861261,
+          "cpu_s": 0.0,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        }
+      },
+      "by_unit": {
+        "codex_tool_catalog": {
+          "wall_s": 0.03769040000042878,
+          "cpu_s": 0.03125,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "anchors": {
+          "wall_s": 0.002387199994700495,
+          "cpu_s": 0.015625,
+          "calls": 0,
+          "solves": 6,
+          "token_telemetry_calls": 0
+        },
+        "production_portal": {
+          "wall_s": 0.0015405000085593201,
+          "cpu_s": 0.0,
+          "calls": 0,
+          "solves": 6,
+          "token_telemetry_calls": 0
+        },
+        "reference_portal": {
+          "wall_s": 0.001298500006669201,
+          "cpu_s": 0.0,
+          "calls": 0,
+          "solves": 6,
+          "token_telemetry_calls": 0
+        },
+        "production_beam": {
+          "wall_s": 0.0014550999912898988,
+          "cpu_s": 0.0,
+          "calls": 0,
+          "solves": 6,
+          "token_telemetry_calls": 0
+        },
+        "reference_beam": {
+          "wall_s": 0.0013115000110701658,
+          "cpu_s": 0.0,
+          "calls": 0,
+          "solves": 6,
+          "token_telemetry_calls": 0
+        },
+        "producer_overhead": {
+          "wall_s": 0.0077679000023636036,
+          "cpu_s": 0.0,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "call_producer": {
+          "wall_s": 88.8208722999916,
+          "cpu_s": 1.59375,
+          "calls": 4,
+          "solves": 0,
+          "token_telemetry_calls": 4
+        },
+        "fixture": {
+          "wall_s": 0.0009512000033282675,
+          "cpu_s": 0.0,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "corpus_gate": {
+          "wall_s": 0.0058906999984174035,
+          "cpu_s": 0.0,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "replay_portal": {
+          "wall_s": 0.2269773000080022,
+          "cpu_s": 0.0,
+          "calls": 0,
+          "solves": 4,
+          "token_telemetry_calls": 0
+        },
+        "packet_overhead": {
+          "wall_s": 0.0008461999968858436,
+          "cpu_s": 0.0,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "packet_R": {
+          "wall_s": 0.0007008999964455143,
+          "cpu_s": 0.0,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "call_Astra": {
+          "wall_s": 89.01304189999792,
+          "cpu_s": 3.140625,
+          "calls": 8,
+          "solves": 0,
+          "token_telemetry_calls": 8
+        },
+        "call_R": {
+          "wall_s": 70.45249990000593,
+          "cpu_s": 2.640625,
+          "calls": 8,
+          "solves": 0,
+          "token_telemetry_calls": 8
+        },
+        "call_S": {
+          "wall_s": 101.95662889999949,
+          "cpu_s": 2.921875,
+          "calls": 8,
+          "solves": 0,
+          "token_telemetry_calls": 8
+        },
+        "call_Terra": {
+          "wall_s": 50.07981889999064,
+          "cpu_s": 2.75,
+          "calls": 8,
+          "solves": 0,
+          "token_telemetry_calls": 8
+        },
+        "arm_overhead_S": {
+          "wall_s": 0.00015299999358830974,
+          "cpu_s": 0.0,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "arm_overhead_C": {
+          "wall_s": 0.00023139997938415036,
+          "cpu_s": 0.0,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "arm_overhead_R": {
+          "wall_s": 8.350000280188397e-05,
+          "cpu_s": 0.0,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "review_overhead": {
+          "wall_s": 0.00146899999526795,
+          "cpu_s": 0.0,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "replay_beam": {
+          "wall_s": 0.25865400000475347,
+          "cpu_s": 0.015625,
+          "calls": 0,
+          "solves": 4,
+          "token_telemetry_calls": 0
+        },
+        "build_common": {
+          "wall_s": 0.002544200004194863,
+          "cpu_s": 0.0,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "validate_common": {
+          "wall_s": 0.00024049999774433672,
+          "cpu_s": 0.0,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "build_S": {
+          "wall_s": 0.000585900001169648,
+          "cpu_s": 0.0,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "validate_S": {
+          "wall_s": 0.00028419999580364674,
+          "cpu_s": 0.015625,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "build_C": {
+          "wall_s": 0.0006293000042205676,
+          "cpu_s": 0.0,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "validate_C": {
+          "wall_s": 0.00028250000468688086,
+          "cpu_s": 0.0,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "build_R": {
+          "wall_s": 0.0009180999986710958,
+          "cpu_s": 0.0,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "validate_R": {
+          "wall_s": 0.00023430000146618113,
+          "cpu_s": 0.0,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "maintenance_S": {
+          "wall_s": 0.0018783999985316768,
+          "cpu_s": 0.0,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "maintenance_C": {
+          "wall_s": 0.001797700002498459,
+          "cpu_s": 0.0,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "maintenance_R": {
+          "wall_s": 0.0017756000015651807,
+          "cpu_s": 0.0,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "scoring_overhead": {
+          "wall_s": 2.4019377999939024,
+          "cpu_s": 2.390625,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "release_overhead": {
+          "wall_s": 0.02599529999861261,
+          "cpu_s": 0.0,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        }
+      },
+      "tokens": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 0,
+        "input_tokens": 84682,
+        "output_tokens": 12096,
+        "reasoning_output_tokens": 7830
+      },
+      "clock_scope": "Sequential unit wall time and local CPU for the Python runner plus directly launched CLI and replay processes"
+    },
+    "tier_1_development_profiles": {
+      "overall": {
+        "wall_s": 10.8357604001867,
+        "cpu_s": 10.515625,
+        "calls": 0,
+        "solves": 0,
+        "token_telemetry_calls": 0
+      },
+      "by_stage": {
+        "corpus": {
+          "wall_s": 0.006468000006861985,
+          "cpu_s": 0.0,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "review": {
+          "wall_s": 0.31388930015964434,
+          "cpu_s": 0.265625,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "sealing": {
+          "wall_s": 0.15996990000712685,
+          "cpu_s": 0.015625,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "assembly": {
+          "wall_s": 0.039000400007353164,
+          "cpu_s": 0.03125,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "scoring": {
+          "wall_s": 10.270700700006273,
+          "cpu_s": 10.1875,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "release": {
+          "wall_s": 0.045732099999440834,
+          "cpu_s": 0.015625,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        }
+      },
+      "by_unit": {
+        "call_producer": {
+          "wall_s": 0.006468000006861985,
+          "cpu_s": 0.0,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "packet_overhead": {
+          "wall_s": 0.027928500036068726,
+          "cpu_s": 0.015625,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "packet_R": {
+          "wall_s": 0.02607180010090815,
+          "cpu_s": 0.015625,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "call_Terra": {
+          "wall_s": 0.04814140011876589,
+          "cpu_s": 0.046875,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "call_R": {
+          "wall_s": 0.0481057000652072,
+          "cpu_s": 0.03125,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "call_Astra": {
+          "wall_s": 0.0489219000301091,
+          "cpu_s": 0.046875,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "call_S": {
+          "wall_s": 0.05027520004659891,
+          "cpu_s": 0.0625,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "arm_overhead_S": {
+          "wall_s": 0.004333499964559451,
+          "cpu_s": 0.015625,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "arm_overhead_C": {
+          "wall_s": 0.007450899895047769,
+          "cpu_s": 0.0,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "arm_overhead_R": {
+          "wall_s": 0.0030897999167791568,
+          "cpu_s": 0.0,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "review_overhead": {
+          "wall_s": 0.049570599985599983,
+          "cpu_s": 0.03125,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "seal_block": {
+          "wall_s": 0.15996990000712685,
+          "cpu_s": 0.015625,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "assemble_block": {
+          "wall_s": 0.039000400007353164,
+          "cpu_s": 0.03125,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "scoring_overhead": {
+          "wall_s": 10.270700700006273,
+          "cpu_s": 10.1875,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "release_overhead": {
+          "wall_s": 0.045732099999440834,
+          "cpu_s": 0.015625,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        }
+      },
+      "tokens": {},
+      "clock_scope": "Sequential unit wall time and local CPU for the Python runner plus directly launched CLI and replay processes"
+    },
+    "tier_1_initial_dry_run_scope_stop": {
+      "overall": {
+        "wall_s": 0.03438720001577167,
+        "cpu_s": 0.015625,
+        "calls": 0,
+        "solves": 134,
+        "token_telemetry_calls": 0
+      },
+      "by_stage": {
+        "corpus": {
+          "wall_s": 0.03438720001577167,
+          "cpu_s": 0.015625,
+          "calls": 0,
+          "solves": 134,
+          "token_telemetry_calls": 0
+        }
+      },
+      "by_unit": {
+        "production_portal": {
+          "wall_s": 0.008743400016101077,
+          "cpu_s": 0.0,
+          "calls": 0,
+          "solves": 36,
+          "token_telemetry_calls": 0
+        },
+        "reference_portal": {
+          "wall_s": 0.0078072999967844225,
+          "cpu_s": 0.0,
+          "calls": 0,
+          "solves": 36,
+          "token_telemetry_calls": 0
+        },
+        "production_beam": {
+          "wall_s": 0.00850930000160588,
+          "cpu_s": 0.0,
+          "calls": 0,
+          "solves": 31,
+          "token_telemetry_calls": 0
+        },
+        "reference_beam": {
+          "wall_s": 0.00932720000128029,
+          "cpu_s": 0.015625,
+          "calls": 0,
+          "solves": 31,
+          "token_telemetry_calls": 0
+        }
+      },
+      "tokens": {},
+      "clock_scope": "Sequential unit wall time and local CPU for the Python runner plus directly launched CLI and replay processes"
+    },
+    "tier_1_initial_live_cap_stop": {
+      "overall": {
+        "wall_s": 36.627691900030186,
+        "cpu_s": 16.203125,
+        "calls": 1,
+        "solves": 144,
+        "token_telemetry_calls": 0
+      },
+      "by_stage": {
+        "corpus": {
+          "wall_s": 36.627691900030186,
+          "cpu_s": 16.203125,
+          "calls": 1,
+          "solves": 144,
+          "token_telemetry_calls": 0
+        }
+      },
+      "by_unit": {
+        "codex_tool_catalog": {
+          "wall_s": 0.037246500003675465,
+          "cpu_s": 0.109375,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "production_portal": {
+          "wall_s": 0.00894940000580391,
+          "cpu_s": 0.0,
+          "calls": 0,
+          "solves": 36,
+          "token_telemetry_calls": 0
+        },
+        "reference_portal": {
+          "wall_s": 0.0077594000031240284,
+          "cpu_s": 0.0,
+          "calls": 0,
+          "solves": 36,
+          "token_telemetry_calls": 0
+        },
+        "production_beam": {
+          "wall_s": 0.009899600023345556,
+          "cpu_s": 0.0,
+          "calls": 0,
+          "solves": 36,
+          "token_telemetry_calls": 0
+        },
+        "reference_beam": {
+          "wall_s": 0.007700499991187826,
+          "cpu_s": 0.0,
+          "calls": 0,
+          "solves": 36,
+          "token_telemetry_calls": 0
+        },
+        "producer_overhead": {
+          "wall_s": 0.0003775000004679896,
+          "cpu_s": 0.0,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "call_producer": {
+          "wall_s": 36.55575900000258,
+          "cpu_s": 16.09375,
+          "calls": 1,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        }
+      },
+      "tokens": {},
+      "clock_scope": "Sequential unit wall time and local CPU for the Python runner plus directly launched CLI and replay processes"
+    },
+    "tier_2_cue_preflight": {
+      "overall": {
+        "wall_s": 0.04528059999938705,
+        "cpu_s": 0.0,
+        "calls": 0,
+        "solves": 0,
+        "token_telemetry_calls": 0
+      },
+      "by_stage": {
+        "pre_collection_protocol_check": {
+          "wall_s": 0.04528059999938705,
+          "cpu_s": 0.0,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        }
+      },
+      "by_unit": {
+        "identity_scale_preflight": {
+          "wall_s": 0.04528059999938705,
+          "cpu_s": 0.0,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        }
+      },
+      "tokens": {},
+      "clock_scope": "Sequential unit wall time and local CPU for the Python runner plus directly launched CLI and replay processes"
+    },
+    "tier_2_calibration_2_seed_search": {
+      "overall": {
+        "wall_s": 0.058632799904444255,
+        "cpu_s": 0.015625,
+        "calls": 0,
+        "solves": 72,
+        "token_telemetry_calls": 0
+      },
+      "by_stage": {
+        "corpus": {
+          "wall_s": 0.058632799904444255,
+          "cpu_s": 0.015625,
+          "calls": 0,
+          "solves": 72,
+          "token_telemetry_calls": 0
+        }
+      },
+      "by_unit": {
+        "design_fixture": {
+          "wall_s": 0.000639499987300951,
+          "cpu_s": 0.0,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "production_portal": {
+          "wall_s": 0.012517799994384404,
+          "cpu_s": 0.0,
+          "calls": 0,
+          "solves": 18,
+          "token_telemetry_calls": 0
+        },
+        "reference_portal": {
+          "wall_s": 0.003919199989468325,
+          "cpu_s": 0.0,
+          "calls": 0,
+          "solves": 18,
+          "token_telemetry_calls": 0
+        },
+        "production_beam": {
+          "wall_s": 0.004230799997458234,
+          "cpu_s": 0.0,
+          "calls": 0,
+          "solves": 18,
+          "token_telemetry_calls": 0
+        },
+        "reference_beam": {
+          "wall_s": 0.003781599967624061,
+          "cpu_s": 0.0,
+          "calls": 0,
+          "solves": 18,
+          "token_telemetry_calls": 0
+        },
+        "fixture": {
+          "wall_s": 0.0007752999881631695,
+          "cpu_s": 0.0,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "cue_fixture": {
+          "wall_s": 0.0015155000000959262,
+          "cpu_s": 0.015625,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "cue_packet": {
+          "wall_s": 0.03041179998399457,
+          "cpu_s": 0.0,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "cue_target": {
+          "wall_s": 0.0007991999955265783,
+          "cpu_s": 0.0,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "corpus_gate": {
+          "wall_s": 4.2100000428035855e-05,
+          "cpu_s": 0.0,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        }
+      },
+      "tokens": {},
+      "clock_scope": "Sequential unit wall time and local CPU for the Python runner plus directly launched CLI and replay processes"
+    },
+    "tier_2_calibration_2_review": {
+      "overall": {
+        "wall_s": 472.09055749998515,
+        "cpu_s": 23.515625,
+        "calls": 24,
+        "solves": 0,
+        "token_telemetry_calls": 24
+      },
+      "by_stage": {
+        "corpus": {
+          "wall_s": 0.04398990000481717,
+          "cpu_s": 0.046875,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "review": {
+          "wall_s": 472.04656759998034,
+          "cpu_s": 23.46875,
+          "calls": 24,
+          "solves": 0,
+          "token_telemetry_calls": 24
+        }
+      },
+      "by_unit": {
+        "environment": {
+          "wall_s": 0.01666010000189999,
+          "cpu_s": 0.015625,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "codex_tool_catalog": {
+          "wall_s": 0.02732980000291718,
+          "cpu_s": 0.03125,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "packet_overhead": {
+          "wall_s": 0.0032991999833029695,
+          "cpu_s": 0.0,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "call_S": {
+          "wall_s": 472.03824739998527,
+          "cpu_s": 23.46875,
+          "calls": 24,
+          "solves": 0,
+          "token_telemetry_calls": 24
+        },
+        "arm_overhead_S": {
+          "wall_s": 0.0005064000142738223,
+          "cpu_s": 0.0,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "review_overhead": {
+          "wall_s": 0.0045145999974920414,
+          "cpu_s": 0.0,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        }
+      },
+      "tokens": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 0,
+        "input_tokens": 67051,
+        "output_tokens": 11621,
+        "reasoning_output_tokens": 10409
+      },
+      "clock_scope": "Sequential unit wall time and local CPU for the Python runner plus directly launched CLI and replay processes"
+    },
+    "tier_2_post_selection_timing": {
+      "overall": {
+        "wall_s": 141.514947000127,
+        "cpu_s": 48.171875,
+        "calls": 4,
+        "solves": 2,
+        "token_telemetry_calls": 4
+      },
+      "by_stage": {
+        "corpus": {
+          "wall_s": 36.2399904000049,
+          "cpu_s": 15.921875,
+          "calls": 1,
+          "solves": 0,
+          "token_telemetry_calls": 1
+        },
+        "review": {
+          "wall_s": 74.23574040012318,
+          "cpu_s": 1.625,
+          "calls": 3,
+          "solves": 2,
+          "token_telemetry_calls": 3
+        },
+        "setup_validation": {
+          "wall_s": 0.02676899999642046,
+          "cpu_s": 0.0,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "sealing": {
+          "wall_s": 0.04542480000236537,
+          "cpu_s": 0.015625,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "assembly": {
+          "wall_s": 0.02451909999945201,
+          "cpu_s": 0.015625,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "scoring": {
+          "wall_s": 30.878205200002412,
+          "cpu_s": 30.546875,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "release": {
+          "wall_s": 0.0642980999982683,
+          "cpu_s": 0.046875,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        }
+      },
+      "by_unit": {
+        "environment": {
+          "wall_s": 0.01638019999518292,
+          "cpu_s": 0.0,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "codex_tool_catalog": {
+          "wall_s": 0.024425999996310566,
+          "cpu_s": 0.03125,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "producer_overhead": {
+          "wall_s": 0.00032249999640043825,
+          "cpu_s": 0.0,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "call_producer": {
+          "wall_s": 36.18303320000996,
+          "cpu_s": 15.890625,
+          "calls": 1,
+          "solves": 0,
+          "token_telemetry_calls": 1
+        },
+        "producer_finalize": {
+          "wall_s": 0.015828500007046387,
+          "cpu_s": 0.0,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "replay_portal": {
+          "wall_s": 0.05881460000091465,
+          "cpu_s": 0.0,
+          "calls": 0,
+          "solves": 1,
+          "token_telemetry_calls": 0
+        },
+        "replay_beam": {
+          "wall_s": 0.061824099997465964,
+          "cpu_s": 0.0,
+          "calls": 0,
+          "solves": 1,
+          "token_telemetry_calls": 0
+        },
+        "packet_overhead": {
+          "wall_s": 0.031520600052317604,
+          "cpu_s": 0.015625,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "call_Astra": {
+          "wall_s": 35.8458140000148,
+          "cpu_s": 0.453125,
+          "calls": 1,
+          "solves": 0,
+          "token_telemetry_calls": 1
+        },
+        "timing_parse": {
+          "wall_s": 5.989999772282317e-05,
+          "cpu_s": 0.0,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "call_Terra": {
+          "wall_s": 3.4500211000195122,
+          "cpu_s": 0.546875,
+          "calls": 1,
+          "solves": 0,
+          "token_telemetry_calls": 1
+        },
+        "packet_R": {
+          "wall_s": 0.02888679999159649,
+          "cpu_s": 0.015625,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "call_R": {
+          "wall_s": 34.65350889997353,
+          "cpu_s": 0.515625,
+          "calls": 1,
+          "solves": 0,
+          "token_telemetry_calls": 1
+        },
+        "validate_common": {
+          "wall_s": 0.0074071999988518655,
+          "cpu_s": 0.0,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "validate_S": {
+          "wall_s": 0.0076755999980377965,
+          "cpu_s": 0.0,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "validate_C": {
+          "wall_s": 0.005178699997486547,
+          "cpu_s": 0.0,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "validate_R": {
+          "wall_s": 0.006507500002044253,
+          "cpu_s": 0.0,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "call_S": {
+          "wall_s": 0.04542039995430969,
+          "cpu_s": 0.046875,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "arm_overhead_S": {
+          "wall_s": 0.004104100080439821,
+          "cpu_s": 0.0,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "arm_overhead_C": {
+          "wall_s": 0.006250700062082615,
+          "cpu_s": 0.0,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "arm_overhead_R": {
+          "wall_s": 0.002926900015154388,
+          "cpu_s": 0.0,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "review_overhead": {
+          "wall_s": 0.04658829996333225,
+          "cpu_s": 0.03125,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "seal_block": {
+          "wall_s": 0.04542480000236537,
+          "cpu_s": 0.015625,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "assemble_block": {
+          "wall_s": 0.02451909999945201,
+          "cpu_s": 0.015625,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "scoring_overhead": {
+          "wall_s": 30.878205200002412,
+          "cpu_s": 30.546875,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "release_overhead": {
+          "wall_s": 0.0642980999982683,
+          "cpu_s": 0.046875,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        }
+      },
+      "tokens": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 0,
+        "input_tokens": 11095,
+        "output_tokens": 2708,
+        "reasoning_output_tokens": 1795
+      },
+      "clock_scope": "Sequential unit wall time and local CPU for the Python runner plus directly launched CLI and replay processes"
+    },
+    "tier_1_initial_seed_search": {
+      "overall": {
+        "wall_s": 0.12164659993868554,
+        "cpu_s": 0.140625,
+        "calls": 0,
+        "solves": 288,
+        "token_telemetry_calls": 0
+      },
+      "by_stage": {
+        "corpus": {
+          "wall_s": 0.12164659993868554,
+          "cpu_s": 0.140625,
+          "calls": 0,
+          "solves": 288,
+          "token_telemetry_calls": 0
+        }
+      },
+      "by_unit": {
+        "production_portal": {
+          "wall_s": 0.017784599993319716,
+          "cpu_s": 0.015625,
+          "calls": 0,
+          "solves": 72,
+          "token_telemetry_calls": 0
+        },
+        "reference_portal": {
+          "wall_s": 0.015799799999513198,
+          "cpu_s": 0.015625,
+          "calls": 0,
+          "solves": 72,
+          "token_telemetry_calls": 0
+        },
+        "production_beam": {
+          "wall_s": 0.01806989998294739,
+          "cpu_s": 0.03125,
+          "calls": 0,
+          "solves": 72,
+          "token_telemetry_calls": 0
+        },
+        "reference_beam": {
+          "wall_s": 0.015795599974808283,
+          "cpu_s": 0.03125,
+          "calls": 0,
+          "solves": 72,
+          "token_telemetry_calls": 0
+        },
+        "producer_overhead": {
+          "wall_s": 0.009171199977572542,
+          "cpu_s": 0.0,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "fixture": {
+          "wall_s": 0.011213000012503471,
+          "cpu_s": 0.015625,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "corpus_gate": {
+          "wall_s": 0.03381249999802094,
+          "cpu_s": 0.03125,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        }
+      },
+      "tokens": {},
+      "clock_scope": "Sequential unit wall time and local CPU for the Python runner plus directly launched CLI and replay processes"
+    },
+    "tier_1_initial_dry_run_after_selection": {
+      "overall": {
+        "wall_s": 16.77867210009572,
+        "cpu_s": 10.90625,
+        "calls": 0,
+        "solves": 96,
+        "token_telemetry_calls": 0
+      },
+      "by_stage": {
+        "corpus": {
+          "wall_s": 0.06003899999632267,
+          "cpu_s": 0.046875,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "review": {
+          "wall_s": 6.233333800104447,
+          "cpu_s": 0.578125,
+          "calls": 0,
+          "solves": 96,
+          "token_telemetry_calls": 0
+        },
+        "sealing": {
+          "wall_s": 0.06521680000150809,
+          "cpu_s": 0.015625,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "assembly": {
+          "wall_s": 0.0065591999955358915,
+          "cpu_s": 0.015625,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "scoring": {
+          "wall_s": 10.373754899999767,
+          "cpu_s": 10.234375,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "release": {
+          "wall_s": 0.03976839999813819,
+          "cpu_s": 0.015625,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        }
+      },
+      "by_unit": {
+        "producer_overhead": {
+          "wall_s": 0.004549799996311776,
+          "cpu_s": 0.0,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "call_producer": {
+          "wall_s": 0.005052300009992905,
+          "cpu_s": 0.0,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "fixture": {
+          "wall_s": 0.006017999985488132,
+          "cpu_s": 0.015625,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "corpus_gate": {
+          "wall_s": 0.04356359999655979,
+          "cpu_s": 0.03125,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "replay_beam": {
+          "wall_s": 3.2273926000125357,
+          "cpu_s": 0.21875,
+          "calls": 0,
+          "solves": 48,
+          "token_telemetry_calls": 0
+        },
+        "packet_overhead": {
+          "wall_s": 0.011277599944151007,
+          "cpu_s": 0.0,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "packet_R": {
+          "wall_s": 0.009732599974086042,
+          "cpu_s": 0.0,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "call_R": {
+          "wall_s": 0.01779360001819441,
+          "cpu_s": 0.0,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "call_Astra": {
+          "wall_s": 0.018287000064447057,
+          "cpu_s": 0.03125,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "call_Terra": {
+          "wall_s": 0.017876500060083345,
+          "cpu_s": 0.015625,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "call_S": {
+          "wall_s": 0.017484500000136904,
+          "cpu_s": 0.03125,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "arm_overhead_S": {
+          "wall_s": 0.0018707999770413153,
+          "cpu_s": 0.0,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "arm_overhead_C": {
+          "wall_s": 0.0027340000015101396,
+          "cpu_s": 0.0,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "arm_overhead_R": {
+          "wall_s": 0.001183900036267005,
+          "cpu_s": 0.0,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "review_overhead": {
+          "wall_s": 0.017815200015320443,
+          "cpu_s": 0.046875,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "replay_portal": {
+          "wall_s": 2.8898855000006733,
+          "cpu_s": 0.234375,
+          "calls": 0,
+          "solves": 48,
+          "token_telemetry_calls": 0
+        },
+        "seal_block": {
+          "wall_s": 0.06521680000150809,
+          "cpu_s": 0.015625,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "unedited_gate": {
+          "wall_s": 0.0008553000079700723,
+          "cpu_s": 0.0,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "assemble_block": {
+          "wall_s": 0.0065591999955358915,
+          "cpu_s": 0.015625,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "scoring_overhead": {
+          "wall_s": 10.373754899999767,
+          "cpu_s": 10.234375,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "release_overhead": {
+          "wall_s": 0.03976839999813819,
+          "cpu_s": 0.015625,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        }
+      },
+      "tokens": {},
+      "clock_scope": "Sequential unit wall time and local CPU for the Python runner plus directly launched CLI and replay processes"
+    },
+    "tier_1_amended_seed_search": {
+      "overall": {
+        "wall_s": 0.13421749995904975,
+        "cpu_s": 0.140625,
+        "calls": 0,
+        "solves": 288,
+        "token_telemetry_calls": 0
+      },
+      "by_stage": {
+        "corpus": {
+          "wall_s": 0.13421749995904975,
+          "cpu_s": 0.140625,
+          "calls": 0,
+          "solves": 288,
+          "token_telemetry_calls": 0
+        }
+      },
+      "by_unit": {
+        "production_portal": {
+          "wall_s": 0.0335691000072984,
+          "cpu_s": 0.03125,
+          "calls": 0,
+          "solves": 72,
+          "token_telemetry_calls": 0
+        },
+        "reference_portal": {
+          "wall_s": 0.015604699961841106,
+          "cpu_s": 0.015625,
+          "calls": 0,
+          "solves": 72,
+          "token_telemetry_calls": 0
+        },
+        "production_beam": {
+          "wall_s": 0.01822049998008879,
+          "cpu_s": 0.03125,
+          "calls": 0,
+          "solves": 72,
+          "token_telemetry_calls": 0
+        },
+        "reference_beam": {
+          "wall_s": 0.015256199993018527,
+          "cpu_s": 0.0,
+          "calls": 0,
+          "solves": 72,
+          "token_telemetry_calls": 0
+        },
+        "producer_overhead": {
+          "wall_s": 0.008992100003524683,
+          "cpu_s": 0.0,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "fixture": {
+          "wall_s": 0.011736900014511775,
+          "cpu_s": 0.03125,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "corpus_gate": {
+          "wall_s": 0.030837999998766463,
+          "cpu_s": 0.03125,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        }
+      },
+      "tokens": {},
+      "clock_scope": "Sequential unit wall time and local CPU for the Python runner plus directly launched CLI and replay processes"
+    },
+    "tier_1_amended_dry_run_after_selection": {
+      "overall": {
+        "wall_s": 16.62771900001826,
+        "cpu_s": 10.9375,
+        "calls": 0,
+        "solves": 96,
+        "token_telemetry_calls": 0
+      },
+      "by_stage": {
+        "corpus": {
+          "wall_s": 0.04643239999131765,
+          "cpu_s": 0.015625,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "review": {
+          "wall_s": 6.10871660002158,
+          "cpu_s": 0.578125,
+          "calls": 0,
+          "solves": 96,
+          "token_telemetry_calls": 0
+        },
+        "sealing": {
+          "wall_s": 0.06632219999301014,
+          "cpu_s": 0.015625,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "assembly": {
+          "wall_s": 0.006640500003413763,
+          "cpu_s": 0.0,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "scoring": {
+          "wall_s": 10.361441400003969,
+          "cpu_s": 10.296875,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "release": {
+          "wall_s": 0.038165900004969444,
+          "cpu_s": 0.03125,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        }
+      },
+      "by_unit": {
+        "producer_overhead": {
+          "wall_s": 0.004592399985995144,
+          "cpu_s": 0.0,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "call_producer": {
+          "wall_s": 0.005091899991384707,
+          "cpu_s": 0.0,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "fixture": {
+          "wall_s": 0.0061607000170624815,
+          "cpu_s": 0.0,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "corpus_gate": {
+          "wall_s": 0.02970900000218535,
+          "cpu_s": 0.015625,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "replay_beam": {
+          "wall_s": 3.1103966000009677,
+          "cpu_s": 0.234375,
+          "calls": 0,
+          "solves": 48,
+          "token_telemetry_calls": 0
+        },
+        "packet_overhead": {
+          "wall_s": 0.011100399962742813,
+          "cpu_s": 0.0,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "packet_R": {
+          "wall_s": 0.009321500001533423,
+          "cpu_s": 0.015625,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "call_R": {
+          "wall_s": 0.017700100019283127,
+          "cpu_s": 0.0,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "call_Astra": {
+          "wall_s": 0.017971699955523945,
+          "cpu_s": 0.015625,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "call_Terra": {
+          "wall_s": 0.02141010003106203,
+          "cpu_s": 0.03125,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "call_S": {
+          "wall_s": 0.017641899990849197,
+          "cpu_s": 0.0,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "arm_overhead_S": {
+          "wall_s": 0.0018786999935400672,
+          "cpu_s": 0.0,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "arm_overhead_C": {
+          "wall_s": 0.002784700052870903,
+          "cpu_s": 0.0,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "arm_overhead_R": {
+          "wall_s": 0.0011787999828811735,
+          "cpu_s": 0.0,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "review_overhead": {
+          "wall_s": 0.017935200026840903,
+          "cpu_s": 0.0,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "replay_portal": {
+          "wall_s": 2.879396900003485,
+          "cpu_s": 0.28125,
+          "calls": 0,
+          "solves": 48,
+          "token_telemetry_calls": 0
+        },
+        "seal_block": {
+          "wall_s": 0.06632219999301014,
+          "cpu_s": 0.015625,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "unedited_gate": {
+          "wall_s": 0.0008783999946899712,
+          "cpu_s": 0.0,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "assemble_block": {
+          "wall_s": 0.006640500003413763,
+          "cpu_s": 0.0,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "scoring_overhead": {
+          "wall_s": 10.361441400003969,
+          "cpu_s": 10.296875,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "release_overhead": {
+          "wall_s": 0.038165900004969444,
+          "cpu_s": 0.03125,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        }
+      },
+      "tokens": {},
+      "clock_scope": "Sequential unit wall time and local CPU for the Python runner plus directly launched CLI and replay processes"
+    },
+    "tier_2_seed_search": {
+      "overall": {
+        "wall_s": 0.4234736999424058,
+        "cpu_s": 0.421875,
+        "calls": 0,
+        "solves": 576,
+        "token_telemetry_calls": 0
+      },
+      "by_stage": {
+        "corpus": {
+          "wall_s": 0.4234736999424058,
+          "cpu_s": 0.421875,
+          "calls": 0,
+          "solves": 576,
+          "token_telemetry_calls": 0
+        }
+      },
+      "by_unit": {
+        "design_fixture": {
+          "wall_s": 0.004998499956855085,
+          "cpu_s": 0.015625,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "production_portal": {
+          "wall_s": 0.04586979999294272,
+          "cpu_s": 0.046875,
+          "calls": 0,
+          "solves": 144,
+          "token_telemetry_calls": 0
+        },
+        "reference_portal": {
+          "wall_s": 0.030816200014669448,
+          "cpu_s": 0.015625,
+          "calls": 0,
+          "solves": 144,
+          "token_telemetry_calls": 0
+        },
+        "production_beam": {
+          "wall_s": 0.03619160006928723,
+          "cpu_s": 0.015625,
+          "calls": 0,
+          "solves": 144,
+          "token_telemetry_calls": 0
+        },
+        "reference_beam": {
+          "wall_s": 0.03069649996177759,
+          "cpu_s": 0.03125,
+          "calls": 0,
+          "solves": 144,
+          "token_telemetry_calls": 0
+        },
+        "fixture": {
+          "wall_s": 0.006971299997530878,
+          "cpu_s": 0.0,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "cue_fixture": {
+          "wall_s": 0.009955399975297041,
+          "cpu_s": 0.0,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "cue_packet": {
+          "wall_s": 0.25152339997293893,
+          "cpu_s": 0.28125,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "cue_target": {
+          "wall_s": 0.0063203000026987866,
+          "cpu_s": 0.015625,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "corpus_gate": {
+          "wall_s": 0.00013069999840809032,
+          "cpu_s": 0.0,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        }
+      },
+      "tokens": {},
+      "clock_scope": "Sequential unit wall time and local CPU for the Python runner plus directly launched CLI and replay processes"
+    },
+    "tier_2_dry_run_after_selection": {
+      "overall": {
+        "wall_s": 50.13045630011038,
+        "cpu_s": 32.78125,
+        "calls": 0,
+        "solves": 288,
+        "token_telemetry_calls": 0
+      },
+      "by_stage": {
+        "corpus": {
+          "wall_s": 0.06505310003558407,
+          "cpu_s": 0.046875,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "review": {
+          "wall_s": 19.060354900073435,
+          "cpu_s": 1.9375,
+          "calls": 0,
+          "solves": 288,
+          "token_telemetry_calls": 0
+        },
+        "sealing": {
+          "wall_s": 0.03400529999635182,
+          "cpu_s": 0.03125,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "assembly": {
+          "wall_s": 0.012482500002079178,
+          "cpu_s": 0.0,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "scoring": {
+          "wall_s": 30.897569500004465,
+          "cpu_s": 30.734375,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "release": {
+          "wall_s": 0.06099099999846658,
+          "cpu_s": 0.03125,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        }
+      },
+      "by_unit": {
+        "producer_overhead": {
+          "wall_s": 0.0189795000187587,
+          "cpu_s": 0.0,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "call_producer": {
+          "wall_s": 0.019524400027876254,
+          "cpu_s": 0.0,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "producer_finalize": {
+          "wall_s": 0.026549199988949113,
+          "cpu_s": 0.046875,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "replay_portal": {
+          "wall_s": 9.067765499996312,
+          "cpu_s": 0.828125,
+          "calls": 0,
+          "solves": 144,
+          "token_telemetry_calls": 0
+        },
+        "packet_overhead": {
+          "wall_s": 0.037963099937769584,
+          "cpu_s": 0.0,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "packet_R": {
+          "wall_s": 0.03202420005982276,
+          "cpu_s": 0.015625,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "call_Astra": {
+          "wall_s": 0.048834199995326344,
+          "cpu_s": 0.046875,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "call_R": {
+          "wall_s": 0.04906900004425552,
+          "cpu_s": 0.046875,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "call_S": {
+          "wall_s": 0.049378600022464525,
+          "cpu_s": 0.046875,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "call_Terra": {
+          "wall_s": 0.04829730001074495,
+          "cpu_s": 0.015625,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "arm_overhead_S": {
+          "wall_s": 0.005171800046809949,
+          "cpu_s": 0.0,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "arm_overhead_C": {
+          "wall_s": 0.007350299943936989,
+          "cpu_s": 0.015625,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "arm_overhead_R": {
+          "wall_s": 0.00323649997881148,
+          "cpu_s": 0.015625,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "review_overhead": {
+          "wall_s": 0.04957960001047468,
+          "cpu_s": 0.03125,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "replay_beam": {
+          "wall_s": 9.661684800026705,
+          "cpu_s": 0.875,
+          "calls": 0,
+          "solves": 144,
+          "token_telemetry_calls": 0
+        },
+        "seal_block": {
+          "wall_s": 0.03400529999635182,
+          "cpu_s": 0.03125,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "assemble_block": {
+          "wall_s": 0.012482500002079178,
+          "cpu_s": 0.0,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "scoring_overhead": {
+          "wall_s": 30.897569500004465,
+          "cpu_s": 30.734375,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "release_overhead": {
+          "wall_s": 0.06099099999846658,
+          "cpu_s": 0.03125,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        }
+      },
+      "tokens": {},
+      "clock_scope": "Sequential unit wall time and local CPU for the Python runner plus directly launched CLI and replay processes"
+    },
+    "tier_1_live_mandatory": {
+      "overall": {
+        "wall_s": 3166.385979600105,
+        "cpu_s": 123.375,
+        "calls": 312,
+        "solves": 216,
+        "token_telemetry_calls": 312
+      },
+      "by_stage": {
+        "corpus": {
+          "wall_s": 530.297825000016,
+          "cpu_s": 24.546875,
+          "calls": 24,
+          "solves": 144,
+          "token_telemetry_calls": 24
+        },
+        "review": {
+          "wall_s": 2636.088154600089,
+          "cpu_s": 98.828125,
+          "calls": 288,
+          "solves": 72,
+          "token_telemetry_calls": 288
+        }
+      },
+      "by_unit": {
+        "codex_tool_catalog": {
+          "wall_s": 0.0319145000030403,
+          "cpu_s": 0.03125,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "production_portal": {
+          "wall_s": 0.008871300007740501,
+          "cpu_s": 0.015625,
+          "calls": 0,
+          "solves": 36,
+          "token_telemetry_calls": 0
+        },
+        "reference_portal": {
+          "wall_s": 0.007712299993727356,
+          "cpu_s": 0.0,
+          "calls": 0,
+          "solves": 36,
+          "token_telemetry_calls": 0
+        },
+        "production_beam": {
+          "wall_s": 0.008657599988509901,
+          "cpu_s": 0.015625,
+          "calls": 0,
+          "solves": 36,
+          "token_telemetry_calls": 0
+        },
+        "reference_beam": {
+          "wall_s": 0.007491200034564827,
+          "cpu_s": 0.0,
+          "calls": 0,
+          "solves": 36,
+          "token_telemetry_calls": 0
+        },
+        "producer_overhead": {
+          "wall_s": 0.005799699982162565,
+          "cpu_s": 0.0,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "call_producer": {
+          "wall_s": 530.1912041000032,
+          "cpu_s": 24.453125,
+          "calls": 24,
+          "solves": 0,
+          "token_telemetry_calls": 24
+        },
+        "fixture": {
+          "wall_s": 0.006846600001154002,
+          "cpu_s": 0.0,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "corpus_gate": {
+          "wall_s": 0.029327700001886114,
+          "cpu_s": 0.03125,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "replay_beam": {
+          "wall_s": 2.5781601999988197,
+          "cpu_s": 0.234375,
+          "calls": 0,
+          "solves": 36,
+          "token_telemetry_calls": 0
+        },
+        "packet_overhead": {
+          "wall_s": 0.007698199966398533,
+          "cpu_s": 0.0,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "packet_R": {
+          "wall_s": 0.006519300026411656,
+          "cpu_s": 0.015625,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "call_R": {
+          "wall_s": 558.831957500006,
+          "cpu_s": 24.15625,
+          "calls": 72,
+          "solves": 0,
+          "token_telemetry_calls": 72
+        },
+        "call_Astra": {
+          "wall_s": 771.7587511000529,
+          "cpu_s": 24.34375,
+          "calls": 72,
+          "solves": 0,
+          "token_telemetry_calls": 72
+        },
+        "call_Terra": {
+          "wall_s": 447.46082730001945,
+          "cpu_s": 24.578125,
+          "calls": 72,
+          "solves": 0,
+          "token_telemetry_calls": 72
+        },
+        "call_S": {
+          "wall_s": 852.8056896999842,
+          "cpu_s": 25.265625,
+          "calls": 72,
+          "solves": 0,
+          "token_telemetry_calls": 72
+        },
+        "arm_overhead_S": {
+          "wall_s": 0.001516500000434462,
+          "cpu_s": 0.0,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "arm_overhead_C": {
+          "wall_s": 0.0019469000326353125,
+          "cpu_s": 0.0,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "arm_overhead_R": {
+          "wall_s": 0.000799599991296418,
+          "cpu_s": 0.0,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "review_overhead": {
+          "wall_s": 0.013375800022913609,
+          "cpu_s": 0.046875,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "replay_portal": {
+          "wall_s": 2.620912499987753,
+          "cpu_s": 0.1875,
+          "calls": 0,
+          "solves": 36,
+          "token_telemetry_calls": 0
+        }
+      },
+      "tokens": {
+        "input_tokens": 735500,
+        "output_tokens": 89922,
+        "reasoning_output_tokens": 58371
+      },
+      "clock_scope": "Sequential unit wall time and local CPU for the Python runner plus directly launched CLI and replay processes"
+    },
+    "tier_1_live_repeat": {
+      "overall": {
+        "wall_s": 428.81997659996705,
+        "cpu_s": 16.890625,
+        "calls": 48,
+        "solves": 0,
+        "token_telemetry_calls": 48
+      },
+      "by_stage": {
+        "review": {
+          "wall_s": 428.81997659996705,
+          "cpu_s": 16.890625,
+          "calls": 48,
+          "solves": 0,
+          "token_telemetry_calls": 48
+        }
+      },
+      "by_unit": {
+        "packet_overhead": {
+          "wall_s": 0.0011860000086016953,
+          "cpu_s": 0.015625,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "packet_R": {
+          "wall_s": 0.0011019999801646918,
+          "cpu_s": 0.0,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "call_Terra": {
+          "wall_s": 68.98185440000088,
+          "cpu_s": 4.46875,
+          "calls": 12,
+          "solves": 0,
+          "token_telemetry_calls": 12
+        },
+        "call_Astra": {
+          "wall_s": 124.48819440000807,
+          "cpu_s": 3.96875,
+          "calls": 12,
+          "solves": 0,
+          "token_telemetry_calls": 12
+        },
+        "call_S": {
+          "wall_s": 139.9855921000053,
+          "cpu_s": 4.25,
+          "calls": 12,
+          "solves": 0,
+          "token_telemetry_calls": 12
+        },
+        "call_R": {
+          "wall_s": 95.35902689999784,
+          "cpu_s": 4.1875,
+          "calls": 12,
+          "solves": 0,
+          "token_telemetry_calls": 12
+        },
+        "arm_overhead_S": {
+          "wall_s": 0.00025689999165479094,
+          "cpu_s": 0.0,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "arm_overhead_C": {
+          "wall_s": 0.00030909997440176085,
+          "cpu_s": 0.0,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "arm_overhead_R": {
+          "wall_s": 0.00013829999807057902,
+          "cpu_s": 0.0,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "review_overhead": {
+          "wall_s": 0.002316500002052635,
+          "cpu_s": 0.0,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        }
+      },
+      "tokens": {
+        "input_tokens": 113469,
+        "output_tokens": 11579,
+        "reasoning_output_tokens": 9433
+      },
+      "clock_scope": "Sequential unit wall time and local CPU for the Python runner plus directly launched CLI and replay processes"
+    },
+    "tier_1_live_unedited": {
+      "overall": {
+        "wall_s": 1238.8282168000296,
+        "cpu_s": 32.265625,
+        "calls": 96,
+        "solves": 24,
+        "token_telemetry_calls": 96
+      },
+      "by_stage": {
+        "corpus": {
+          "wall_s": 0.0007649000253877603,
+          "cpu_s": 0.0,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "review": {
+          "wall_s": 1238.8274519000042,
+          "cpu_s": 32.265625,
+          "calls": 96,
+          "solves": 24,
+          "token_telemetry_calls": 96
+        }
+      },
+      "by_unit": {
+        "unedited_gate": {
+          "wall_s": 0.0007649000253877603,
+          "cpu_s": 0.0,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "replay_beam": {
+          "wall_s": 0.7929975000151899,
+          "cpu_s": 0.0625,
+          "calls": 0,
+          "solves": 12,
+          "token_telemetry_calls": 0
+        },
+        "packet_overhead": {
+          "wall_s": 0.00262910001038108,
+          "cpu_s": 0.0,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "packet_R": {
+          "wall_s": 0.0021240999922156334,
+          "cpu_s": 0.0,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "call_Terra": {
+          "wall_s": 124.27535159999388,
+          "cpu_s": 8.140625,
+          "calls": 24,
+          "solves": 0,
+          "token_telemetry_calls": 24
+        },
+        "call_Astra": {
+          "wall_s": 389.7621794000079,
+          "cpu_s": 8.171875,
+          "calls": 24,
+          "solves": 0,
+          "token_telemetry_calls": 24
+        },
+        "call_R": {
+          "wall_s": 297.70895489999384,
+          "cpu_s": 8.3125,
+          "calls": 24,
+          "solves": 0,
+          "token_telemetry_calls": 24
+        },
+        "call_S": {
+          "wall_s": 425.4534508999859,
+          "cpu_s": 7.484375,
+          "calls": 24,
+          "solves": 0,
+          "token_telemetry_calls": 24
+        },
+        "arm_overhead_S": {
+          "wall_s": 0.00044199998228577897,
+          "cpu_s": 0.0,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "arm_overhead_C": {
+          "wall_s": 0.0005457999795908108,
+          "cpu_s": 0.0,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "arm_overhead_R": {
+          "wall_s": 0.0002533000151743181,
+          "cpu_s": 0.0,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "review_overhead": {
+          "wall_s": 0.004162000019277912,
+          "cpu_s": 0.0,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "replay_portal": {
+          "wall_s": 0.8243613000086043,
+          "cpu_s": 0.09375,
+          "calls": 0,
+          "solves": 12,
+          "token_telemetry_calls": 0
+        }
+      },
+      "tokens": {
+        "input_tokens": 226905,
+        "output_tokens": 32873,
+        "reasoning_output_tokens": 31451
+      },
+      "clock_scope": "Sequential unit wall time and local CPU for the Python runner plus directly launched CLI and replay processes"
+    },
+    "tier_1_post_collection": {
+      "overall": {
+        "wall_s": 10.524326899983862,
+        "cpu_s": 10.390625,
+        "calls": 0,
+        "solves": 0,
+        "token_telemetry_calls": 0
+      },
+      "by_stage": {
+        "sealing": {
+          "wall_s": 0.05047069999272935,
+          "cpu_s": 0.015625,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "assembly": {
+          "wall_s": 0.12378969999554101,
+          "cpu_s": 0.109375,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "scoring": {
+          "wall_s": 10.304688099997293,
+          "cpu_s": 10.25,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "release": {
+          "wall_s": 0.045378399998298846,
+          "cpu_s": 0.015625,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        }
+      },
+      "by_unit": {
+        "seal_block": {
+          "wall_s": 0.05047069999272935,
+          "cpu_s": 0.015625,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "assemble_block": {
+          "wall_s": 0.12378969999554101,
+          "cpu_s": 0.109375,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "scoring_overhead": {
+          "wall_s": 10.304688099997293,
+          "cpu_s": 10.25,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "release_overhead": {
+          "wall_s": 0.045378399998298846,
+          "cpu_s": 0.015625,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        }
+      },
+      "tokens": {},
+      "clock_scope": "Sequential unit wall time and local CPU for the Python runner plus directly launched CLI and replay processes"
+    },
+    "tier_2_live_mandatory": {
+      "overall": {
+        "wall_s": 26645.241600900452,
+        "cpu_s": 517.09375,
+        "calls": 1264,
+        "solves": 864,
+        "token_telemetry_calls": 1246
+      },
+      "by_stage": {
+        "corpus": {
+          "wall_s": 2039.5034364001694,
+          "cpu_s": 54.453125,
+          "calls": 96,
+          "solves": 576,
+          "token_telemetry_calls": 96
+        },
+        "review": {
+          "wall_s": 24605.738164500282,
+          "cpu_s": 462.640625,
+          "calls": 1168,
+          "solves": 288,
+          "token_telemetry_calls": 1150
+        }
+      },
+      "by_unit": {
+        "environment": {
+          "wall_s": 0.02651940000214381,
+          "cpu_s": 0.0,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "codex_tool_catalog": {
+          "wall_s": 0.03206419999332866,
+          "cpu_s": 0.0625,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "design_fixture": {
+          "wall_s": 0.005265399988275021,
+          "cpu_s": 0.03125,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "production_portal": {
+          "wall_s": 0.03773210005601868,
+          "cpu_s": 0.015625,
+          "calls": 0,
+          "solves": 144,
+          "token_telemetry_calls": 0
+        },
+        "reference_portal": {
+          "wall_s": 0.03328410001267912,
+          "cpu_s": 0.015625,
+          "calls": 0,
+          "solves": 144,
+          "token_telemetry_calls": 0
+        },
+        "production_beam": {
+          "wall_s": 0.036630300026445184,
+          "cpu_s": 0.046875,
+          "calls": 0,
+          "solves": 144,
+          "token_telemetry_calls": 0
+        },
+        "reference_beam": {
+          "wall_s": 0.031201700017845724,
+          "cpu_s": 0.03125,
+          "calls": 0,
+          "solves": 144,
+          "token_telemetry_calls": 0
+        },
+        "fixture": {
+          "wall_s": 0.007204100023955107,
+          "cpu_s": 0.0,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "cue_fixture": {
+          "wall_s": 0.01074090001930017,
+          "cpu_s": 0.046875,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "cue_packet": {
+          "wall_s": 0.2581413000516477,
+          "cpu_s": 0.1875,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "cue_target": {
+          "wall_s": 0.006306099945504684,
+          "cpu_s": 0.0,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "corpus_gate": {
+          "wall_s": 0.00013740000576945022,
+          "cpu_s": 0.015625,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "producer_overhead": {
+          "wall_s": 0.024280600053316448,
+          "cpu_s": 0.03125,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "call_producer": {
+          "wall_s": 2038.960024499982,
+          "cpu_s": 53.96875,
+          "calls": 96,
+          "solves": 0,
+          "token_telemetry_calls": 96
+        },
+        "producer_finalize": {
+          "wall_s": 0.03390429999126354,
+          "cpu_s": 0.0,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "replay_portal": {
+          "wall_s": 8.860466400001314,
+          "cpu_s": 0.703125,
+          "calls": 0,
+          "solves": 144,
+          "token_telemetry_calls": 0
+        },
+        "packet_overhead": {
+          "wall_s": 0.07609120004053693,
+          "cpu_s": 0.015625,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "packet_R": {
+          "wall_s": 0.08728309989965055,
+          "cpu_s": 0.03125,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "call_Astra": {
+          "wall_s": 8683.993893800012,
+          "cpu_s": 127.03125,
+          "calls": 288,
+          "solves": 0,
+          "token_telemetry_calls": 286
+        },
+        "call_R": {
+          "wall_s": 4895.98758680006,
+          "cpu_s": 104.1875,
+          "calls": 288,
+          "solves": 0,
+          "token_telemetry_calls": 288
+        },
+        "call_S": {
+          "wall_s": 9294.904170800139,
+          "cpu_s": 107.796875,
+          "calls": 288,
+          "solves": 0,
+          "token_telemetry_calls": 285
+        },
+        "call_Terra": {
+          "wall_s": 1712.5128833001,
+          "cpu_s": 121.84375,
+          "calls": 304,
+          "solves": 0,
+          "token_telemetry_calls": 291
+        },
+        "arm_overhead_S": {
+          "wall_s": 0.00627690005057957,
+          "cpu_s": 0.015625,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "arm_overhead_C": {
+          "wall_s": 0.010293800056388136,
+          "cpu_s": 0.0,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "arm_overhead_R": {
+          "wall_s": 0.00411659995734226,
+          "cpu_s": 0.0,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "review_overhead": {
+          "wall_s": 0.07044080004561692,
+          "cpu_s": 0.0625,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "replay_beam": {
+          "wall_s": 9.224660999920161,
+          "cpu_s": 0.953125,
+          "calls": 0,
+          "solves": 144,
+          "token_telemetry_calls": 0
+        }
+      },
+      "tokens": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 0,
+        "input_tokens": 3457013,
+        "output_tokens": 775001,
+        "reasoning_output_tokens": 668325
+      },
+      "clock_scope": "Sequential unit wall time and local CPU for the Python runner plus directly launched CLI and replay processes"
+    },
+    "tier_2_post_collection": {
+      "overall": {
+        "wall_s": 53.328811100000166,
+        "cpu_s": 47.609375,
+        "calls": 0,
+        "solves": 0,
+        "token_telemetry_calls": 0
+      },
+      "by_stage": {
+        "sealing": {
+          "wall_s": 0.07540859999426175,
+          "cpu_s": 0.046875,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "assembly": {
+          "wall_s": 0.6024955000029877,
+          "cpu_s": 0.46875,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "scoring": {
+          "wall_s": 52.55620550000458,
+          "cpu_s": 47.015625,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "release": {
+          "wall_s": 0.09470149999833666,
+          "cpu_s": 0.078125,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        }
+      },
+      "by_unit": {
+        "seal_block": {
+          "wall_s": 0.07540859999426175,
+          "cpu_s": 0.046875,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "assemble_block": {
+          "wall_s": 0.6024955000029877,
+          "cpu_s": 0.46875,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "scoring_overhead": {
+          "wall_s": 52.55620550000458,
+          "cpu_s": 47.015625,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        },
+        "release_overhead": {
+          "wall_s": 0.09470149999833666,
+          "cpu_s": 0.078125,
+          "calls": 0,
+          "solves": 0,
+          "token_telemetry_calls": 0
+        }
+      },
+      "tokens": {},
+      "clock_scope": "Sequential unit wall time and local CPU for the Python runner plus directly launched CLI and replay processes"
+    }
+  },
+  "human_effort_measured": false,
+  "shared_setup_charged_once": true,
+  "includes_only_persisted_measurements": true,
+  "withdrawn_subject_records_excluded": true,
+  "tier_2_original_stop_included_in_live_mandatory": true
+}

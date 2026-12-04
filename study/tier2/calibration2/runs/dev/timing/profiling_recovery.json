@@ -1,0 +1,8 @@
+{
+  "reason": "The original projected workload exceeded the summary byte limit before persisting its local ledger.",
+  "projected_receipt_source": "Sealed Tier 1 development schema placeholders",
+  "timing_calls_reused": 4,
+  "timing_solves_reused": 2,
+  "additional_calls": 0,
+  "additional_solves": 0
+}

@@ -1,0 +1,141 @@
+{
+  "units": {
+    "arm_overhead_C": {
+      "wall_s": 1.0,
+      "cpu_s": 1.0
+    },
+    "arm_overhead_R": {
+      "wall_s": 1.0,
+      "cpu_s": 1.0
+    },
+    "arm_overhead_S": {
+      "wall_s": 1.0,
+      "cpu_s": 1.0
+    },
+    "call_Astra": {
+      "wall_s": 24.575628899998264,
+      "cpu_s": 0.9140625
+    },
+    "call_R": {
+      "wall_s": 22.338178500005597,
+      "cpu_s": 0.5390625
+    },
+    "call_S": {
+      "wall_s": 34.249251600005664,
+      "cpu_s": 0.6328125
+    },
+    "call_Terra": {
+      "wall_s": 17.744660250002198,
+      "cpu_s": 0.609375
+    },
+    "call_producer": {
+      "wall_s": 36.75566699999763,
+      "cpu_s": 0.796875
+    },
+    "codex_tool_catalog": {
+      "wall_s": 1.0,
+      "cpu_s": 1.0
+    },
+    "corpus_gate": {
+      "wall_s": 1.0,
+      "cpu_s": 1.0
+    },
+    "fixture": {
+      "wall_s": 1.0,
+      "cpu_s": 1.0
+    },
+    "packet_R": {
+      "wall_s": 1.0,
+      "cpu_s": 1.0
+    },
+    "packet_overhead": {
+      "wall_s": 1.0,
+      "cpu_s": 1.0
+    },
+    "producer_overhead": {
+      "wall_s": 1.0,
+      "cpu_s": 1.0
+    },
+    "production_beam": {
+      "wall_s": 1.0,
+      "cpu_s": 1.0
+    },
+    "production_portal": {
+      "wall_s": 1.0,
+      "cpu_s": 1.0
+    },
+    "reference_beam": {
+      "wall_s": 1.0,
+      "cpu_s": 1.0
+    },
+    "reference_portal": {
+      "wall_s": 1.0,
+      "cpu_s": 1.0
+    },
+    "replay_beam": {
+      "wall_s": 1.0,
+      "cpu_s": 1.0
+    },
+    "replay_portal": {
+      "wall_s": 1.0,
+      "cpu_s": 1.0
+    },
+    "review_overhead": {
+      "wall_s": 1.0,
+      "cpu_s": 1.0
+    },
+    "seal_block": {
+      "wall_s": 1.0,
+      "cpu_s": 1.0
+    }
+  },
+  "stages": {
+    "corpus": {
+      "counts": {
+        "codex_tool_catalog": 1,
+        "call_producer": 24,
+        "fixture": 24,
+        "producer_overhead": 24,
+        "corpus_gate": 72,
+        "production_portal": 36,
+        "reference_portal": 36,
+        "production_beam": 36,
+        "reference_beam": 36
+      },
+      "wall_s": 882.595184250069,
+      "cpu_s": 19.171875
+    },
+    "review": {
+      "counts": {
+        "packet_overhead": 72,
+        "review_overhead": 72,
+        "arm_overhead_S": 72,
+        "arm_overhead_C": 72,
+        "arm_overhead_R": 72,
+        "packet_R": 72,
+        "call_S": 72,
+        "call_Astra": 72,
+        "call_Terra": 72,
+        "call_R": 72,
+        "replay_portal": 36,
+        "replay_beam": 36
+      },
+      "wall_s": 7129.50035220159,
+      "cpu_s": 201.65625
+    },
+    "sealing": {
+      "counts": {
+        "seal_block": 72
+      },
+      "wall_s": 0.1675728000336676,
+      "cpu_s": 0.0234375
+    }
+  },
+  "total": {
+    "wall_s": 8012.263109251693,
+    "cpu_s": 220.8515625
+  },
+  "slots": 312,
+  "calls": 312,
+  "solves": 216
+}

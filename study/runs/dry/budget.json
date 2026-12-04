@@ -1,0 +1,592 @@
+{
+  "scope_caps": {
+    "mandatory": {
+      "units": {
+        "arm_overhead_C": {
+          "wall_s": 1.0,
+          "cpu_s": 1.0
+        },
+        "arm_overhead_R": {
+          "wall_s": 1.0,
+          "cpu_s": 1.0
+        },
+        "arm_overhead_S": {
+          "wall_s": 1.0,
+          "cpu_s": 1.0
+        },
+        "call_Astra": {
+          "wall_s": 1.0,
+          "cpu_s": 1.0
+        },
+        "call_R": {
+          "wall_s": 1.0,
+          "cpu_s": 1.0
+        },
+        "call_S": {
+          "wall_s": 1.0,
+          "cpu_s": 1.0
+        },
+        "call_Terra": {
+          "wall_s": 1.0,
+          "cpu_s": 1.0
+        },
+        "call_producer": {
+          "wall_s": 1.0,
+          "cpu_s": 1.0
+        },
+        "corpus_gate": {
+          "wall_s": 1.0,
+          "cpu_s": 1.0
+        },
+        "fixture": {
+          "wall_s": 1.0,
+          "cpu_s": 1.0
+        },
+        "packet_R": {
+          "wall_s": 1.0,
+          "cpu_s": 1.0
+        },
+        "packet_overhead": {
+          "wall_s": 1.0,
+          "cpu_s": 1.0
+        },
+        "producer_overhead": {
+          "wall_s": 1.0,
+          "cpu_s": 1.0
+        },
+        "replay_beam": {
+          "wall_s": 1.0,
+          "cpu_s": 1.0
+        },
+        "replay_portal": {
+          "wall_s": 1.0,
+          "cpu_s": 1.0
+        },
+        "review_overhead": {
+          "wall_s": 1.0,
+          "cpu_s": 1.0
+        },
+        "seal_block": {
+          "wall_s": 1.0,
+          "cpu_s": 1.0
+        }
+      },
+      "stages": {
+        "corpus": {
+          "counts": {
+            "call_producer": 24,
+            "fixture": 24,
+            "producer_overhead": 24,
+            "corpus_gate": 72
+          },
+          "wall_s": 0.3545680503921176,
+          "cpu_s": 0.0
+        },
+        "review": {
+          "counts": {
+            "packet_overhead": 72,
+            "review_overhead": 72,
+            "arm_overhead_S": 72,
+            "arm_overhead_C": 72,
+            "arm_overhead_R": 72,
+            "packet_R": 72,
+            "call_S": 72,
+            "call_Astra": 72,
+            "call_Terra": 72,
+            "call_R": 72,
+            "replay_portal": 36,
+            "replay_beam": 36
+          },
+          "wall_s": 8.537589001862216,
+          "cpu_s": 14.34375
+        },
+        "sealing": {
+          "counts": {
+            "seal_block": 72
+          },
+          "wall_s": 0.1675728000336676,
+          "cpu_s": 0.0234375
+        }
+      },
+      "total": {
+        "wall_s": 9.059729852288001,
+        "cpu_s": 14.3671875
+      },
+      "slots": 312,
+      "calls": 0,
+      "solves": 72
+    },
+    "repeat": {
+      "units": {
+        "arm_overhead_C": {
+          "wall_s": 1.0,
+          "cpu_s": 1.0
+        },
+        "arm_overhead_R": {
+          "wall_s": 1.0,
+          "cpu_s": 1.0
+        },
+        "arm_overhead_S": {
+          "wall_s": 1.0,
+          "cpu_s": 1.0
+        },
+        "call_Astra": {
+          "wall_s": 1.0,
+          "cpu_s": 1.0
+        },
+        "call_R": {
+          "wall_s": 1.0,
+          "cpu_s": 1.0
+        },
+        "call_S": {
+          "wall_s": 1.0,
+          "cpu_s": 1.0
+        },
+        "call_Terra": {
+          "wall_s": 1.0,
+          "cpu_s": 1.0
+        },
+        "packet_R": {
+          "wall_s": 1.0,
+          "cpu_s": 1.0
+        },
+        "packet_overhead": {
+          "wall_s": 1.0,
+          "cpu_s": 1.0
+        },
+        "review_overhead": {
+          "wall_s": 1.0,
+          "cpu_s": 1.0
+        },
+        "seal_block": {
+          "wall_s": 1.0,
+          "cpu_s": 1.0
+        }
+      },
+      "stages": {
+        "review": {
+          "counts": {
+            "packet_overhead": 12,
+            "review_overhead": 12,
+            "arm_overhead_S": 12,
+            "arm_overhead_C": 12,
+            "arm_overhead_R": 12,
+            "packet_R": 12,
+            "call_S": 12,
+            "call_Astra": 12,
+            "call_Terra": 12,
+            "call_R": 12
+          },
+          "wall_s": 0.09379260028072167,
+          "cpu_s": 2.25
+        },
+        "sealing": {
+          "counts": {
+            "seal_block": 12
+          },
+          "wall_s": 0.027928800005611265,
+          "cpu_s": 0.00390625
+        }
+      },
+      "total": {
+        "wall_s": 0.12172140028633294,
+        "cpu_s": 2.25390625
+      },
+      "slots": 48,
+      "calls": 0,
+      "solves": 0
+    },
+    "unedited": {
+      "units": {
+        "arm_overhead_C": {
+          "wall_s": 1.0,
+          "cpu_s": 1.0
+        },
+        "arm_overhead_R": {
+          "wall_s": 1.0,
+          "cpu_s": 1.0
+        },
+        "arm_overhead_S": {
+          "wall_s": 1.0,
+          "cpu_s": 1.0
+        },
+        "call_Astra": {
+          "wall_s": 1.0,
+          "cpu_s": 1.0
+        },
+        "call_R": {
+          "wall_s": 1.0,
+          "cpu_s": 1.0
+        },
+        "call_S": {
+          "wall_s": 1.0,
+          "cpu_s": 1.0
+        },
+        "call_Terra": {
+          "wall_s": 1.0,
+          "cpu_s": 1.0
+        },
+        "packet_R": {
+          "wall_s": 1.0,
+          "cpu_s": 1.0
+        },
+        "packet_overhead": {
+          "wall_s": 1.0,
+          "cpu_s": 1.0
+        },
+        "replay_beam": {
+          "wall_s": 1.0,
+          "cpu_s": 1.0
+        },
+        "replay_portal": {
+          "wall_s": 1.0,
+          "cpu_s": 1.0
+        },
+        "review_overhead": {
+          "wall_s": 1.0,
+          "cpu_s": 1.0
+        },
+        "seal_block": {
+          "wall_s": 1.0,
+          "cpu_s": 1.0
+        },
+        "unedited_gate": {
+          "wall_s": 1.0,
+          "cpu_s": 1.0
+        }
+      },
+      "stages": {
+        "review": {
+          "counts": {
+            "packet_overhead": 24,
+            "review_overhead": 24,
+            "arm_overhead_S": 24,
+            "arm_overhead_C": 24,
+            "arm_overhead_R": 24,
+            "packet_R": 24,
+            "call_S": 24,
+            "call_Astra": 24,
+            "call_Terra": 24,
+            "call_R": 24,
+            "replay_portal": 12,
+            "replay_beam": 12
+          },
+          "wall_s": 2.8458630006207386,
+          "cpu_s": 4.78125
+        },
+        "sealing": {
+          "counts": {
+            "seal_block": 24
+          },
+          "wall_s": 0.05585760001122253,
+          "cpu_s": 0.0078125
+        },
+        "corpus": {
+          "counts": {
+            "unedited_gate": 24
+          },
+          "wall_s": 0.00948959996458143,
+          "cpu_s": 0.0
+        }
+      },
+      "total": {
+        "wall_s": 2.9112102005965426,
+        "cpu_s": 4.7890625
+      },
+      "slots": 96,
+      "calls": 0,
+      "solves": 24
+    },
+    "post": {
+      "units": {
+        "assemble_block": {
+          "wall_s": 1.0,
+          "cpu_s": 1.0
+        },
+        "release_overhead": {
+          "wall_s": 1.0,
+          "cpu_s": 1.0
+        },
+        "scoring_overhead": {
+          "wall_s": 1.0,
+          "cpu_s": 1.0
+        }
+      },
+      "stages": {
+        "assembly": {
+          "counts": {
+            "assemble_block": 108
+          },
+          "wall_s": 0.023939100010466063,
+          "cpu_s": 0.03515625
+        },
+        "scoring": {
+          "counts": {
+            "scoring_overhead": 108
+          },
+          "wall_s": 48.639240449876525,
+          "cpu_s": 48.41015625
+        },
+        "release": {
+          "counts": {
+            "release_overhead": 108
+          },
+          "wall_s": 0.5264048249719053,
+          "cpu_s": 0.0234375
+        }
+      },
+      "total": {
+        "wall_s": 49.189584374858896,
+        "cpu_s": 48.46875
+      },
+      "slots": 0,
+      "calls": 0,
+      "solves": 0
+    },
+    "seed-73037": {
+      "units": {
+        "corpus_gate": {
+          "wall_s": 1.0,
+          "cpu_s": 1.0
+        },
+        "fixture": {
+          "wall_s": 1.0,
+          "cpu_s": 1.0
+        },
+        "producer_overhead": {
+          "wall_s": 1.0,
+          "cpu_s": 1.0
+        },
+        "production_beam": {
+          "wall_s": 1.0,
+          "cpu_s": 1.0
+        },
+        "production_portal": {
+          "wall_s": 1.0,
+          "cpu_s": 1.0
+        },
+        "reference_beam": {
+          "wall_s": 1.0,
+          "cpu_s": 1.0
+        },
+        "reference_portal": {
+          "wall_s": 1.0,
+          "cpu_s": 1.0
+        }
+      },
+      "stages": {
+        "corpus": {
+          "counts": {
+            "fixture": 24,
+            "producer_overhead": 24,
+            "corpus_gate": 72,
+            "production_portal": 36,
+            "reference_portal": 36,
+            "production_beam": 36,
+            "reference_beam": 36
+          },
+          "wall_s": 0.4026406501252495,
+          "cpu_s": 0.0
+        }
+      },
+      "total": {
+        "wall_s": 0.4026406501252495,
+        "cpu_s": 0.0
+      },
+      "slots": 0,
+      "calls": 0,
+      "solves": 144
+    },
+    "seed-73038": {
+      "units": {
+        "corpus_gate": {
+          "wall_s": 1.0,
+          "cpu_s": 1.0
+        },
+        "fixture": {
+          "wall_s": 1.0,
+          "cpu_s": 1.0
+        },
+        "producer_overhead": {
+          "wall_s": 1.0,
+          "cpu_s": 1.0
+        },
+        "production_beam": {
+          "wall_s": 1.0,
+          "cpu_s": 1.0
+        },
+        "production_portal": {
+          "wall_s": 1.0,
+          "cpu_s": 1.0
+        },
+        "reference_beam": {
+          "wall_s": 1.0,
+          "cpu_s": 1.0
+        },
+        "reference_portal": {
+          "wall_s": 1.0,
+          "cpu_s": 1.0
+        }
+      },
+      "stages": {
+        "corpus": {
+          "counts": {
+            "fixture": 24,
+            "producer_overhead": 24,
+            "corpus_gate": 72,
+            "production_portal": 36,
+            "reference_portal": 36,
+            "production_beam": 36,
+            "reference_beam": 36
+          },
+          "wall_s": 0.4026406501252495,
+          "cpu_s": 0.0
+        }
+      },
+      "total": {
+        "wall_s": 0.4026406501252495,
+        "cpu_s": 0.0
+      },
+      "slots": 0,
+      "calls": 0,
+      "solves": 144
+    }
+  },
+  "checks": {
+    "mandatory": {
+      "stub_slots": 312,
+      "solves": 72,
+      "attempted_calls": 0,
+      "measured": {
+        "wall_s": 4.771056700083136,
+        "cpu_s": 0.4375
+      },
+      "cap": {
+        "wall_s": 9.059729852288001,
+        "cpu_s": 14.3671875
+      }
+    },
+    "repeat": {
+      "stub_slots": 48,
+      "solves": 0,
+      "attempted_calls": 0,
+      "measured": {
+        "wall_s": 0.028637100011110306,
+        "cpu_s": 0.03125
+      },
+      "cap": {
+        "wall_s": 0.12172140028633294,
+        "cpu_s": 2.25390625
+      }
+    },
+    "unedited": {
+      "stub_slots": 96,
+      "solves": 24,
+      "attempted_calls": 0,
+      "measured": {
+        "wall_s": 1.558895800008031,
+        "cpu_s": 0.171875
+      },
+      "cap": {
+        "wall_s": 2.9112102005965426,
+        "cpu_s": 4.7890625
+      }
+    },
+    "post": {
+      "stub_slots": 0,
+      "solves": 0,
+      "attempted_calls": 0,
+      "measured": {
+        "wall_s": 10.420082499993441,
+        "cpu_s": 10.265625
+      },
+      "cap": {
+        "wall_s": 49.189584374858896,
+        "cpu_s": 48.46875
+      }
+    },
+    "seed-73037": {
+      "stub_slots": 0,
+      "solves": 144,
+      "attempted_calls": 0,
+      "measured": {
+        "wall_s": 0.044227899983525276,
+        "cpu_s": 0.03125
+      },
+      "cap": {
+        "wall_s": 0.4026406501252495,
+        "cpu_s": 0.0
+      }
+    },
+    "seed-73038": {
+      "stub_slots": 0,
+      "solves": 144,
+      "attempted_calls": 0,
+      "measured": {
+        "wall_s": 0.07741869995516026,
+        "cpu_s": 0.109375
+      },
+      "cap": {
+        "wall_s": 0.4026406501252495,
+        "cpu_s": 0.0
+      }
+    }
+  },
+  "prior_harness_stop": {
+    "spend": {
+      "overall": {
+        "wall_s": 0.03438720001577167,
+        "cpu_s": 0.015625,
+        "calls": 0,
+        "solves": 134,
+        "token_telemetry_calls": 0
+      },
+      "by_stage": {
+        "corpus": {
+          "wall_s": 0.03438720001577167,
+          "cpu_s": 0.015625,
+          "calls": 0,
+          "solves": 134,
+          "token_telemetry_calls": 0
+        }
+      },
+      "by_unit": {
+        "production_portal": {
+          "wall_s": 0.008743400016101077,
+          "cpu_s": 0.0,
+          "calls": 0,
+          "solves": 36,
+          "token_telemetry_calls": 0
+        },
+        "reference_portal": {
+          "wall_s": 0.0078072999967844225,
+          "cpu_s": 0.0,
+          "calls": 0,
+          "solves": 36,
+          "token_telemetry_calls": 0
+        },
+        "production_beam": {
+          "wall_s": 0.00850930000160588,
+          "cpu_s": 0.0,
+          "calls": 0,
+          "solves": 31,
+          "token_telemetry_calls": 0
+        },
+        "reference_beam": {
+          "wall_s": 0.00932720000128029,
+          "cpu_s": 0.015625,
+          "calls": 0,
+          "solves": 31,
+          "token_telemetry_calls": 0
+        }
+      },
+      "tokens": {},
+      "clock_scope": "Sequential unit wall time and local CPU for the Python runner plus directly launched CLI and replay processes"
+    },
+    "ledger_sha256": "4667c3d54d6f714134795950c6fe6fecdc7afcf6fe1424304a5247b7504fbc8a"
+  },
+  "total_caps": {
+    "wall_s": 62.08752712828027,
+    "cpu_s": 69.87890625
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "tier": 2,
+  "stub": false,
+  "summary_sha256": "338024b18aa239285a71101b3bdbd45c26f688e7388c917c60e717cfea49a27d",
+  "results_sha256": "e1f0ab3d66cb70e1f3f3c54e5252a5d054e7ca91b5e959c11089475845b7cacc",
+  "case_mix_sha256": "ce2ecfc355f5bcc6724475825187c796e4e632b4179d9f928e0350dbb39839e1",
+  "fixture_observations_sha256": "218bb5a8fd339a942bc93609cf455128b7d719c266f509fdf1e08a2410f624e3",
+  "release_sha256": "008bb82cc6a3d20861d5c3dba9049c0e61827be3522cfdcc32820cc305fda858",
+  "scored_at": "2026-11-20T04:12:50.186543+00:00"
+}

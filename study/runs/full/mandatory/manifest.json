@@ -1,0 +1,19 @@
+{
+  "version": 2,
+  "kind": "mandatory",
+  "stub": false,
+  "trials": 72,
+  "scheduled_slots": 312,
+  "attempted_calls": 312,
+  "physical_attempted_calls": 312,
+  "freeze_sha256": "d63c27fbdcaa86cbdaef5731922ff5fbd9ae0534aca66c858d8fe99a2583a57d",
+  "sealed_at": "2026-11-19T22:47:50.344256+00:00",
+  "hashes": {
+    "predictions.jsonl": "9338f3733b318671b970bc2b551158dde0d6e022241ccac04f257774dda9ce11",
+    "reference.jsonl": "7e71d411d4ea34664f5a8d071ef4f9aae27c66ee00b472b496ce0daa07cb9f94",
+    "sources.jsonl": "21b7eccc89849ad1b8ef5c4c22b8eb4fce6ee397cc9cc27c70970927730de60b",
+    "packets.jsonl": "d9a9050234f5e9f72c2b528863c87e61715676ba85bc7820ed34c007bb6652b8",
+    "calls.jsonl": "387b453620b8b56daef419139efacef964fe5c94c0991c340cf57acddc53d834",
+    "collection_ledger.jsonl": "53e98d447ca47ee48ca22dd148b4c4e664a7d2a13119b4a4cc192041a3ab1aa7"
+  }
+}
